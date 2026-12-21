@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kosmoquiz — Tutoriels &amp; nouveautés</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#140d2b;color:#eee9ff}
+header{position:sticky;top:0;z-index:2;background:linear-gradient(180deg,#1f1442,#191035);border-bottom:1px solid rgba(255,213,74,.25);padding:14px 18px 0}
+h1{margin:0 0 10px;font-size:1.35rem;color:#ffd54a;letter-spacing:.04em}h1 small{color:#b9a9e6;font-weight:600;font-size:.8rem;margin-left:8px}
+nav.tabs{display:flex;gap:6px;flex-wrap:wrap}.tab{padding:8px 14px;border-radius:12px 12px 0 0;color:#e8defc;text-decoration:none;font-weight:700;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-bottom:none}
+.tab.sel{background:#2a1d55;color:#ffd54a;border-color:rgba(255,213,74,.4)}main{max-width:880px;margin:0 auto;padding:18px}
+.pane{display:none}.pane.sel{display:block}.hl-h2{margin:4px 0 2px;font-size:1.35rem;color:#ffd54a}
+.hl-sub{margin-bottom:10px}
+.hl-lead{font-size:1.04em;padding:10px 14px;border-radius:12px;background:rgba(255,213,74,.08);border:1px solid rgba(255,213,74,.25)}
+.hl-toc{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
+.hl-toc a{font-size:.85em;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:inherit;text-decoration:none}
+.hl-toc a:hover{border-color:rgba(255,213,74,.6)}
+.hl-body h3,.pane h3{margin:22px 0 8px;font-size:1.08rem;color:#ffe48a;scroll-margin-top:90px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:4px}
+.hl-body p,.pane p{margin:6px 0}
+.hl-body ul,.hl-body ol,.pane ul,.pane ol{margin:6px 0 6px 2px;padding-left:22px}
+.hl-body li,.pane li{margin:4px 0}
+.hl-steps{counter-reset:s;list-style:none;padding-left:0!important}
+.hl-steps>li{counter-increment:s;position:relative;padding-left:36px;margin:8px 0}
+.hl-steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:25px;height:25px;border-radius:50%;background:#ffd54a;color:#1a1033;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.85em}
+.hl-btn{display:inline-block;padding:0 7px;border-radius:7px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);font-weight:700;white-space:nowrap}
+.hl-tip{margin:10px 0;padding:9px 12px;border-radius:10px;background:rgba(94,200,255,.1);border-left:3px solid #5ec8ff}
+.hl-ex{margin:8px 0;padding:8px 12px;border-radius:10px;background:rgba(123,220,107,.1);border-left:3px solid #7bdc6b;font-style:italic}
+.hl-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.hl-chips span{padding:3px 10px;border-radius:999px;background:rgba(255,213,74,.14);border:1px solid rgba(255,213,74,.4);font-weight:700;font-size:.88em}
+.hl-table{width:100%;border-collapse:collapse;margin:8px 0;font-size:.93em}
+.hl-table th,.hl-table td{text-align:left;vertical-align:top;padding:7px 9px;border-bottom:1px solid rgba(255,255,255,.1)}
+.hl-table th{color:#ffe48a}
+.hl-table td:first-child{font-weight:700;white-space:nowrap}
+kbd{display:inline-block;padding:0 6px;border-radius:5px;border:1px solid rgba(255,255,255,.35);border-bottom-width:2px;font:700 .85em system-ui,sans-serif;background:rgba(255,255,255,.08)}
+code{padding:0 5px;border-radius:5px;background:rgba(255,255,255,.1);font-weight:700}
+.hl-ver{margin:14px 0;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12)}
+.hl-ver-new{border-color:rgba(255,213,74,.55);background:rgba(255,213,74,.06)}
+.hl-ver-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.hl-ver-d{font-weight:800;color:#ffd54a}
+.hl-ver-t{font-weight:700}
+.hl-badge{font-size:.72em;font-weight:800;padding:2px 8px;border-radius:999px;background:#ffd54a;color:#1a1033}
+.hl-ver-g{margin-top:6px}
+.hl-ver-gt{font-weight:800;font-size:.92em;opacity:.9}
+.hl-ver ul{margin:3px 0 0;padding-left:20px}
+.hl-ver li{margin:3px 0}
+@media (max-width:560px){.hl-table td:first-child{white-space:normal}}
+.pane h3{scroll-margin-top:122px}@media print{header{position:static}.pane{display:block!important;page-break-after:always}nav.tabs{display:none}}</style></head><body><header><h1>📖 Kosmoquiz — Tutoriels &amp; nouveautés<small>version du 21/12/2026</small></h1><nav class="tabs"><a class="tab" href="#tags" data-t="tags">🏷 Les étiquettes</a><a class="tab" href="#questions" data-t="questions">✏️ Les questions</a><a class="tab" href="#play" data-t="play">🎮 Lancer une partie</a><a class="tab" href="#online" data-t="online">🌐 Jouer en ligne</a><a class="tab" href="#patch" data-t="patch">🆕 Patchnote</a></nav></header><main><section class="pane" id="pane-tags"><h2 class="hl-h2">🏷 Les étiquettes</h2><div class="hl-sub muted">Classer ses questions pour mieux les retrouver et choisir ce qu'on joue</div><nav class="hl-toc" aria-label="Sommaire"><a href="#tags-main" data-hl-toc="tags-main">1. Les 14 catégories principales</a><a href="#tags-add" data-hl-toc="tags-add">2. Mettre des étiquettes sur une question</a><a href="#tags-manage" data-hl-toc="tags-manage">3. Gérer les étiquettes</a><a href="#tags-links" data-hl-toc="tags-links">4. Les liens : « Inclut automatiquement »</a><a href="#tags-levels" data-hl-toc="tags-levels">5. Les niveaux : du plus large au plus précis</a><a href="#tags-bulk" data-hl-toc="tags-bulk">6. Étiqueter beaucoup de questions d'un coup</a></nav><div class="hl-body">
+<p class="hl-lead">Les étiquettes rangent tes questions par thème : <b>Histoire</b>, <b>Napoléon</b>, <b>Football</b>… Elles servent à filtrer une partie, à chercher une question, au Trivial Pursuit, aux statistiques et aux exports.</p>
+
+<h3 id="tags-main">1. Les 14 catégories principales</h3>
+<p>Elles sont fixes et identiques pour tout le monde : on ne peut ni les renommer ni les supprimer.</p>
+<div class="hl-chips"><span>Géographie</span><span>Sport</span><span>Histoire</span><span>Science et Technique</span><span>Nature</span><span>Art</span><span>Personnalité</span><span>Culture générale</span><span>Religions et mythes</span><span>Jeux Vidéos</span><span>Cinéma</span><span>Gastronomie</span><span>Philosophie &amp; littérature</span><span>Anime/manga</span></div>
+<div class="hl-tip">💡 Le plus simple : chaque question a au moins une catégorie principale, directement ou par un lien (voir plus bas).</div>
+
+<h3 id="tags-add">2. Mettre des étiquettes sur une question</h3>
+<ol class="hl-steps">
+<li>Dans <b class="hl-btn">✏️ Créer une question</b>, va au champ <b>Étiquettes</b>.</li>
+<li>Tape quelques lettres puis clique sur l'étiquette proposée, ou appuie sur <kbd>Entrée</kbd>. Si elle n'existe pas encore, elle est créée.</li>
+<li>Mets-en autant que tu veux : <i>Histoire</i>, <i>France</i>, <i>Napoléon</i>…</li>
+</ol>
+<div class="hl-tip">💡 Pas besoin de retaper les étiquettes « évidentes » : les <b>liens</b> les ajoutent tout seuls.</div>
+
+<h3 id="tags-manage">3. Gérer les étiquettes</h3>
+<p>Accueil → <b class="hl-btn">🏷 Étiquettes</b>.</p>
+<ul>
+<li><b>Créer</b> : tape un nom, choisis son niveau, puis <b>Créer</b>.</li>
+<li><b>Étiquette à gérer</b> : choisis-en une pour régler son niveau, ses liens, la renommer ou la supprimer.</li>
+<li><b>Renommer</b> : si tu donnes le nom d'une étiquette qui existe déjà, le jeu te propose de fusionner les deux (questions, liens et statistiques compris).</li>
+<li><b>Supprimer</b> (clique deux fois pour confirmer) : l'étiquette est retirée de toutes les questions. Les questions, elles, restent.</li>
+</ul>
+
+
+<h3 id="tags-links">4. Les liens : « Inclut automatiquement »</h3>
+<p>Un lien ajoute d'autres étiquettes automatiquement. Par exemple, <b>Napoléon</b> → <i>Histoire</i>, <i>France</i>, <i>Personnalité</i> : chaque question « Napoléon » compte aussi dans Histoire, France et Personnalité.</p>
+<ol class="hl-steps">
+<li>Dans <b>Étiquette à gérer</b>, choisis l'étiquette (ex. Napoléon).</li>
+<li>Dans <b>Inclut automatiquement → Ajouter un lien</b>, tape l'étiquette à relier et clique dessus (✓ = déjà liée ; un nouveau clic la délie).</li>
+<li>Clique sur <b>✔ Enregistrer</b>.</li>
+</ol>
+<ul>
+<li>Les liens comptent aussi pour les questions <b>déjà créées</b> : filtres, recherche, statistiques, export Anki.</li>
+<li><b>Incluse automatiquement par</b> montre l'inverse : quelles étiquettes ajoutent celle-ci.</li>
+<li>Sur une question précise, tu peux retirer une étiquette ajoutée par un lien : elle reste retirée pour cette question seulement.</li>
+<li><b>🔗 Vue d'ensemble des liens</b> les montre tous d'un coup.</li>
+<li><b>🔗 Écrire les liens dans toutes les questions</b> ajoute vraiment ces étiquettes dans chaque question (utile avant un export). Sans ce bouton, les liens marchent déjà en arrière-plan.</li>
+</ul>
+
+<h3 id="tags-levels">5. Les niveaux : du plus large au plus précis</h3>
+<p>① Catégorie principale → ② Sous-catégorie → ③ Catégorie spécifique → ④ Niche → ⑤ Domaine unique.</p>
+<div class="hl-ex">Exemple : ① Histoire → ② Révolution française → ③ Napoléon → ④ Bataille d'Austerlitz.</div>
+<ul>
+<li>La carte <b>📚 Étiquettes par niveau</b> range tout ça ; clique sur une étiquette pour la gérer.</li>
+<li>Les niveaux servent au tri, au filtre « Niveaux de catégories autorisés » et au Trivial Pursuit (option « Globaliser les sous-catégories »).</li>
+<li>En haut de cette carte, un message dit combien de questions <b>ne sont reliées à aucune catégorie principale</b>. <b>👀 Voir ces questions</b> les affiche directement.</li>
+</ul>
+
+<h3 id="tags-bulk">6. Étiqueter beaucoup de questions d'un coup</h3>
+<ol class="hl-steps">
+<li>Ouvre <b class="hl-btn">📚 Mes questions</b> et sélectionne des questions : clic sur chaque question, <kbd>Maj</kbd>+clic pour une plage, ou <b>Tout sélectionner</b>.</li>
+<li>Dans la barre du bas, clique sur <b>🏷️ Étiquettes</b> : un clic sur une étiquette l'ajoute (ou la retire) pour toute la sélection.</li>
+<li><b>🧹 Supprimer toutes les étiquettes</b> vide les étiquettes des questions sélectionnées. Les étiquettes restent disponibles.</li>
+</ol>
+<div class="hl-tip">💡 Dans <b>Mes questions → Autres filtres</b>, choisis « Non reliées aux catégories principales », puis <b>Tout sélectionner</b> et ajoute la bonne catégorie en deux clics.</div>
+</div></section><section class="pane" id="pane-questions"><h2 class="hl-h2">✏️ Les questions</h2><div class="hl-sub muted">Créer, retrouver, modifier, dupliquer et partager</div><nav class="hl-toc" aria-label="Sommaire"><a href="#q-create" data-hl-toc="q-create">1. Créer une question</a><a href="#q-types" data-hl-toc="q-types">2. Les types de questions</a><a href="#q-img" data-hl-toc="q-img">3. Les éditeurs d'image (zones et repère)</a><a href="#q-list" data-hl-toc="q-list">4. Mes questions : chercher, filtrer, modifier</a><a href="#q-dup" data-hl-toc="q-dup">5. Dupliquer</a><a href="#q-bulk" data-hl-toc="q-bulk">6. Agir sur plusieurs questions</a><a href="#q-packs" data-hl-toc="q-packs">7. Les Packs</a><a href="#q-share" data-hl-toc="q-share">8. Partager, importer, sauvegarder</a></nav><div class="hl-body">
+<p class="hl-lead">Accueil → <b class="hl-btn">✏️ Créer une question</b> pour en ajouter une, et <b class="hl-btn">📚 Mes questions</b> pour toutes les consulter.</p>
+
+<h3 id="q-create">1. Créer une question</h3>
+<ol class="hl-steps">
+<li>Écris la <b>question</b>, choisis le <b>type</b> (voir le tableau), remplis la réponse.</li>
+<li>Ajoute des <b>étiquettes</b> et une <b>difficulté</b> (de Bébé à Impossible : plus c'est dur, plus ça rapporte).</li>
+<li>Clique sur <b>Ajouter</b>.</li>
+</ol>
+<div class="hl-tip">✨ <b>Création guidée</b> (interrupteur en haut du formulaire) : une étape à la fois, plus simple pour commencer. Désactive-la pour avoir tout le formulaire d'un coup.</div>
+<p><b>En option</b> sur chaque question :</p>
+<ul>
+<li><b>Média</b> : une image ou un son (MP3) à regarder ou écouter avant de répondre.</li>
+<li><b>💡 Explication / anecdote</b>, <b>Source</b> : affichées après la réponse.</li>
+<li><b>🖼️ Image montrée après la réponse</b> : une carte, une photo, un schéma.</li>
+<li><b>🔎 Indice</b> : utilisé par le joker Indice.</li>
+</ul>
+<div class="hl-tip">▶ <b>Tester la question</b> (à côté de « Ajouter ») : la question se joue tout de suite, comme pour un joueur, sans rien enregistrer. <b>↩ Retour à la question</b> te ramène au formulaire tel quel. Le même bouton existe sur chaque question de Mes questions.</div>
+
+
+<h3 id="q-types">2. Les types de questions</h3>
+<table class="hl-table">
+<tr><th>Type</th><th>Comment on joue</th></tr>
+<tr><td>Réponse écrite</td><td>Le joueur écrit la réponse. Les petites fautes sont tolérées. Tu peux donner d'autres réponses acceptées (une par ligne), et des mots facultatifs entre parenthèses : « (Le, La) chat ».</td></tr>
+<tr><td>À la louche</td><td>Une estimation chiffrée : plus on est proche, plus on gagne.</td></tr>
+<tr><td>QCM</td><td>Plusieurs propositions, une ou plusieurs bonnes. Moins il y a de bonnes réponses parmi les choix, plus ça rapporte.</td></tr>
+<tr><td>Vrai / Faux</td><td>Simple et rapide.</td></tr>
+<tr><td>Carré / Duo / Cash</td><td>Le joueur choisit : 4 propositions (Carré, ÷2), 2 propositions (Duo, ÷10) ou réponse écrite sans aide (Cash, points complets).</td></tr>
+<tr><td>Liste</td><td>Citer un maximum d'éléments (ex. les pays d'Europe). <b>Chaque bonne réponse rapporte des points</b>, même sans tout trouver.</td></tr>
+<tr><td>Remettre dans l'ordre</td><td>Chronologie, classement… On glisse les éléments. Tu peux mettre une <b>photo</b> par élément, cacher les textes jusqu'à la réponse, et choisir une frise <b>verticale ou horizontale</b>.</td></tr>
+<tr><td>Associer</td><td>Relier des paires (France = Paris), avec photos possibles.</td></tr>
+<tr><td>Je suis…</td><td>Un texte qui se dévoile petit à petit : plus on trouve tôt, plus on gagne.</td></tr>
+<tr><td>Cliquer sur l'image</td><td>Tu détoures des zones sur une image (une ou plusieurs bonnes). À la fin, leurs noms s'affichent ; option pour afficher le nom de toutes les zones, et taille du texte.</td></tr>
+<tr><td>Placer sur l'image</td><td>Le joueur pose un repère 📍 (ex. une ville sur une carte). Trois cercles autour de la cible : vert = Cash, jaune = Carré, orange = Duo. Option : un texte écrit à côté de la bonne position à la fin (ex. « Lyon »).</td></tr>
+</table>
+
+<h3 id="q-img">3. Les éditeurs d'image (zones et repère)</h3>
+<ul>
+<li><b>Zoomer là où tu veux</b> : <kbd>Ctrl</kbd> + molette sous la souris, ou pincer avec deux doigts. Les boutons − / + zooment sur la cible ou la zone en cours.</li>
+<li><b>Se déplacer</b> une fois zoomé : glisser l'image (Placer sur l'image), clic droit ou molette enfoncée + glisser, <kbd>Espace</kbd> + glisser, le bouton ✋, deux doigts.</li>
+<li><b>Vue d'ensemble</b> : la miniature en bas à droite montre où tu es ; clique ou glisse dedans pour aller ailleurs.</li>
+</ul>
+
+<h3 id="q-list">4. Mes questions : chercher, filtrer, modifier</h3>
+<ul>
+<li><b>Recherche</b> partout, ou seulement dans la question, la réponse ou les étiquettes.</li>
+<li><b>Filtres</b> : type, difficulté, étiquette, et « Autres filtres » (avec image, jamais jouées, souvent ratées, non reliées aux catégories principales…). Plus un <b>tri</b>.</li>
+<li>Sur chaque question : <b>Modifier</b>, <b>📄 Dupliquer</b>, <b>Supprimer</b> (clique deux fois pour confirmer).</li>
+</ul>
+
+
+<h3 id="q-dup">5. Dupliquer</h3>
+<ul>
+<li><b>Une question</b> : <b>📄 Dupliquer</b> ouvre le formulaire avec une copie (image, étiquettes, explication comprises). Modifie ce que tu veux puis <b>➕ Ajouter la copie</b> : la nouvelle question se place juste après l'originale, qui ne change pas.</li>
+<li><b>Une sélection</b> : <b>📄 Dupliquer</b> dans la barre de sélection crée une copie de chaque question d'un coup ; les copies sont ensuite sélectionnées.</li>
+</ul>
+
+<h3 id="q-bulk">6. Agir sur plusieurs questions</h3>
+<p>Sélectionne des questions (clic, <kbd>Maj</kbd>+clic, <b>Tout sélectionner</b>). La barre du bas propose :</p>
+<ul>
+<li><b>🏷️ Étiquettes</b> : ajouter, retirer ou tout supprimer.</li>
+<li><b>📦 Pack</b> : ranger la sélection dans un Pack.</li>
+<li><b>📄 Dupliquer</b>.</li>
+<li><b>⚙️ Autres actions</b> : changer la difficulté, supprimer la sélection…</li>
+</ul>
+
+<h3 id="q-packs">7. Les Packs</h3>
+<p>Un Pack est un lot de questions que tu choisis <b>par étiquettes</b> (il se remplit tout seul avec les nouvelles questions) et/ou <b>une par une</b>. Il sert surtout à apporter tes questions dans une partie à plusieurs ou en ligne. Accès : <b>📦 Mes Packs</b> (Lancer une partie → En ligne) ou depuis une sélection. Un Pack peut aussi s'exporter en fichier 💾.</p>
+
+<h3 id="q-share">8. Partager, importer, sauvegarder</h3>
+<p>Accueil → <b class="hl-btn">📤 Exporter</b> :</p>
+<ul>
+<li><b>Exporter / importer des questions (JSON)</b> : quelqu'un d'autre les ajoute à son jeu sans écraser les siennes.</li>
+<li><b>📋 Importer depuis un tableur</b> (Excel, Google Sheets, CSV) : une ligne = une question ; un modèle est téléchargeable.</li>
+<li><b>Exporter vers Anki</b> : pour réviser sur AnkiDroid ou Anki.</li>
+<li><b>Sauvegarde complète</b> : tout le jeu, pour changer d'appareil.</li>
+</ul>
+<p><b class="hl-btn">🧩 Mini Quiz</b> : choisis des questions et exporte un <b>quiz jouable en un seul fichier HTML</b> (avec thème et chrono), ou imprime un quiz papier.</p>
+</div></section><section class="pane" id="pane-play"><h2 class="hl-h2">🎮 Lancer une partie</h2><div class="hl-sub muted">Modes, filtres, chrono, jokers et points</div><nav class="hl-toc" aria-label="Sommaire"><a href="#p-mode" data-hl-toc="p-mode">1. Mode de jeu</a><a href="#p-players" data-hl-toc="p-players">2. Joueurs</a><a href="#p-filter" data-hl-toc="p-filter">3. Choisir les questions</a><a href="#p-opts" data-hl-toc="p-opts">4. Options</a><a href="#p-points" data-hl-toc="p-points">5. Comment on gagne des points</a><a href="#p-other" data-hl-toc="p-other">6. Les autres façons de jouer</a></nav><div class="hl-body">
+<p class="hl-lead">Accueil → <b class="hl-btn">🎮 Lancer une partie</b>. Règle ta partie de haut en bas, puis <b>Démarrer ▶</b>.</p>
+
+<h3 id="p-mode">1. Mode de jeu</h3>
+<ul>
+<li><b>🎯 Classique</b> : un nombre de questions fixé.</li>
+<li><b>💀 Mort subite</b> : les questions s'enchaînent jusqu'à la première erreur (ou la fin du temps si le chrono est actif).</li>
+<li><b>⏱ Contre-la-montre</b> : un maximum de bonnes réponses en 30 s, 60 s, 90 s ou 2 min ; on passe à la question suivante automatiquement.</li>
+</ul>
+<p class="muted">À plusieurs (même écran ou en ligne), seul le mode Classique est disponible.</p>
+
+<h3 id="p-players">2. Joueurs</h3>
+<ul>
+<li><b>👤 Solo</b> : la partie compte dans tes statistiques et ta révision.</li>
+<li><b>👥 Plusieurs joueurs</b> (2 à 6, sur le même écran) : chacun répond à son tour, avec ses points et ses jokers ; podium à la fin.</li>
+<li><b>🌐 En ligne</b> : chacun sur son appareil (voir le tutoriel « Jouer en ligne »).</li>
+</ul>
+
+<h3 id="p-filter">3. Choisir les questions</h3>
+<ul>
+<li><b>Étiquettes autorisées</b> : aucune cochée = toutes. Avec au moins 2 étiquettes, choisis :
+  <ul><li><b>Au moins une de ces étiquettes</b> : Histoire <i>ou</i> Sport ;</li>
+  <li><b>Toutes ces étiquettes à la fois</b> : seulement les questions qui ont Histoire <i>et</i> France.</li></ul></li>
+<li><b>Étiquettes interdites</b> : même choix. « Toutes à la fois » n'écarte que les questions qui ont <i>toutes</i> les étiquettes interdites.</li>
+<li><b>Types</b>, <b>difficultés</b> et <b>niveaux de catégories</b> autorisés.</li>
+<li>Dès que tu choisis 2 étiquettes ou plus, une ligne indique combien de questions restent avec tes réglages.</li>
+</ul>
+
+<h3 id="p-opts">4. Options</h3>
+<ul>
+<li><b>Chronomètre par question</b> et son temps. Les questions <b>Liste</b>, <b>Remettre dans l'ordre</b> et <b>Associer</b> ont <b>deux fois ce temps</b> (partout : solo, à plusieurs, en ligne, mini-jeux, mini quiz exportés).</li>
+<li><b>Difficulté croissante</b> : du plus simple au plus dur.</li>
+<li><b>🏷 Afficher le thème des questions</b> : pendant la question, un badge montre la catégorie principale et, entre parenthèses, ses sous-thèmes les plus proches. Ex. une question « Waterloo » liée à Napoléon → Premier Empire → Histoire affiche « Histoire (Premier Empire) ». Si deux sous-thèmes sont au même niveau, les deux sont affichés.</li>
+<li><b>🔁 Mode révision</b> : seulement les questions à revoir (ratées, à revoir après 1, 3, 7, 14, 30 puis 60 jours, jamais posées), les plus urgentes d'abord.</li>
+<li><b>🃏 Jokers</b> : 50/50 (retire la moitié des mauvaises propositions) et Indice (affiche l'indice de la question). Un joker utilisé divise par 2 les points de la question. Mettre 0 pour les désactiver.</li>
+</ul>
+
+
+<h3 id="p-points">5. Comment on gagne des points</h3>
+<ul>
+<li>Chaque difficulté a son barème (de 0,5 pt pour Bébé à 10 pts pour Impossible, par défaut).</li>
+<li><b>Carré / Duo / Cash</b> : Cash = points complets, Carré = ÷2, Duo = ÷10.</li>
+<li><b>Liste</b> : des points pour chaque bonne réponse trouvée.</li>
+<li><b>Remettre dans l'ordre</b> / <b>Associer</b> : tout juste = points complets ; sinon une partie, selon les éléments bien placés.</li>
+<li><b>Placer sur l'image</b> : cercle vert = Cash, jaune = Carré, orange = Duo, au-delà = 0.</li>
+<li>Les barèmes et les difficultés se personnalisent dans <b>⚙ Réglages → 🏅 Barèmes des points</b>.</li>
+</ul>
+
+<h3 id="p-other">6. Les autres façons de jouer</h3>
+<ul>
+<li><b class="hl-btn">📅 Défi du jour</b> : 10 questions par jour, pour garder sa série 🔥.</li>
+<li><b class="hl-btn">🔁 Réviser</b> : lance directement une révision.</li>
+<li><b class="hl-btn">🎲 Mini-jeux</b> (bouton flottant) :
+  <ul><li><b>Trivial Pursuit</b> : plateau, dés et camemberts, 2 à 6 joueurs (aussi en ligne) ;</li>
+  <li><b>Quiz RPG</b> : aventure solo, combats, or et boss ;</li>
+  <li><b>Bataille de connaissance</b> : 2 à 4 joueurs, cartes et PV, avec des ORDI, en ligne ;</li>
+  <li><b>Qui veut gagner des millions ?</b> : 15, 10 ou 5 questions de plus en plus dures, paliers, jokers, cagnotte personnelle et trophées à collectionner.</li></ul></li>
+</ul>
+</div></section><section class="pane" id="pane-online"><h2 class="hl-h2">🌐 Jouer en ligne</h2><div class="hl-sub muted">Héberger, rejoindre, apporter ses questions</div><nav class="hl-toc" aria-label="Sommaire"><a href="#o-host" data-hl-toc="o-host">1. Héberger une partie</a><a href="#o-join" data-hl-toc="o-join">2. Rejoindre une partie</a><a href="#o-qs" data-hl-toc="o-qs">3. Les questions de la partie</a><a href="#o-time" data-hl-toc="o-time">4. Chrono et réponses</a><a href="#o-mg" data-hl-toc="o-mg">5. Mini-jeux en ligne</a><a href="#o-upd" data-hl-toc="o-upd">6. Mises à jour</a><a href="#o-help" data-hl-toc="o-help">7. Si ça ne se connecte pas</a></nav><div class="hl-body">
+<p class="hl-lead">Jusqu'à <b>8 joueurs</b>, chacun sur son appareil, <b>sans compte ni serveur</b> : un simple code de partie suffit. Tout le monde répond à la même question en même temps. Ces parties ne comptent pas dans les statistiques.</p>
+
+<h3 id="o-host">1. Héberger une partie</h3>
+<ol class="hl-steps">
+<li><b>🎮 Lancer une partie</b> → Joueurs : <b>🌐 En ligne</b>.</li>
+<li>Règle les étiquettes, types et difficultés : ils s'appliquent à <b>tes</b> questions.</li>
+<li>Clique sur <b>🏠 Héberger une partie en ligne ▶</b>.</li>
+<li>Un <b>code de partie</b> apparaît (ex. <code>K7M-2QX</code>) : <b>📋 Copier</b>, puis envoie-le à tes amis (message, mail…).</li>
+<li><b>Garde cette page ouverte</b> : les joueurs arrivent tout seuls dans le salon.</li>
+<li>Règle le <b>nombre de questions</b> et le <b>temps</b>, puis <b>▶ Lancer la partie</b>.</li>
+</ol>
+
+<h3 id="o-join">2. Rejoindre une partie</h3>
+<ol class="hl-steps">
+<li><b>🎮 Lancer une partie</b> → <b>🌐 En ligne</b> → <b>🔗 Rejoindre une partie</b>.</li>
+<li>Écris ton nom, colle le code reçu, valide. C'est connecté en quelques secondes.</li>
+<li>Attends que l'hôte lance la partie.</li>
+</ol>
+
+
+<h3 id="o-qs">3. Les questions de la partie</h3>
+<ul>
+<li><b>Mes questions</b> (côté hôte) : celles qui passent les réglages de partie, ou seulement tes Packs.</li>
+<li><b>Les Packs des joueurs</b> : chaque invité peut cocher ses Packs à apporter. Ils apparaissent à côté de son nom ; l'hôte choisit lesquels utiliser.</li>
+<li><b>📂 Ajouter le Pack d'une autre personne</b> : charge un fichier de Pack reçu.</li>
+<li>Les types et difficultés choisis par l'hôte s'appliquent à tous les Packs. Les doublons sont évités.</li>
+</ul>
+
+<h3 id="o-time">4. Chrono et réponses</h3>
+<ul>
+<li><b>Avec chrono</b> : une bonne réponse rapide rapporte jusqu'à <b>50 % de points en plus</b> ⚡. Les questions Liste, Remettre dans l'ordre et Associer ont deux fois le temps.</li>
+<li><b>Sans chrono</b> : la réponse s'affiche quand tout le monde a répondu. L'hôte peut aussi cliquer sur <b>Révéler maintenant</b> pour ne pas attendre les retardataires.</li>
+<li><b>Listes</b> : chaque réponse trouvée compte, même si la réponse est révélée avant ton « Terminer ».</li>
+<li>À la fin de chaque question, tu vois <b>ce que chaque joueur a répondu</b> 💬 et ses points, puis le classement (et le classement final à la fin de la partie).</li>
+</ul>
+
+<h3 id="o-mg">5. Mini-jeux en ligne</h3>
+<ul>
+<li><b>Trivial Pursuit</b> : <b>🌐 Héberger en ligne</b> / <b>🔗 Rejoindre en ligne</b> dans la préparation de la partie. L'hôte choisit les camemberts.</li>
+<li><b>Bataille de connaissance</b> : 2 à 4 joueurs ; l'hôte peut compléter avec des ORDI. Les cartes tirent leurs questions dans les sources cochées.</li>
+</ul>
+
+<h3 id="o-upd">6. Mises à jour</h3>
+<ul>
+<li><b>Automatiques</b> : au lancement, le jeu regarde s'il existe une version plus récente sur son site. Sur la version PC, elle s'installe toute seule quand tu es sur l'accueil ; sinon un bandeau propose <b>⬇ Installer maintenant</b>. Réglage dans <b>⚙ Réglages → 🔄 Mises à jour</b>.</li>
+<li><b>Jouer en ligne</b>, sans rien installer et toujours à jour : <code>https://elevn1111.github.io/kosmoquiz/</code> (les questions y sont enregistrées à part : utilise 💾 Sauvegarder puis importe la sauvegarde pour les y retrouver).</li>
+<li>Si un joueur a une version plus récente, le salon propose <b>⬇ Mettre à jour mon jeu</b> : la nouvelle version passe directement d'un joueur à l'autre. Tes questions, profils et statistiques sont gardés.</li>
+<li>Sur la version PC (1.4.0 ou plus), elle s'installe toute seule. Sinon, enregistre le fichier puis <b>⚙ → Version PC → « Mettre à jour le jeu »</b>.</li>
+</ul>
+
+<h3 id="o-help">7. Si ça ne se connecte pas</h3>
+<ul>
+<li>Vérifie le code (6 caractères, ex. K7M-2QX) et que l'hôte a toujours la page ouverte.</li>
+<li>Essaie <b>Connexion sans relais</b> : l'hôte crée une <b>invitation</b> (long code <code>KQI…</code>) et l'envoie. L'invité la colle et renvoie son <b>code réponse</b> (<code>KQR…</code>), que l'hôte colle dans l'invitation.</li>
+<li>Certains réseaux (entreprise, école) bloquent les connexions directes : essaie un autre réseau, par exemple le partage de connexion d'un téléphone.</li>
+</ul>
+</div></section><section class="pane" id="pane-patch"><h2 class="hl-h2">🆕 Patchnote</h2><p class="hl-lead">Les nouveautés et corrections de Kosmoquiz, de la plus récente à la plus ancienne. Ta version : <b>21/12/2026</b>.</p><section class="hl-ver hl-ver-new"><div class="hl-ver-h"><span class="hl-ver-d">21 décembre 2026</span><span class="hl-ver-t">Mises à jour automatiques</span><span class="hl-badge">Dernière version</span></div><div class="hl-ver-g"><div class="hl-ver-gt">🆕 Nouveau</div><ul><li>🔄 Le jeu se met à jour tout seul : au lancement (puis toutes les 6 h), il regarde sur le site du jeu s'il existe une version plus récente. Sur la version PC, elle s'installe toute seule quand tu es sur l'accueil (tes données ne sont pas touchées) ; sinon, un bandeau propose « Installer maintenant ». Dans un navigateur, le bandeau propose de la télécharger.</li><li>⚙ Réglages → 🔄 Mises à jour : choisir entre installation automatique et « me demander », et « Vérifier maintenant ».</li><li>🌐 Le jeu est aussi jouable directement en ligne, toujours à jour : https://elevn1111.github.io/kosmoquiz/</li></ul></div></section><section class="hl-ver"><div class="hl-ver-h"><span class="hl-ver-d">20 décembre 2026</span><span class="hl-ver-t">Tutoriels, tester une question, thème affiché, réponses en ligne</span></div><div class="hl-ver-g"><div class="hl-ver-gt">🆕 Nouveau</div><ul><li>▶ « Tester la question » : dans le formulaire (et sur chaque question de Mes questions), joue la question tout de suite pour la voir comme un joueur. Rien n'est enregistré, et « ↩ Retour à la question » ramène au formulaire intact.</li><li>🏷 Le thème s'affiche pendant les questions : la catégorie principale, puis entre parenthèses ses sous-thèmes les plus proches (tous ceux de même niveau). Désactivable dans les réglages de partie.</li><li>📖 Rubrique « Tutoriels &amp; nouveautés » (bouton en bas de l'accueil) : étiquettes, questions, lancement de partie et jeu en ligne, plus ce patchnote. Consultable aussi dans un autre onglet.</li><li>📄 Dupliquer une question (le formulaire s'ouvre avec la copie) ou toute une sélection d'un coup.</li><li>🗺️ « Placer sur l'image » : un texte peut s'afficher à côté de la bonne position à la fin (ex. « Lyon »), en petit, moyen ou grand. Il sert aussi de bonne réponse dans la liste.</li><li>🔤 « Cliquer sur l'image » : taille du texte des noms de zones au choix.</li></ul></div><div class="hl-ver-g"><div class="hl-ver-gt">✨ Amélioré</div><ul><li>💬 En ligne : à la fin de chaque question, on voit ce que chaque joueur a répondu.</li><li>⏱ Les questions « Liste », « Remettre dans l'ordre » et « Associer » ont deux fois le temps du chrono : en solo, à plusieurs, en ligne, dans les mini-jeux et les mini quiz exportés.</li><li>🔍 Éditeurs d'image : zoom sous la souris (Ctrl + molette, pincer), déplacement dans l'image zoomée (glisser, clic droit, Espace, ✋, deux doigts) et vue d'ensemble façon loupe. Les boutons − / + zooment sur la cible.</li></ul></div></section><section class="hl-ver"><div class="hl-ver-h"><span class="hl-ver-d">18 décembre 2026</span><span class="hl-ver-t">Catégories, étiquettes et frises</span></div><div class="hl-ver-g"><div class="hl-ver-gt">🆕 Nouveau</div><ul><li>🏷 Trois changements de catégories principales (il y en a maintenant 14) : nouvelles « Philosophie &amp; littérature » et « Anime/manga », et « Science » devient « Science et Technique ». Tes questions, statistiques, réglages et trophées sont convertis automatiquement.</li><li>🔌 Filtre « Non reliées aux catégories principales » dans Mes questions, et rappel dans la carte des niveaux d'étiquettes.</li><li>🧹 « Supprimer toutes les étiquettes » d'une sélection de questions.</li><li>🚫 Étiquettes interdites : « au moins une » ou « toutes à la fois ».</li><li>🏷 Zones à cliquer : option pour afficher le nom de toutes les zones à la fin.</li></ul></div><div class="hl-ver-g"><div class="hl-ver-gt">✨ Amélioré</div><ul><li>↔️ Frise horizontale : la zone de jeu s'élargit pour voir toute la frise sans défiler.</li></ul></div><div class="hl-ver-g"><div class="hl-ver-gt">🐛 Corrigé</div><ul><li>📝 Questions « Liste » en ligne : un point de difficulté par bonne réponse (avant : 1 point fixe, ou 0 si la réponse était révélée avant « Terminer »).</li></ul></div></section><section class="hl-ver"><div class="hl-ver-h"><span class="hl-ver-d">Décembre 2026</span><span class="hl-ver-t">Deux nouveaux mini-jeux et plein d'outils</span></div><div class="hl-ver-g"><div class="hl-ver-gt">🎲 Mini-jeux</div><ul><li>⚔️ Bataille de connaissance : 2 à 4 joueurs en ligne, cartes d'attaque et de défense, PV, ORDI (qui se trompent dans la bonne catégorie), cartes avancées dont le Rayon affaiblissant, configurations enregistrées, Packs des autres joueurs.</li><li>💰 Qui veut gagner des millions ? : plateau télé avec caméra, 15/10/5 questions, paliers, jokers (Indice, Avis du public, Appel à un ami), cagnotte personnelle par profil, trophées et médailles générés (pierre à diamant selon la difficulté, nommés si un seul thème), étagères, recherche et détail de chaque trophée.</li></ul></div><div class="hl-ver-g"><div class="hl-ver-gt">🆕 Nouveau</div><ul><li>📚 Rubrique « Mes questions » sur l'accueil ; le bouton « Personnaliser » devient « ✏️ Créer une question ».</li><li>🖼️ « Remettre dans l'ordre » : une photo par élément, textes cachés au choix, frise verticale ou horizontale, cartes à prendre en main et glisser.</li><li>✅ Étiquettes autorisées : « toutes à la fois » pour ne jouer que les questions qui ont chacune des étiquettes choisies.</li></ul></div></section></section></main><script>(function(){var T=document.querySelectorAll('.tab'),P=document.querySelectorAll('.pane');function go(id){var ok=false;P.forEach(function(p){var on=p.id==='pane-'+id;p.classList.toggle('sel',on);if(on)ok=true;});if(!ok)return go('tags');T.forEach(function(t){t.classList.toggle('sel',t.dataset.t===id);});}
+document.addEventListener('click',function(e){var a=e.target.closest('.tab');if(a){e.preventDefault();history.replaceState(null,'','#'+a.dataset.t);go(a.dataset.t);window.scrollTo(0,0);return;}var c=e.target.closest('[data-hl-toc]');if(c){e.preventDefault();var el=document.getElementById(c.dataset.hlToc);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}});
+go((location.hash||'#tags').slice(1));})();</script></body></html>
