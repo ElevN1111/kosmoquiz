@@ -900,6 +900,45 @@ details.dts-th summary::-webkit-details-marker{display:none;}
   .dts-overlay.peek{align-items:flex-end;padding-bottom:22px;}
 }
 @media (max-width:900px){.dts-board-wrap{min-height:0;padding:4px;}}
+.dts-cardsel{margin:2px 0 10px 30px;padding:10px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);}
+.dts-cardsel-h{font-weight:900;font-size:.85rem;margin:2px 0 6px;}
+.dts-cardsel-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;}
+.dts-cchip{padding:5px 10px;border-radius:999px;border:1px dashed rgba(255,255,255,.25);background:transparent;color:var(--muted);font:800 .8rem 'Nunito',system-ui,sans-serif;cursor:pointer;text-decoration:line-through;opacity:.65;}
+.dts-cchip.on{border-style:solid;border-color:var(--gold);background:rgba(255,213,74,.12);color:#fff;text-decoration:none;opacity:1;}
+.dts-cchip:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+.dts-botrow{background:rgba(94,200,255,.06);border-radius:12px;padding:3px 6px;}
+.dts-boti{font-size:1.2rem;}
+.dts-skill{width:auto;flex:none;padding:6px 8px;}
+.dts-botq{margin:10px 0 6px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.05);font-weight:700;line-height:1.4;}
+.dts-botres{text-align:center;font-weight:900;font-size:1.1rem;margin:6px 0 4px;}
+.dts-botres.ok{color:var(--good);}
+.dts-botres.ko{color:var(--bad);}
+.dts-overlay.dts-remote .tp-ocard button:not(.dts-peek){opacity:.5;cursor:not-allowed;}
+#dtsBoard.tall .dts-cnum{font-size:13px;}
+.dts-report{margin-top:16px;text-align:left;}
+.dts-awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:12px;}
+.dts-award{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 8px;border-radius:14px;background:rgba(255,213,74,.07);border:1px solid rgba(255,213,74,.35);text-align:center;}
+.dts-award-ico{font-size:1.6rem;}
+.dts-award b{font-size:.82rem;color:var(--gold);}
+.dts-award-who{font-weight:900;color:var(--pc);}
+.dts-award small{color:var(--muted);font-size:.75rem;}
+.dts-rep-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;}
+.dts-rep{padding:12px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);border-top:3px solid var(--pc);}
+.dts-rep-h{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+.dts-rep-h b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.dts-rep-h .dts-pl-dot{width:28px;height:28px;font-size:.85rem;}
+.dts-verdict{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.05);margin-bottom:8px;}
+.dts-verdict>span{font-size:1.3rem;}
+.dts-verdict b{display:block;font-size:.9rem;}
+.dts-verdict small{color:var(--muted);font-size:.78rem;line-height:1.35;}
+.dts-bars{display:flex;flex-direction:column;gap:4px;}
+.dts-bar{display:grid;grid-template-columns:minmax(0,1.3fr) 1fr auto;gap:6px;align-items:center;font-size:.74rem;}
+.dts-bar-l{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.dts-bar-t{height:7px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden;}
+.dts-bar-t i{display:block;height:100%;background:var(--pc);border-radius:9px;}
+.dts-bar-v{font-weight:800;min-width:34px;text-align:right;}
+.dts-rep-th{margin-top:7px;font-size:.78rem;color:var(--muted);}
+
 @media (prefers-reduced-motion:reduce){.dts-pawn.cur>circle,.dts-flipin{animation:none!important;}}
 @media (prefers-reduced-motion:reduce){.mg-fab,.mg-fab-ico,#tpBoard .tp-cell.reach,#tpBoard .tp-pawn.cur>circle:first-child{animation:none!important;}}
 
@@ -3490,6 +3529,10 @@ body[data-fx="off"] .media-box .mc-ico{animation:none !important;}
       <p><b>💀 Mauvaise dose :</b> une carte malus (deux bonnes réponses de suite, les autres choisissent ta difficulté, pas de petite dose, sujet mystère, chrono serré, marche arrière). Tant que tu restes sur une de ces cases, tu repioches une carte au tour suivant.</p>
       <p><b>🎬 Qui commence ?</b> Une carte donne un critère (« la personne la plus jeune »…) : touchez le nom de celui ou celle qui correspond. Au premier tour, tout le monde commence par le thème 🤪 Improbables (option).</p>
       <p><b>🃏 Joker :</b> une fois par partie, chacun peut changer le sujet tiré (option).</p>
+      <p><b>🤖 ORDI :</b> ajoute des joueurs ORDI (Débutant, Moyen ou Fort) : ils choisissent leur dose selon leur niveau et jouent tout seuls. La question qu'ils ont reçue et leur résultat s'affichent.</p>
+      <p><b>🌐 En ligne :</b> « Héberger en ligne » dans les réglages, invite tes amis avec le code de la partie : chacun joue sur son appareil, les questions s'affichent chez celui qui répond. Les ORDI sont possibles aussi.</p>
+      <p><b>🃏 Cartes au choix :</b> dans les réglages, touche une carte Bonne ou Mauvaise dose pour la retirer du jeu.</p>
+      <p><b>📊 Bilan :</b> à la fin, chacun voit s'il s'est bien dosé (réussite sur ses propres choix), ses résultats par groupe de difficulté et ses thèmes forts et faibles.</p>
       <p><b>🗺️ Voir le plateau :</b> sur chaque carte et pendant les questions, un bouton cache la carte ou la question pour regarder le plateau.</p>
       <p><b>Carré / Duo / Cash :</b> le mode Duo est interdit dans ce jeu : Carré ou Cash.</p>
       <p><b>🏆 Dose finale :</b> une fois au bout, à ton tour suivant, un sujet est tiré et tu choisis une difficulté à partir de Moyen. Bonne réponse = victoire ! Sinon, nouvelle tentative au tour suivant.</p>
@@ -3647,7 +3690,7 @@ body[data-fx="off"] .media-box .mc-ico{animation:none !important;}
     ***************************************************************************** */function t(t,e){var n,r,i,o,s={label:0,sent:function(){if(1&i[0])throw i[1];return i[1]},trys:[],ops:[]};return o={next:l(0),throw:l(1),return:l(2)},"function"==typeof Symbol&&(o[Symbol.iterator]=function(){return this}),o;function l(o){return function(l){return function(o){if(n)throw new TypeError("Generator is already executing.");for(;s;)try{if(n=1,r&&(i=2&o[0]?r.return:o[0]?r.throw||((i=r.return)&&i.call(r),0):r.next)&&!(i=i.call(r,o[1])).done)return i;switch(r=0,i&&(o=[2&o[0],i.value]),o[0]){case 0:case 1:i=o;break;case 4:return s.label++,{value:o[1],done:!1};case 5:s.label++,r=o[1],o=[0];continue;case 7:o=s.ops.pop(),s.trys.pop();continue;default:if(!(i=s.trys,(i=i.length>0&&i[i.length-1])||6!==o[0]&&2!==o[0])){s=0;continue}if(3===o[0]&&(!i||o[1]>i[0]&&o[1]<i[3])){s.label=o[1];break}if(6===o[0]&&s.label<i[1]){s.label=i[1],i=o;break}if(i&&s.label<i[2]){s.label=i[2],s.ops.push(o);break}i[2]&&s.ops.pop(),s.trys.pop();continue}o=e.call(t,s)}catch(t){o=[6,t],r=0}finally{n=i=0}if(5&o[0])throw o[1];return{value:o[0]?o[1]:void 0,done:!0}}([o,l])}}}var e=function(t,e){this.next=null,this.key=t,this.data=e,this.left=null,this.right=null};function n(t,e){return t>e?1:t<e?-1:0}function r(t,n,r){for(var i=new e(null,null),o=i,s=i;;){var l=r(t,n.key);if(l<0){if(null===n.left)break;if(r(t,n.left.key)<0){var h=n.left;if(n.left=h.right,h.right=n,null===(n=h).left)break}s.left=n,s=n,n=n.left}else{if(!(l>0))break;if(null===n.right)break;if(r(t,n.right.key)>0){h=n.right;if(n.right=h.left,h.left=n,null===(n=h).right)break}o.right=n,o=n,n=n.right}}return o.right=n.left,s.left=n.right,n.left=i.right,n.right=i.left,n}function i(t,n,i,o){var s=new e(t,n);if(null===i)return s.left=s.right=null,s;var l=o(t,(i=r(t,i,o)).key);return l<0?(s.left=i.left,s.right=i,i.left=null):l>=0&&(s.right=i.right,s.left=i,i.right=null),s}function o(t,e,n){var i=null,o=null;if(e){var s=n((e=r(t,e,n)).key,t);0===s?(i=e.left,o=e.right):s<0?(o=e.right,e.right=null,i=e):(i=e.left,e.left=null,o=e)}return{left:i,right:o}}function s(t,e,n,r,i){if(t){r(e+(n?"└── ":"├── ")+i(t)+"\n");var o=e+(n?"    ":"│   ");t.left&&s(t.left,o,!1,r,i),t.right&&s(t.right,o,!0,r,i)}}var l=function(){function l(t){void 0===t&&(t=n),this._root=null,this._size=0,this._comparator=t}return l.prototype.insert=function(t,e){return this._size++,this._root=i(t,e,this._root,this._comparator)},l.prototype.add=function(t,n){var i=new e(t,n);null===this._root&&(i.left=i.right=null,this._size++,this._root=i);var o=this._comparator,s=r(t,this._root,o),l=o(t,s.key);return 0===l?this._root=s:(l<0?(i.left=s.left,i.right=s,s.left=null):l>0&&(i.right=s.right,i.left=s,s.right=null),this._size++,this._root=i),this._root},l.prototype.remove=function(t){this._root=this._remove(t,this._root,this._comparator)},l.prototype._remove=function(t,e,n){var i;return null===e?null:0===n(t,(e=r(t,e,n)).key)?(null===e.left?i=e.right:(i=r(t,e.left,n)).right=e.right,this._size--,i):e},l.prototype.pop=function(){var t=this._root;if(t){for(;t.left;)t=t.left;return this._root=r(t.key,this._root,this._comparator),this._root=this._remove(t.key,this._root,this._comparator),{key:t.key,data:t.data}}return null},l.prototype.findStatic=function(t){for(var e=this._root,n=this._comparator;e;){var r=n(t,e.key);if(0===r)return e;e=r<0?e.left:e.right}return null},l.prototype.find=function(t){return this._root&&(this._root=r(t,this._root,this._comparator),0!==this._comparator(t,this._root.key))?null:this._root},l.prototype.contains=function(t){for(var e=this._root,n=this._comparator;e;){var r=n(t,e.key);if(0===r)return!0;e=r<0?e.left:e.right}return!1},l.prototype.forEach=function(t,e){for(var n=this._root,r=[],i=!1;!i;)null!==n?(r.push(n),n=n.left):0!==r.length?(n=r.pop(),t.call(e,n),n=n.right):i=!0;return this},l.prototype.range=function(t,e,n,r){for(var i=[],o=this._comparator,s=this._root;0!==i.length||s;)if(s)i.push(s),s=s.left;else{if(o((s=i.pop()).key,e)>0)break;if(o(s.key,t)>=0&&n.call(r,s))return this;s=s.right}return this},l.prototype.keys=function(){var t=[];return this.forEach((function(e){var n=e.key;return t.push(n)})),t},l.prototype.values=function(){var t=[];return this.forEach((function(e){var n=e.data;return t.push(n)})),t},l.prototype.min=function(){return this._root?this.minNode(this._root).key:null},l.prototype.max=function(){return this._root?this.maxNode(this._root).key:null},l.prototype.minNode=function(t){if(void 0===t&&(t=this._root),t)for(;t.left;)t=t.left;return t},l.prototype.maxNode=function(t){if(void 0===t&&(t=this._root),t)for(;t.right;)t=t.right;return t},l.prototype.at=function(t){for(var e=this._root,n=!1,r=0,i=[];!n;)if(e)i.push(e),e=e.left;else if(i.length>0){if(e=i.pop(),r===t)return e;r++,e=e.right}else n=!0;return null},l.prototype.next=function(t){var e=this._root,n=null;if(t.right){for(n=t.right;n.left;)n=n.left;return n}for(var r=this._comparator;e;){var i=r(t.key,e.key);if(0===i)break;i<0?(n=e,e=e.left):e=e.right}return n},l.prototype.prev=function(t){var e=this._root,n=null;if(null!==t.left){for(n=t.left;n.right;)n=n.right;return n}for(var r=this._comparator;e;){var i=r(t.key,e.key);if(0===i)break;i<0?e=e.left:(n=e,e=e.right)}return n},l.prototype.clear=function(){return this._root=null,this._size=0,this},l.prototype.toList=function(){return function(t){var n=t,r=[],i=!1,o=new e(null,null),s=o;for(;!i;)n?(r.push(n),n=n.left):r.length>0?n=(n=s=s.next=r.pop()).right:i=!0;return s.next=null,o.next}(this._root)},l.prototype.load=function(t,n,r){void 0===n&&(n=[]),void 0===r&&(r=!1);var i=t.length,o=this._comparator;if(r&&f(t,n,0,i-1,o),null===this._root)this._root=h(t,n,0,i),this._size=i;else{var s=function(t,n,r){var i=new e(null,null),o=i,s=t,l=n;for(;null!==s&&null!==l;)r(s.key,l.key)<0?(o.next=s,s=s.next):(o.next=l,l=l.next),o=o.next;null!==s?o.next=s:null!==l&&(o.next=l);return i.next}(this.toList(),function(t,n){for(var r=new e(null,null),i=r,o=0;o<t.length;o++)i=i.next=new e(t[o],n[o]);return i.next=null,r.next}(t,n),o);i=this._size+i,this._root=u({head:s},0,i)}return this},l.prototype.isEmpty=function(){return null===this._root},Object.defineProperty(l.prototype,"size",{get:function(){return this._size},enumerable:!0,configurable:!0}),Object.defineProperty(l.prototype,"root",{get:function(){return this._root},enumerable:!0,configurable:!0}),l.prototype.toString=function(t){void 0===t&&(t=function(t){return String(t.key)});var e=[];return s(this._root,"",!0,(function(t){return e.push(t)}),t),e.join("")},l.prototype.update=function(t,e,n){var s=this._comparator,l=o(t,this._root,s),h=l.left,u=l.right;s(t,e)<0?u=i(e,n,u,s):h=i(e,n,h,s),this._root=function(t,e,n){return null===e?t:(null===t||((e=r(t.key,e,n)).left=t),e)}(h,u,s)},l.prototype.split=function(t){return o(t,this._root,this._comparator)},l.prototype[Symbol.iterator]=function(){var e,n,r;return t(this,(function(t){switch(t.label){case 0:e=this._root,n=[],r=!1,t.label=1;case 1:return r?[3,6]:null===e?[3,2]:(n.push(e),e=e.left,[3,5]);case 2:return 0===n.length?[3,4]:[4,e=n.pop()];case 3:return t.sent(),e=e.right,[3,5];case 4:r=!0,t.label=5;case 5:return[3,1];case 6:return[2]}}))},l}();function h(t,n,r,i){var o=i-r;if(o>0){var s=r+Math.floor(o/2),l=t[s],u=n[s],f=new e(l,u);return f.left=h(t,n,r,s),f.right=h(t,n,s+1,i),f}return null}function u(t,e,n){var r=n-e;if(r>0){var i=e+Math.floor(r/2),o=u(t,e,i),s=t.head;return s.left=o,t.head=t.head.next,s.right=u(t,i+1,n),s}return null}function f(t,e,n,r,i){if(!(n>=r)){for(var o=t[n+r>>1],s=n-1,l=r+1;;){do{s++}while(i(t[s],o)<0);do{l--}while(i(t[l],o)>0);if(s>=l)break;var h=t[s];t[s]=t[l],t[l]=h,h=e[s],e[s]=e[l],e[l]=h}f(t,e,n,l,i),f(t,e,l+1,r,i)}}const c=(t,e)=>t.ll.x<=e.x&&e.x<=t.ur.x&&t.ll.y<=e.y&&e.y<=t.ur.y,p=(t,e)=>{if(e.ur.x<t.ll.x||t.ur.x<e.ll.x||e.ur.y<t.ll.y||t.ur.y<e.ll.y)return null;const n=t.ll.x<e.ll.x?e.ll.x:t.ll.x,r=t.ur.x<e.ur.x?t.ur.x:e.ur.x;return{ll:{x:n,y:t.ll.y<e.ll.y?e.ll.y:t.ll.y},ur:{x:r,y:t.ur.y<e.ur.y?t.ur.y:e.ur.y}}};let g=Number.EPSILON;void 0===g&&(g=Math.pow(2,-52));const a=g*g,y=(t,e)=>{if(-g<t&&t<g&&-g<e&&e<g)return 0;const n=t-e;return n*n<a*t*e?0:t<e?-1:1};class x{constructor(){this.tree=new l,this.round(0)}round(t){const e=this.tree.add(t),n=this.tree.prev(e);if(null!==n&&0===y(e.key,n.key))return this.tree.remove(t),n.key;const r=this.tree.next(e);return null!==r&&0===y(e.key,r.key)?(this.tree.remove(t),r.key):t}}const b=new class{constructor(){this.reset()}reset(){this.xRounder=new x,this.yRounder=new x}round(t,e){return{x:this.xRounder.round(t),y:this.yRounder.round(e)}}},v=11102230246251565e-32,d=134217729,m=(3+8*v)*v;function E(t,e,n,r,i){let o,s,l,h,u=e[0],f=r[0],c=0,p=0;f>u==f>-u?(o=u,u=e[++c]):(o=f,f=r[++p]);let g=0;if(c<t&&p<n)for(f>u==f>-u?(s=u+o,l=o-(s-u),u=e[++c]):(s=f+o,l=o-(s-f),f=r[++p]),o=s,0!==l&&(i[g++]=l);c<t&&p<n;)f>u==f>-u?(s=o+u,h=s-o,l=o-(s-h)+(u-h),u=e[++c]):(s=o+f,h=s-o,l=o-(s-h)+(f-h),f=r[++p]),o=s,0!==l&&(i[g++]=l);for(;c<t;)s=o+u,h=s-o,l=o-(s-h)+(u-h),u=e[++c],o=s,0!==l&&(i[g++]=l);for(;p<n;)s=o+f,h=s-o,l=o-(s-h)+(f-h),f=r[++p],o=s,0!==l&&(i[g++]=l);return 0===o&&0!==g||(i[g++]=o),g}function S(t){return new Float64Array(t)}const _=22204460492503146e-32,w=11093356479670487e-47,k=S(4),R=S(8),I=S(12),P=S(16),N=S(4);function A(t,e,n,r,i,o){const s=(e-o)*(n-i),l=(t-i)*(r-o),h=s-l,u=Math.abs(s+l);return Math.abs(h)>=33306690738754716e-32*u?h:-function(t,e,n,r,i,o,s){let l,h,u,f,c,p,g,a,y,x,b,v,S,A,O,L,$,M;const z=t-i,B=n-i,G=e-o,T=r-o;A=z*T,p=d*z,g=p-(p-z),a=z-g,p=d*T,y=p-(p-T),x=T-y,O=a*x-(A-g*y-a*y-g*x),L=G*B,p=d*G,g=p-(p-G),a=G-g,p=d*B,y=p-(p-B),x=B-y,$=a*x-(L-g*y-a*y-g*x),b=O-$,c=O-b,k[0]=O-(b+c)+(c-$),v=A+b,c=v-A,S=A-(v-c)+(b-c),b=S-L,c=S-b,k[1]=S-(b+c)+(c-L),M=v+b,c=M-v,k[2]=v-(M-c)+(b-c),k[3]=M;let q=function(t,e){let n=e[0];for(let r=1;r<t;r++)n+=e[r];return n}(4,k),C=_*s;if(q>=C||-q>=C)return q;if(c=t-z,l=t-(z+c)+(c-i),c=n-B,u=n-(B+c)+(c-i),c=e-G,h=e-(G+c)+(c-o),c=r-T,f=r-(T+c)+(c-o),0===l&&0===h&&0===u&&0===f)return q;if(C=w*s+m*Math.abs(q),q+=z*f+T*l-(G*u+B*h),q>=C||-q>=C)return q;A=l*T,p=d*l,g=p-(p-l),a=l-g,p=d*T,y=p-(p-T),x=T-y,O=a*x-(A-g*y-a*y-g*x),L=h*B,p=d*h,g=p-(p-h),a=h-g,p=d*B,y=p-(p-B),x=B-y,$=a*x-(L-g*y-a*y-g*x),b=O-$,c=O-b,N[0]=O-(b+c)+(c-$),v=A+b,c=v-A,S=A-(v-c)+(b-c),b=S-L,c=S-b,N[1]=S-(b+c)+(c-L),M=v+b,c=M-v,N[2]=v-(M-c)+(b-c),N[3]=M;const F=E(4,k,4,N,R);A=z*f,p=d*z,g=p-(p-z),a=z-g,p=d*f,y=p-(p-f),x=f-y,O=a*x-(A-g*y-a*y-g*x),L=G*u,p=d*G,g=p-(p-G),a=G-g,p=d*u,y=p-(p-u),x=u-y,$=a*x-(L-g*y-a*y-g*x),b=O-$,c=O-b,N[0]=O-(b+c)+(c-$),v=A+b,c=v-A,S=A-(v-c)+(b-c),b=S-L,c=S-b,N[1]=S-(b+c)+(c-L),M=v+b,c=M-v,N[2]=v-(M-c)+(b-c),N[3]=M;const j=E(F,R,4,N,I);A=l*f,p=d*l,g=p-(p-l),a=l-g,p=d*f,y=p-(p-f),x=f-y,O=a*x-(A-g*y-a*y-g*x),L=h*u,p=d*h,g=p-(p-h),a=h-g,p=d*u,y=p-(p-u),x=u-y,$=a*x-(L-g*y-a*y-g*x),b=O-$,c=O-b,N[0]=O-(b+c)+(c-$),v=A+b,c=v-A,S=A-(v-c)+(b-c),b=S-L,c=S-b,N[1]=S-(b+c)+(c-L),M=v+b,c=M-v,N[2]=v-(M-c)+(b-c),N[3]=M;const U=E(j,I,4,N,P);return P[U-1]}(t,e,n,r,i,o,u)}const O=(t,e)=>t.x*e.y-t.y*e.x,L=(t,e)=>t.x*e.x+t.y*e.y,$=(t,e,n)=>{const r=A(t.x,t.y,e.x,e.y,n.x,n.y);return r>0?-1:r<0?1:0},M=t=>Math.sqrt(L(t,t)),z=(t,e,n)=>{const r={x:e.x-t.x,y:e.y-t.y},i={x:n.x-t.x,y:n.y-t.y};return O(i,r)/M(i)/M(r)},B=(t,e,n)=>{const r={x:e.x-t.x,y:e.y-t.y},i={x:n.x-t.x,y:n.y-t.y};return L(i,r)/M(i)/M(r)},G=(t,e,n)=>0===e.y?null:{x:t.x+e.x/e.y*(n-t.y),y:n},T=(t,e,n)=>0===e.x?null:{x:n,y:t.y+e.y/e.x*(n-t.x)};class q{static compare(t,e){const n=q.comparePoints(t.point,e.point);return 0!==n?n:(t.point!==e.point&&t.link(e),t.isLeft!==e.isLeft?t.isLeft?1:-1:F.compare(t.segment,e.segment))}static comparePoints(t,e){return t.x<e.x?-1:t.x>e.x?1:t.y<e.y?-1:t.y>e.y?1:0}constructor(t,e){void 0===t.events?t.events=[this]:t.events.push(this),this.point=t,this.isLeft=e}link(t){if(t.point===this.point)throw new Error("Tried to link already linked events");const e=t.point.events;for(let t=0,n=e.length;t<n;t++){const n=e[t];this.point.events.push(n),n.point=this.point}this.checkForConsuming()}checkForConsuming(){const t=this.point.events.length;for(let e=0;e<t;e++){const n=this.point.events[e];if(void 0===n.segment.consumedBy)for(let r=e+1;r<t;r++){const t=this.point.events[r];void 0===t.consumedBy&&(n.otherSE.point.events===t.otherSE.point.events&&n.segment.consume(t.segment))}}}getAvailableLinkedEvents(){const t=[];for(let e=0,n=this.point.events.length;e<n;e++){const n=this.point.events[e];n!==this&&!n.segment.ringOut&&n.segment.isInResult()&&t.push(n)}return t}getLeftmostComparator(t){const e=new Map,n=n=>{const r=n.otherSE;e.set(n,{sine:z(this.point,t.point,r.point),cosine:B(this.point,t.point,r.point)})};return(t,r)=>{e.has(t)||n(t),e.has(r)||n(r);const{sine:i,cosine:o}=e.get(t),{sine:s,cosine:l}=e.get(r);return i>=0&&s>=0?o<l?1:o>l?-1:0:i<0&&s<0?o<l?-1:o>l?1:0:s<i?-1:s>i?1:0}}}let C=0;class F{static compare(t,e){const n=t.leftSE.point.x,r=e.leftSE.point.x,i=t.rightSE.point.x,o=e.rightSE.point.x;if(o<n)return 1;if(i<r)return-1;const s=t.leftSE.point.y,l=e.leftSE.point.y,h=t.rightSE.point.y,u=e.rightSE.point.y;if(n<r){if(l<s&&l<h)return 1;if(l>s&&l>h)return-1;const n=t.comparePoint(e.leftSE.point);if(n<0)return 1;if(n>0)return-1;const r=e.comparePoint(t.rightSE.point);return 0!==r?r:-1}if(n>r){if(s<l&&s<u)return-1;if(s>l&&s>u)return 1;const n=e.comparePoint(t.leftSE.point);if(0!==n)return n;const r=t.comparePoint(e.rightSE.point);return r<0?1:r>0?-1:1}if(s<l)return-1;if(s>l)return 1;if(i<o){const n=e.comparePoint(t.rightSE.point);if(0!==n)return n}if(i>o){const n=t.comparePoint(e.rightSE.point);if(n<0)return 1;if(n>0)return-1}if(i!==o){const t=h-s,e=i-n,f=u-l,c=o-r;if(t>e&&f<c)return 1;if(t<e&&f>c)return-1}return i>o?1:i<o||h<u?-1:h>u?1:t.id<e.id?-1:t.id>e.id?1:0}constructor(t,e,n,r){this.id=++C,this.leftSE=t,t.segment=this,t.otherSE=e,this.rightSE=e,e.segment=this,e.otherSE=t,this.rings=n,this.windings=r}static fromRing(t,e,n){let r,i,o;const s=q.comparePoints(t,e);if(s<0)r=t,i=e,o=1;else{if(!(s>0))throw new Error(`Tried to create degenerate segment at [${t.x}, ${t.y}]`);r=e,i=t,o=-1}const l=new q(r,!0),h=new q(i,!1);return new F(l,h,[n],[o])}replaceRightSE(t){this.rightSE=t,this.rightSE.segment=this,this.rightSE.otherSE=this.leftSE,this.leftSE.otherSE=this.rightSE}bbox(){const t=this.leftSE.point.y,e=this.rightSE.point.y;return{ll:{x:this.leftSE.point.x,y:t<e?t:e},ur:{x:this.rightSE.point.x,y:t>e?t:e}}}vector(){return{x:this.rightSE.point.x-this.leftSE.point.x,y:this.rightSE.point.y-this.leftSE.point.y}}isAnEndpoint(t){return t.x===this.leftSE.point.x&&t.y===this.leftSE.point.y||t.x===this.rightSE.point.x&&t.y===this.rightSE.point.y}comparePoint(t){if(this.isAnEndpoint(t))return 0;const e=this.leftSE.point,n=this.rightSE.point,r=this.vector();if(e.x===n.x)return t.x===e.x?0:t.x<e.x?1:-1;const i=(t.y-e.y)/r.y,o=e.x+i*r.x;if(t.x===o)return 0;const s=(t.x-e.x)/r.x,l=e.y+s*r.y;return t.y===l?0:t.y<l?-1:1}getIntersection(t){const e=this.bbox(),n=t.bbox(),r=p(e,n);if(null===r)return null;const i=this.leftSE.point,o=this.rightSE.point,s=t.leftSE.point,l=t.rightSE.point,h=c(e,s)&&0===this.comparePoint(s),u=c(n,i)&&0===t.comparePoint(i),f=c(e,l)&&0===this.comparePoint(l),g=c(n,o)&&0===t.comparePoint(o);if(u&&h)return g&&!f?o:!g&&f?l:null;if(u)return f&&i.x===l.x&&i.y===l.y?null:i;if(h)return g&&o.x===s.x&&o.y===s.y?null:s;if(g&&f)return null;if(g)return o;if(f)return l;const a=((t,e,n,r)=>{if(0===e.x)return T(n,r,t.x);if(0===r.x)return T(t,e,n.x);if(0===e.y)return G(n,r,t.y);if(0===r.y)return G(t,e,n.y);const i=O(e,r);if(0==i)return null;const o={x:n.x-t.x,y:n.y-t.y},s=O(o,e)/i,l=O(o,r)/i;return{x:(t.x+l*e.x+(n.x+s*r.x))/2,y:(t.y+l*e.y+(n.y+s*r.y))/2}})(i,this.vector(),s,t.vector());return null===a?null:c(r,a)?b.round(a.x,a.y):null}split(t){const e=[],n=void 0!==t.events,r=new q(t,!0),i=new q(t,!1),o=this.rightSE;this.replaceRightSE(i),e.push(i),e.push(r);const s=new F(r,o,this.rings.slice(),this.windings.slice());return q.comparePoints(s.leftSE.point,s.rightSE.point)>0&&s.swapEvents(),q.comparePoints(this.leftSE.point,this.rightSE.point)>0&&this.swapEvents(),n&&(r.checkForConsuming(),i.checkForConsuming()),e}swapEvents(){const t=this.rightSE;this.rightSE=this.leftSE,this.leftSE=t,this.leftSE.isLeft=!0,this.rightSE.isLeft=!1;for(let t=0,e=this.windings.length;t<e;t++)this.windings[t]*=-1}consume(t){let e=this,n=t;for(;e.consumedBy;)e=e.consumedBy;for(;n.consumedBy;)n=n.consumedBy;const r=F.compare(e,n);if(0!==r){if(r>0){const t=e;e=n,n=t}if(e.prev===n){const t=e;e=n,n=t}for(let t=0,r=n.rings.length;t<r;t++){const r=n.rings[t],i=n.windings[t],o=e.rings.indexOf(r);-1===o?(e.rings.push(r),e.windings.push(i)):e.windings[o]+=i}n.rings=null,n.windings=null,n.consumedBy=e,n.leftSE.consumedBy=e.leftSE,n.rightSE.consumedBy=e.rightSE}}prevInResult(){return void 0!==this._prevInResult||(this.prev?this.prev.isInResult()?this._prevInResult=this.prev:this._prevInResult=this.prev.prevInResult():this._prevInResult=null),this._prevInResult}beforeState(){if(void 0!==this._beforeState)return this._beforeState;if(this.prev){const t=this.prev.consumedBy||this.prev;this._beforeState=t.afterState()}else this._beforeState={rings:[],windings:[],multiPolys:[]};return this._beforeState}afterState(){if(void 0!==this._afterState)return this._afterState;const t=this.beforeState();this._afterState={rings:t.rings.slice(0),windings:t.windings.slice(0),multiPolys:[]};const e=this._afterState.rings,n=this._afterState.windings,r=this._afterState.multiPolys;for(let t=0,r=this.rings.length;t<r;t++){const r=this.rings[t],i=this.windings[t],o=e.indexOf(r);-1===o?(e.push(r),n.push(i)):n[o]+=i}const i=[],o=[];for(let t=0,r=e.length;t<r;t++){if(0===n[t])continue;const r=e[t],s=r.poly;if(-1===o.indexOf(s))if(r.isExterior)i.push(s);else{-1===o.indexOf(s)&&o.push(s);const t=i.indexOf(r.poly);-1!==t&&i.splice(t,1)}}for(let t=0,e=i.length;t<e;t++){const e=i[t].multiPoly;-1===r.indexOf(e)&&r.push(e)}return this._afterState}isInResult(){if(this.consumedBy)return!1;if(void 0!==this._isInResult)return this._isInResult;const t=this.beforeState().multiPolys,e=this.afterState().multiPolys;switch(H.type){case"union":{const n=0===t.length,r=0===e.length;this._isInResult=n!==r;break}case"intersection":{let n,r;t.length<e.length?(n=t.length,r=e.length):(n=e.length,r=t.length),this._isInResult=r===H.numMultiPolys&&n<r;break}case"xor":{const n=Math.abs(t.length-e.length);this._isInResult=n%2==1;break}case"difference":{const n=t=>1===t.length&&t[0].isSubject;this._isInResult=n(t)!==n(e);break}default:throw new Error(`Unrecognized operation type found ${H.type}`)}return this._isInResult}}class j{constructor(t,e,n){if(!Array.isArray(t)||0===t.length)throw new Error("Input geometry is not a valid Polygon or MultiPolygon");if(this.poly=e,this.isExterior=n,this.segments=[],"number"!=typeof t[0][0]||"number"!=typeof t[0][1])throw new Error("Input geometry is not a valid Polygon or MultiPolygon");const r=b.round(t[0][0],t[0][1]);this.bbox={ll:{x:r.x,y:r.y},ur:{x:r.x,y:r.y}};let i=r;for(let e=1,n=t.length;e<n;e++){if("number"!=typeof t[e][0]||"number"!=typeof t[e][1])throw new Error("Input geometry is not a valid Polygon or MultiPolygon");let n=b.round(t[e][0],t[e][1]);n.x===i.x&&n.y===i.y||(this.segments.push(F.fromRing(i,n,this)),n.x<this.bbox.ll.x&&(this.bbox.ll.x=n.x),n.y<this.bbox.ll.y&&(this.bbox.ll.y=n.y),n.x>this.bbox.ur.x&&(this.bbox.ur.x=n.x),n.y>this.bbox.ur.y&&(this.bbox.ur.y=n.y),i=n)}r.x===i.x&&r.y===i.y||this.segments.push(F.fromRing(i,r,this))}getSweepEvents(){const t=[];for(let e=0,n=this.segments.length;e<n;e++){const n=this.segments[e];t.push(n.leftSE),t.push(n.rightSE)}return t}}class U{constructor(t,e){if(!Array.isArray(t))throw new Error("Input geometry is not a valid Polygon or MultiPolygon");this.exteriorRing=new j(t[0],this,!0),this.bbox={ll:{x:this.exteriorRing.bbox.ll.x,y:this.exteriorRing.bbox.ll.y},ur:{x:this.exteriorRing.bbox.ur.x,y:this.exteriorRing.bbox.ur.y}},this.interiorRings=[];for(let e=1,n=t.length;e<n;e++){const n=new j(t[e],this,!1);n.bbox.ll.x<this.bbox.ll.x&&(this.bbox.ll.x=n.bbox.ll.x),n.bbox.ll.y<this.bbox.ll.y&&(this.bbox.ll.y=n.bbox.ll.y),n.bbox.ur.x>this.bbox.ur.x&&(this.bbox.ur.x=n.bbox.ur.x),n.bbox.ur.y>this.bbox.ur.y&&(this.bbox.ur.y=n.bbox.ur.y),this.interiorRings.push(n)}this.multiPoly=e}getSweepEvents(){const t=this.exteriorRing.getSweepEvents();for(let e=0,n=this.interiorRings.length;e<n;e++){const n=this.interiorRings[e].getSweepEvents();for(let e=0,r=n.length;e<r;e++)t.push(n[e])}return t}}class Y{constructor(t,e){if(!Array.isArray(t))throw new Error("Input geometry is not a valid Polygon or MultiPolygon");try{"number"==typeof t[0][0][0]&&(t=[t])}catch(t){}this.polys=[],this.bbox={ll:{x:Number.POSITIVE_INFINITY,y:Number.POSITIVE_INFINITY},ur:{x:Number.NEGATIVE_INFINITY,y:Number.NEGATIVE_INFINITY}};for(let e=0,n=t.length;e<n;e++){const n=new U(t[e],this);n.bbox.ll.x<this.bbox.ll.x&&(this.bbox.ll.x=n.bbox.ll.x),n.bbox.ll.y<this.bbox.ll.y&&(this.bbox.ll.y=n.bbox.ll.y),n.bbox.ur.x>this.bbox.ur.x&&(this.bbox.ur.x=n.bbox.ur.x),n.bbox.ur.y>this.bbox.ur.y&&(this.bbox.ur.y=n.bbox.ur.y),this.polys.push(n)}this.isSubject=e}getSweepEvents(){const t=[];for(let e=0,n=this.polys.length;e<n;e++){const n=this.polys[e].getSweepEvents();for(let e=0,r=n.length;e<r;e++)t.push(n[e])}return t}}class V{static factory(t){const e=[];for(let n=0,r=t.length;n<r;n++){const r=t[n];if(!r.isInResult()||r.ringOut)continue;let i=null,o=r.leftSE,s=r.rightSE;const l=[o],h=o.point,u=[];for(;i=o,o=s,l.push(o),o.point!==h;)for(;;){const t=o.getAvailableLinkedEvents();if(0===t.length){const t=l[0].point,e=l[l.length-1].point;throw new Error(`Unable to complete output ring starting at [${t.x}, ${t.y}]. Last matching segment found ends at [${e.x}, ${e.y}].`)}if(1===t.length){s=t[0].otherSE;break}let n=null;for(let t=0,e=u.length;t<e;t++)if(u[t].point===o.point){n=t;break}if(null!==n){const t=u.splice(n)[0],r=l.splice(t.index);r.unshift(r[0].otherSE),e.push(new V(r.reverse()));continue}u.push({index:l.length,point:o.point});const r=o.getLeftmostComparator(i);s=t.sort(r)[0].otherSE;break}e.push(new V(l))}return e}constructor(t){this.events=t;for(let e=0,n=t.length;e<n;e++)t[e].segment.ringOut=this;this.poly=null}getGeom(){let t=this.events[0].point;const e=[t];for(let n=1,r=this.events.length-1;n<r;n++){const r=this.events[n].point,i=this.events[n+1].point;0!==$(r,t,i)&&(e.push(r),t=r)}if(1===e.length)return null;const n=e[0],r=e[1];0===$(n,t,r)&&e.shift(),e.push(e[0]);const i=this.isExteriorRing()?1:-1,o=this.isExteriorRing()?0:e.length-1,s=this.isExteriorRing()?e.length:-1,l=[];for(let t=o;t!=s;t+=i)l.push([e[t].x,e[t].y]);return l}isExteriorRing(){if(void 0===this._isExteriorRing){const t=this.enclosingRing();this._isExteriorRing=!t||!t.isExteriorRing()}return this._isExteriorRing}enclosingRing(){return void 0===this._enclosingRing&&(this._enclosingRing=this._calcEnclosingRing()),this._enclosingRing}_calcEnclosingRing(){let t=this.events[0];for(let e=1,n=this.events.length;e<n;e++){const n=this.events[e];q.compare(t,n)>0&&(t=n)}let e=t.segment.prevInResult(),n=e?e.prevInResult():null;for(;;){if(!e)return null;if(!n)return e.ringOut;if(n.ringOut!==e.ringOut)return n.ringOut.enclosingRing()!==e.ringOut?e.ringOut:e.ringOut.enclosingRing();e=n.prevInResult(),n=e?e.prevInResult():null}}}class X{constructor(t){this.exteriorRing=t,t.poly=this,this.interiorRings=[]}addInterior(t){this.interiorRings.push(t),t.poly=this}getGeom(){const t=[this.exteriorRing.getGeom()];if(null===t[0])return null;for(let e=0,n=this.interiorRings.length;e<n;e++){const n=this.interiorRings[e].getGeom();null!==n&&t.push(n)}return t}}class Q{constructor(t){this.rings=t,this.polys=this._composePolys(t)}getGeom(){const t=[];for(let e=0,n=this.polys.length;e<n;e++){const n=this.polys[e].getGeom();null!==n&&t.push(n)}return t}_composePolys(t){const e=[];for(let n=0,r=t.length;n<r;n++){const r=t[n];if(!r.poly)if(r.isExteriorRing())e.push(new X(r));else{const t=r.enclosingRing();t.poly||e.push(new X(t)),t.poly.addInterior(r)}}return e}}class W{constructor(t){let e=arguments.length>1&&void 0!==arguments[1]?arguments[1]:F.compare;this.queue=t,this.tree=new l(e),this.segments=[]}process(t){const e=t.segment,n=[];if(t.consumedBy)return t.isLeft?this.queue.remove(t.otherSE):this.tree.remove(e),n;const r=t.isLeft?this.tree.add(e):this.tree.find(e);if(!r)throw new Error(`Unable to find segment #${e.id} [${e.leftSE.point.x}, ${e.leftSE.point.y}] -> [${e.rightSE.point.x}, ${e.rightSE.point.y}] in SweepLine tree.`);let i,o,s=r,l=r;for(;void 0===i;)s=this.tree.prev(s),null===s?i=null:void 0===s.key.consumedBy&&(i=s.key);for(;void 0===o;)l=this.tree.next(l),null===l?o=null:void 0===l.key.consumedBy&&(o=l.key);if(t.isLeft){let r=null;if(i){const t=i.getIntersection(e);if(null!==t&&(e.isAnEndpoint(t)||(r=t),!i.isAnEndpoint(t))){const e=this._splitSafely(i,t);for(let t=0,r=e.length;t<r;t++)n.push(e[t])}}let s=null;if(o){const t=o.getIntersection(e);if(null!==t&&(e.isAnEndpoint(t)||(s=t),!o.isAnEndpoint(t))){const e=this._splitSafely(o,t);for(let t=0,r=e.length;t<r;t++)n.push(e[t])}}if(null!==r||null!==s){let t=null;if(null===r)t=s;else if(null===s)t=r;else{t=q.comparePoints(r,s)<=0?r:s}this.queue.remove(e.rightSE),n.push(e.rightSE);const i=e.split(t);for(let t=0,e=i.length;t<e;t++)n.push(i[t])}n.length>0?(this.tree.remove(e),n.push(t)):(this.segments.push(e),e.prev=i)}else{if(i&&o){const t=i.getIntersection(o);if(null!==t){if(!i.isAnEndpoint(t)){const e=this._splitSafely(i,t);for(let t=0,r=e.length;t<r;t++)n.push(e[t])}if(!o.isAnEndpoint(t)){const e=this._splitSafely(o,t);for(let t=0,r=e.length;t<r;t++)n.push(e[t])}}}this.tree.remove(e)}return n}_splitSafely(t,e){this.tree.remove(t);const n=t.rightSE;this.queue.remove(n);const r=t.split(e);return r.push(n),void 0===t.consumedBy&&this.tree.add(t),r}}const Z="undefined"!=typeof process&&process.env.POLYGON_CLIPPING_MAX_QUEUE_SIZE||1e6,D="undefined"!=typeof process&&process.env.POLYGON_CLIPPING_MAX_SWEEPLINE_SEGMENTS||1e6;const H=new class{run(t,e,n){H.type=t,b.reset();const r=[new Y(e,!0)];for(let t=0,e=n.length;t<e;t++)r.push(new Y(n[t],!1));if(H.numMultiPolys=r.length,"difference"===H.type){const t=r[0];let e=1;for(;e<r.length;)null!==p(r[e].bbox,t.bbox)?e++:r.splice(e,1)}if("intersection"===H.type)for(let t=0,e=r.length;t<e;t++){const e=r[t];for(let n=t+1,i=r.length;n<i;n++)if(null===p(e.bbox,r[n].bbox))return[]}const i=new l(q.compare);for(let t=0,e=r.length;t<e;t++){const e=r[t].getSweepEvents();for(let t=0,n=e.length;t<n;t++)if(i.insert(e[t]),i.size>Z)throw new Error("Infinite loop when putting segment endpoints in a priority queue (queue size too big).")}const o=new W(i);let s=i.size,h=i.pop();for(;h;){const t=h.key;if(i.size===s){const e=t.segment;throw new Error(`Unable to pop() ${t.isLeft?"left":"right"} SweepEvent [${t.point.x}, ${t.point.y}] from segment #${e.id} [${e.leftSE.point.x}, ${e.leftSE.point.y}] -> [${e.rightSE.point.x}, ${e.rightSE.point.y}] from queue.`)}if(i.size>Z)throw new Error("Infinite loop when passing sweep line over endpoints (queue size too big).");if(o.segments.length>D)throw new Error("Infinite loop when passing sweep line over endpoints (too many sweep line segments).");const e=o.process(t);for(let t=0,n=e.length;t<n;t++){const n=e[t];void 0===n.consumedBy&&i.insert(n)}s=i.size,h=i.pop()}b.reset();const u=V.factory(o.segments);return new Q(u).getGeom()}};var J={union:function(t){for(var e=arguments.length,n=new Array(e>1?e-1:0),r=1;r<e;r++)n[r-1]=arguments[r];return H.run("union",t,n)},intersection:function(t){for(var e=arguments.length,n=new Array(e>1?e-1:0),r=1;r<e;r++)n[r-1]=arguments[r];return H.run("intersection",t,n)},xor:function(t){for(var e=arguments.length,n=new Array(e>1?e-1:0),r=1;r<e;r++)n[r-1]=arguments[r];return H.run("xor",t,n)},difference:function(t){for(var e=arguments.length,n=new Array(e>1?e-1:0),r=1;r<e;r++)n[r-1]=arguments[r];return H.run("difference",t,n)}};return J}));
 </script>
 <script>
-const KQ_BUILD=2026122901; /* version du jeu (AAAAMMJJnn) : sert aux mises à jour entre joueurs en ligne */
+const KQ_BUILD=2026122902; /* version du jeu (AAAAMMJJnn) : sert aux mises à jour entre joueurs en ligne */
 // ----- messages et confirmations dans le jeu (remplacent alert()/confirm() du navigateur) -----
 // Dans la version PC, une fenêtre alert() native laisse parfois les champs de saisie inutilisables
 // (on ne peut plus écrire nulle part jusqu'à changer de fenêtre) : on affiche donc nos propres fenêtres.
@@ -5727,7 +5770,7 @@ document.getElementById('goMiniquiz').onclick=()=>{
 document.getElementById('goPlay').onclick=()=>showView('config');
 document.getElementById('goStats').onclick=()=>{renderStatsView();showView('stats');};
 document.getElementById('backHomeFromConfig').onclick=()=>showView('home');
-document.getElementById('backFromOnline').onclick=()=>{if(net&&net.mode==='kb'){kbOpen();return;}if(net&&net.mode==='tp'){showView('tp');if(!tp||(!tp.net&&!tp.mirror))tpShowSetup();}else{showView('config');renderMultiSetup();}};
+document.getElementById('backFromOnline').onclick=()=>{if(net&&net.mode==='dts'){dtsOpenFromNet();return;}if(net&&net.mode==='kb'){kbOpen();return;}if(net&&net.mode==='tp'){showView('tp');if(!tp||(!tp.net&&!tp.mirror))tpShowSetup();}else{showView('config');renderMultiSetup();}};
 document.getElementById('backHomeFromPerso').onclick=()=>showView('home');
 document.getElementById('backHomeFromExport').onclick=()=>showView('home');
 document.getElementById('backHomeFromMiniquiz').onclick=()=>showView('home');
@@ -15591,7 +15634,7 @@ function netOnline(){return net?net.players.filter(p=>p.on):[];}
 
 // ---------- Hôte ----------
 function netHostStart(mode){
-  mode=(mode==='tp'||mode==='kb')?mode:'quiz';
+  mode=(mode==='tp'||mode==='kb'||mode==='dts')?mode:'quiz';
   if(net&&net.role==='host'){if(net.mode!==mode&&net.phase==='lobby'){net.mode=mode;netBroadcastLobby();}showView('online');netRender();return;}
   netClose(true);
   const nm=String(store.playerName||'Hôte').trim().slice(0,20)||'Hôte';
@@ -15687,6 +15730,7 @@ function netSend(id,m){const peer=net&&net.peers[id];if(peer)peer.ch.send(m);}
 function netBroadcast(m){if(!net||net.role!=='host')return;Object.keys(net.peers).forEach(id=>net.peers[id].ch.send(m));}
 function netPublicPlayers(){return net.players.map(p=>({id:p.id,name:p.name,color:p.color,on:p.on,host:!!p.host,pack:net.packs[p.id]?net.packs[p.id].qs.length:0,packOn:net.packs[p.id]?net.packs[p.id].on:false}));}
 function netBroadcastLobby(){
+  try{if(typeof dtsOnlineSetup==='function'&&dtsOnlineSetup()&&document.body.dataset.view==='dts'&&!document.getElementById('dtsSetup').classList.contains('hidden'))setTimeout(()=>{if(dtsOnlineSetup())dtsRenderSetup();},0);}catch(e){}
   if(!net||net.role!=='host')return;
   const d=net.phase==='lobby'?netDistribute(netSources(),net.opts.count):null;
   netBroadcast({type:'lobby',players:netPublicPlayers(),opts:net.opts,phase:net.phase,plan:d?netPlanText(d):'',mode:net.mode||'quiz'});
@@ -15785,6 +15829,7 @@ function netGuestMsg(m){
   else if(m.type==='end'){netShowEnd(m);}
   else if(m.type==='tp'){if(typeof netTpMsg==='function')netTpMsg(m);}
   else if(m.type==='kb'){if(typeof netKbMsg==='function')netKbMsg(m);}
+  else if(m.type==='dts'){if(typeof netDtsMsg==='function')netDtsMsg(m);}
 }
 function netGuestLost(reason){
   if(!net||net.role!=='guest'||net.lost)return;
@@ -16024,7 +16069,7 @@ function netClose(silent){
   }catch(e){}
 }
 function netLeave(){
-  const wasTp=net&&net.mode==='tp',wasKb=net&&net.mode==='kb';kmsg.confirm(net&&net.role==='host'?'Fermer la partie en ligne ? Tous les joueurs seront déconnectés.':'Quitter la partie en ligne ?',ok=>{if(!ok)return;netClose();if(wasTp){showView('tp');tpShowSetup();}else if(wasKb){showView('mg');renderMgHub();kbOpen();}else{showView('config');renderMultiSetup();}},'Quitter');
+  const wasTp=net&&net.mode==='tp',wasKb=net&&net.mode==='kb',wasDts=net&&net.mode==='dts';kmsg.confirm(net&&net.role==='host'?'Fermer la partie en ligne ? Tous les joueurs seront déconnectés.':'Quitter la partie en ligne ?',ok=>{if(!ok)return;netClose();if(wasDts){dts=null;dtsNetAsking=null;dtsNetAsk=null;document.body.classList.remove('tp-q');document.getElementById('mpTurn').classList.add('hidden');dtsSet=dtsSet||dtsNormalize(dtsStore().last);showView('dts');dtsShowSetup();}else if(wasTp){showView('tp');tpShowSetup();}else if(wasKb){showView('mg');renderMgHub();kbOpen();}else{showView('config');renderMultiSetup();}},'Quitter');
 }
 
 // ---------- Écran « Partie en ligne » ----------
@@ -16076,13 +16121,13 @@ function netRender(){
   if(!net){card.innerHTML='<div class="muted">Aucune partie en ligne.</div><button type="button" class="btn" data-a="toconfig">Retour</button>';return;}
   const ae=document.activeElement,aid=ae&&ae.id&&card.contains(ae)?ae.id:null,ss=aid&&ae.selectionStart!=null?[ae.selectionStart,ae.selectionEnd]:null;
   let h='';
-  const inGame=!!(net.cur&&netAsking),tpOn=net.mode==='tp',tpGame=!!(tp&&(tp.mirror||tp.net)&&tp.winner==null),kbOn=net.mode==='kb',kbGame=!!((kb&&kb.net&&kb.winner==null)||(kbMirror&&kbMirror.winner==null));
+  const inGame=!!(net.cur&&netAsking),tpOn=net.mode==='tp',tpGame=!!(tp&&(tp.mirror||tp.net)&&tp.winner==null),kbOn=net.mode==='kb',kbGame=!!((kb&&kb.net&&kb.winner==null)||(kbMirror&&kbMirror.winner==null)),dtsOn=net.mode==='dts',dtsGame=!!(typeof dts!=='undefined'&&dts&&(dts.net||dts.mirror)&&dts.winner==null);
   if(net.role==='host'){
     const on=netOnline();
-    h+='<div class="net-head"><div><div class="net-title">'+(kbOn?'⚔️ Bataille de connaissance en ligne':tpOn?'🥧 Trivial Pursuit en ligne':'🌐 Partie en ligne')+' <span class="net-role">Hôte</span></div><div class="muted">Donne le code de la partie à tes amis. Ensuite, tout passe directement entre vos appareils, sans serveur.</div></div><button type="button" class="btn ghost small" data-a="leave">Fermer la partie</button></div>';
+    h+='<div class="net-head"><div><div class="net-title">'+(kbOn?'⚔️ Bataille de connaissance en ligne':tpOn?'🥧 Trivial Pursuit en ligne':dtsOn?'🧪 Dose ton savoir en ligne':'🌐 Partie en ligne')+' <span class="net-role">Hôte</span></div><div class="muted">Donne le code de la partie à tes amis. Ensuite, tout passe directement entre vos appareils, sans serveur.</div></div><button type="button" class="btn ghost small" data-a="leave">Fermer la partie</button></div>';
     if(net.msg)h+='<div class="net-msg">'+esc(net.msg)+'</div>';
     if(inGame)h+='<div class="net-sec net-ingame">🎮 Partie en cours.<button type="button" class="btn small" data-a="resume">Revenir à la question</button></div>';
-    if(tpOn&&tpGame)h+='<div class="net-sec net-ingame">🥧 Partie en cours.<button type="button" class="btn small" data-a="totp">Revenir au plateau</button></div>';if(kbOn&&kbGame)h+='<div class="net-sec net-ingame">⚔️ Bataille en cours.<button type="button" class="btn small" data-a="tokb">Revenir à la bataille</button></div>';
+    if(tpOn&&tpGame)h+='<div class="net-sec net-ingame">🥧 Partie en cours.<button type="button" class="btn small" data-a="totp">Revenir au plateau</button></div>';if(dtsOn&&dtsGame)h+='<div class="net-sec net-ingame">🧪 Partie en cours.<button type="button" class="btn small" data-a="todts">Revenir au plateau</button></div>';if(kbOn&&kbGame)h+='<div class="net-sec net-ingame">⚔️ Bataille en cours.<button type="button" class="btn small" data-a="tokb">Revenir à la bataille</button></div>';
     h+=netEndHtml();
     h+='<div class="net-sec"><div class="net-st-t">Joueurs <small>'+on.length+' / '+NET_MAX+'</small></div>'+netPlayersHtml(netPublicPlayers(),'h',true)+'</div>';
     if(net.phase==='lobby'){
@@ -16110,6 +16155,9 @@ function netRender(){
       if(kbOn){
         h+='<div class="net-plan">Les cartes de la bataille tirent leurs questions dans les sources cochées (sans les « Listes à citer »).</div></div>';
         h+='<div class="net-go"><button type="button" class="btn" data-a="kbsetup">⚔️ Préparer la bataille ▶</button><span class="muted">2 à 4 joueurs : complète avec des ORDI si besoin.</span></div>';
+      }else if(dtsOn){
+        h+='<div class="net-plan">Les sujets sont tirés parmi les étiquettes des sources cochées (tes questions et chaque Pack) qui ont des questions dans les 4 groupes de difficulté.</div></div>';
+        h+='<div class="net-go"><button type="button" class="btn" data-a="dtssetup"'+(on.length<2?' disabled':'')+'>🧪 Préparer Dose ton savoir ▶</button>'+(on.length<2?'<span class="muted">Invite au moins un joueur.</span>':'<span class="muted">Tu peux aussi ajouter des ORDI.</span>')+'</div>';
       }else if(tpOn){
         h+='<div class="net-plan">Dans chaque catégorie, les questions sont tirées à tour de rôle dans chaque source (tes questions et chaque Pack), sans doublon.</div></div>';
         h+='<div class="net-go"><button type="button" class="btn" data-a="tpsetup"'+(on.length<2?' disabled':'')+'>🥧 Choisir les camemberts et lancer ▶</button>'+(on.length<2?'<span class="muted">Invite au moins un joueur.</span>':'')+'</div>';
@@ -16127,7 +16175,7 @@ function netRender(){
     h+='<div class="net-head"><div><div class="net-title">🔗 Rejoindre une partie</div><div class="muted">'+(net.stage==='lobby'?'Connecté à la partie de <b>'+esc(net.hostName)+'</b>.':'Tape le code de la partie donné par l\'hôte.')+'</div></div><button type="button" class="btn ghost small" data-a="leave">'+(net.stage==='lobby'?'Quitter':'Annuler')+'</button></div>';
     if(net.err)h+='<div class="net-err">'+esc(net.err)+'</div>';
     if(inGame)h+='<div class="net-sec net-ingame">🎮 Partie en cours.<button type="button" class="btn small" data-a="resume">Revenir à la question</button></div>';
-    if(tpOn&&tpGame)h+='<div class="net-sec net-ingame">🥧 Partie en cours.<button type="button" class="btn small" data-a="totp">Revenir au plateau</button></div>';if(kbOn&&kbGame)h+='<div class="net-sec net-ingame">⚔️ Bataille en cours.<button type="button" class="btn small" data-a="tokb">Revenir à la bataille</button></div>';
+    if(tpOn&&tpGame)h+='<div class="net-sec net-ingame">🥧 Partie en cours.<button type="button" class="btn small" data-a="totp">Revenir au plateau</button></div>';if(dtsOn&&dtsGame)h+='<div class="net-sec net-ingame">🧪 Partie en cours.<button type="button" class="btn small" data-a="todts">Revenir au plateau</button></div>';if(kbOn&&kbGame)h+='<div class="net-sec net-ingame">⚔️ Bataille en cours.<button type="button" class="btn small" data-a="tokb">Revenir à la bataille</button></div>';
     if(net.stage==='upd'){
       h+='<div class="net-sec">'+kqUpdHtml()+'</div>';
     }else if(net.stage==='paste'||net.stage==='gen'||net.stage==='rgen'){
@@ -16146,9 +16194,9 @@ function netRender(){
       h+=kqUpdHtml();
       h+=netEndHtml();
       h+='<div class="net-sec"><div class="net-st-t">Joueurs <small>'+net.players.filter(p=>p.on!==false).length+' / '+NET_MAX+'</small></div>'+netPlayersHtml(net.players,net.me.id,false)+
-        (kbOn?'<div class="net-plan">⚔️ <b>Bataille de connaissance</b> : '+esc(net.hostName)+' prépare la partie (2 à 4 joueurs, ORDI possibles).</div>':tpOn?'<div class="net-plan">🥧 Partie de <b>Trivial Pursuit</b> : '+esc(net.hostName)+' choisit les camemberts.</div>':(net.plan?'<div class="net-plan">'+net.plan+'</div>':'')+
+        (dtsOn?'<div class="net-plan">🧪 Partie de <b>Dose ton savoir</b> : '+esc(net.hostName)+' prépare la partie.</div>':kbOn?'<div class="net-plan">⚔️ <b>Bataille de connaissance</b> : '+esc(net.hostName)+' prépare la partie (2 à 4 joueurs, ORDI possibles).</div>':tpOn?'<div class="net-plan">🥧 Partie de <b>Trivial Pursuit</b> : '+esc(net.hostName)+' choisit les camemberts.</div>':(net.plan?'<div class="net-plan">'+net.plan+'</div>':'')+
         '<div class="net-set-r">⏱ '+(net.opts.chrono?'Chrono de '+net.opts.chrono+' s par question':'Sans chrono')+' · '+(net.opts.count||'?')+' questions</div>')+
-        (inGame||tpGame||kbGame?'':'<div class="net-wait">⏳ En attente que '+esc(net.hostName)+' lance la partie…</div>')+'</div>';
+        (inGame||tpGame||kbGame||dtsGame?'':'<div class="net-wait">⏳ En attente que '+esc(net.hostName)+' lance la partie…</div>')+'</div>';
     }
     h+=netPackHtml();
   }
@@ -16164,6 +16212,7 @@ document.getElementById('netCard').addEventListener('click',e=>{
   else if(a==='toconfig'){showView('config');renderMultiSetup();}
   else if(a==='resume'){showView('playing');}
   else if(a==='totp'){showView('tp');}
+  else if(a==='todts'||a==='dtssetup'){dtsOpenFromNet();}
   else if(a==='kbsetup'||a==='tokb'){kbOpen();}
   else if(a==='tpsetup'){if(!tpSet)tpSet=tpNormalize(tpStore().last);tp=null;showView('tp');tpShowSetup();}
   else if(a==='invite'){netNewInvite();}
@@ -20231,7 +20280,7 @@ const KQ_HELP_DOCS=[
   <li><b>Quiz RPG</b> : aventure solo, combats, or et boss ;</li>
   <li><b>Bataille de connaissance</b> : 2 à 4 joueurs, cartes et PV, avec des ORDI, en ligne ;</li>
   <li><b>Qui veut gagner des millions ?</b> : 15, 10 ou 5 questions de plus en plus dures, paliers, jokers, cagnotte personnelle et trophées à collectionner ;</li>
-  <li><b>Dose ton savoir</b> : 2 à 8 joueurs sur le même écran. La case donne un grand thème (🎭 Loisirs, 🌍 Histoire géo, 🔬 Sciences et nature, 🤪 Improbables), un sujet (une de tes étiquettes) est tiré, et tu choisis ta difficulté : Bébé fait avancer d'1 case, Impossible de 7. Les niveaux sans question sont éteints. Cases ⚡ Challenge (citer un maximum de réponses), ✨ Bonne dose, 💀 Mauvaise dose et 🏆 Dose finale. Le bouton 🗺️ « Voir le plateau » cache la carte ou la question pour regarder le plateau ; le mode Duo des questions Carré/Duo/Cash y est interdit.</li></ul></li>
+  <li><b>Dose ton savoir</b> : 2 à 8 joueurs sur le même écran. La case donne un grand thème (🎭 Loisirs, 🌍 Histoire géo, 🔬 Sciences et nature, 🤪 Improbables), un sujet (une de tes étiquettes) est tiré, et tu choisis ta difficulté : Bébé fait avancer d'1 case, Impossible de 7. Les niveaux sans question sont éteints. Cases ⚡ Challenge (citer un maximum de réponses), ✨ Bonne dose, 💀 Mauvaise dose et 🏆 Dose finale. Le bouton 🗺️ « Voir le plateau » cache la carte ou la question pour regarder le plateau ; le mode Duo des questions Carré/Duo/Cash y est interdit. Joueurs ORDI possibles, partie en ligne (« Héberger en ligne » dans ses réglages) et bilan détaillé à la fin.</li></ul></li>
 </ul>
 `},
 {id:'online',ico:'🌐',title:'Jouer en ligne',sub:'Héberger, rejoindre, apporter ses questions',html:`
@@ -20295,6 +20344,13 @@ const KQ_HELP_DOCS=[
 ];
 /* Patchnote : la plus récente en premier. build = KQ_BUILD de la version qui l'apporte. */
 const KQ_PATCH=[
+{build:2026122902,date:'29 décembre 2026',title:'Dose ton savoir : en ligne, ORDI et bilan',groups:[
+ ['🆕 Nouveau',['🌐 Dose ton savoir en ligne : « Héberger en ligne » dans les réglages, chacun joue sur son appareil. Les questions s\'affichent chez celui qui répond, les autres voient « … répond » ; pour « Les autres choisissent », ce sont les adversaires qui cliquent chez eux. Un joueur qui part : son tour est passé.',
+  '🤖 Joueurs ORDI (Débutant, Moyen, Fort), en local comme en ligne : ils choisissent leur dose selon leurs chances, font les challenges et les cartes, et on voit leur question et leur résultat.',
+  '📊 Bilan de fin de partie : distinctions (le plus téméraire, le plus juste, la plus grosse dose, roi des challenges), avis « bien dosé / vise trop haut / pourrait viser plus haut », réussite par groupe de difficulté, thème fort et thème faible.',
+  '🃏 Cartes au choix : retire les cartes Bonne ou Mauvaise dose que tu ne veux pas.']],
+ ['✨ Amélioré',['📱 Sur téléphone, le plateau serpente en hauteur avec des cases plus grandes.']]
+]},
 {build:2026122901,date:'29 décembre 2026',title:'Grande vérification',groups:[
  ['🐞 Corrigé',['Les messages de réussite (par exemple « 3 question(s) importée(s) avec succès ») s\'affichaient avec le titre « ⚠️ Attention » : ils s\'affichent maintenant avec « ✅ C\'est fait ».']],
  ['🔍 Vérifié',['Toute la batterie de tests automatiques repassée, analyse complète du code et des milliers de clics au hasard sur chaque écran, sans erreur.']]
@@ -20778,7 +20834,13 @@ function dtsGroup(i){const o=dtsOrder();if(o.join()===DEFAULT_DIFF_ORDER.join())
 function dtsGroupNames(){const g=[[],[],[],[]];dtsOrder().forEach((k,i)=>g[dtsGroup(i)].push(dtsLvlName(i)));return g.map(a=>a.join(' / ')||'—');}
 function dtsHigh(i){return dtsGroup(i)>=2;}
 function dtsQOk(q){return !!q&&DIFF_TYPES.includes(q.type)&&q.type!=='liste';}
-function dtsQs(){return Array.isArray(store.questions)?store.questions:[];}
+function dtsQs(){
+  const mine=Array.isArray(store.questions)?store.questions:[];
+  if(!netDtsHost())return mine;
+  const out=net.useMine?mine.slice():[];
+  Object.keys(net.packs||{}).forEach(k=>{const p=net.packs[k];if(!p||!p.on)return;if(p.from!=='file'&&!netPlayer(k))return;(p.qs||[]).forEach(q=>out.push(q));});
+  return out;
+}
 /* sujets possibles par grand thème : une étiquette qui a au moins une question dans chacun des 4 groupes */
 function dtsAnalyze(){
   const n=dtsOrder().length,cnt=new Map(),chal=Array(n).fill(0);
@@ -20806,6 +20868,14 @@ function dtsAnalyze(){
 function dtsCount(tag,i){const a=dtsA&&dtsA.cnt.get(tag);return a?(a[i]||0):0;}
 function dtsAvailThemes(){return DTS_THEMES.map((T,k)=>k).filter(k=>dtsA.th[k].list.length);}
 function dtsHasChal(){return !!(dtsA&&dtsA.chal.some(Boolean));}
+// ---------- ORDI ----------
+const DTS_SKILLS={facile:{name:'Débutant',a:.85,b:.75},moyen:{name:'Moyen',a:.93,b:.68},fort:{name:'Fort',a:.98,b:.58}};
+const DTS_BOT_NAMES=['Ordinova','Neurone','Calcula','Bitou','Synapsia','Pixelle','Algo','Robertine'];
+function dtsPName(p){return (p&&p.bot?'🤖 ':'')+(p?p.name:'');}
+function dtsBotP(p,i){const k=DTS_SKILLS[p.skill]||DTS_SKILLS.moyen,n=dtsOrder().length;return Math.max(.03,Math.min(.99,k.a-k.b*i/Math.max(1,n-1)));}
+function dtsIsBot(i){const p=dts&&dts.players[i==null?dts.cur:i];return !!(p&&p.bot);}
+// ---------- cartes au choix ----------
+function dtsDeckOf(kind,s){const off=new Set(((s||(dts&&dts.s)||{}).cardsOff)||[]);return(kind==='bonus'?DTS_BONUS:DTS_MALUS).filter(c=>!off.has(c.id));}
 // ---------- réglages ----------
 function dtsDefaultSettings(){
   const names=Array.isArray(store.multiNames)&&store.multiNames.length>=2?store.multiNames.slice(0,DTS_MAXP):[store.playerName||'Joueur 1','Joueur 2'];
@@ -20814,7 +20884,8 @@ function dtsDefaultSettings(){
 function dtsNormalize(s){
   const d=dtsDefaultSettings();s=Object.assign({},d,s||{});
   if(!Array.isArray(s.players)||s.players.length<2)s.players=d.players;
-  s.players=s.players.slice(0,DTS_MAXP).map((p,i)=>({name:String(p&&p.name||'').slice(0,20),color:/^#[0-9a-f]{6}$/i.test(p&&p.color)?p.color:MP_COLORS[i%MP_COLORS.length]}));
+  s.players=s.players.slice(0,DTS_MAXP).map((p,i)=>{const o={name:String(p&&p.name||'').slice(0,20),color:/^#[0-9a-f]{6}$/i.test(p&&p.color)?p.color:MP_COLORS[i%MP_COLORS.length]};if(p&&p.bot){o.bot=true;o.skill=DTS_SKILLS[p.skill]?p.skill:'moyen';}return o;});
+  const ids=DTS_BONUS.concat(DTS_MALUS).map(c=>c.id);s.cardsOff=Array.isArray(s.cardsOff)?s.cardsOff.filter(x=>ids.includes(x)):[];
   if(!DTS_LENGTHS.some(x=>x.n===s.len))s.len=40;
   s.chronoSec=Math.max(5,Math.min(300,parseInt(s.chronoSec,10)||30));
   s.chalSec=Math.max(0,Math.min(600,parseInt(s.chalSec,10)||0));
@@ -20844,10 +20915,13 @@ function dtsRenderSetup(){
    (save?'<div class="card tp-resume-card"><div><b>Une partie est en cours</b><div class="muted">'+esc(save.players.map(p=>p.name+' (case '+p.pos+'/'+save.N+')').join(' · '))+'</div></div><div class="tp-row-btns"><button class="btn" id="dtsResumeBtn" type="button">▶ Reprendre</button><button class="btn ghost" id="dtsDropBtn" type="button">✕ Abandonner</button></div></div>':'')+
    '<div class="tp-setup-grid"><div class="tp-col">'+
    '<div class="card"><div class="tp-h">👥 Joueurs ou équipes <span class="muted">(2 à '+DTS_MAXP+')</span></div>'+
-     s.players.map((p,i)=>'<div class="tp-prow"><input type="color" class="tp-color dts-color" data-p="'+i+'" value="'+p.color+'" aria-label="Couleur du pion de '+esc(p.name||('joueur '+(i+1)))+'"><input type="text" class="dts-pname" data-p="'+i+'" maxlength="20" placeholder="Joueur '+(i+1)+'" value="'+esc(p.name)+'"><button type="button" class="btn ghost small dts-pdel" data-p="'+i+'" aria-label="Retirer ce joueur"'+(s.players.length<=2?' disabled':'')+'>✕</button></div>').join('')+
-     '<button type="button" class="btn ghost small" id="dtsAddP"'+(s.players.length>=DTS_MAXP?' disabled':'')+'>+ Ajouter un joueur</button></div>'+
+     (dtsOnlineSetup()?dtsOnlinePlayersHtml():'')+
+     s.players.map((p,i)=>dtsOnlineSetup()&&!p.bot?'':'<div class="tp-prow'+(p.bot?' dts-botrow':'')+'"><input type="color" class="tp-color dts-color" data-p="'+i+'" value="'+p.color+'" aria-label="Couleur du pion de '+esc(p.name||('joueur '+(i+1)))+'">'+(p.bot?'<span class="dts-boti" aria-hidden="true">🤖</span>':'')+'<input type="text" class="dts-pname" data-p="'+i+'" maxlength="20" placeholder="Joueur '+(i+1)+'" value="'+esc(p.name)+'">'+(p.bot?'<select class="dts-skill" data-p="'+i+'" aria-label="Niveau de l\'ORDI">'+Object.keys(DTS_SKILLS).map(k=>'<option value="'+k+'"'+(p.skill===k?' selected':'')+'>'+DTS_SKILLS[k].name+'</option>').join('')+'</select>':'')+'<button type="button" class="btn ghost small dts-pdel" data-p="'+i+'" aria-label="Retirer ce joueur"'+(!dtsOnlineSetup()&&s.players.length<=2?' disabled':'')+'>✕</button></div>').join('')+
+     '<div class="tp-row-btns">'+(dtsOnlineSetup()?'':'<button type="button" class="btn ghost small" id="dtsAddP"'+(s.players.length>=DTS_MAXP?' disabled':'')+'>+ Ajouter un joueur</button>')+'<button type="button" class="btn ghost small" id="dtsAddBot"'+(dtsSetupCount()>=DTS_MAXP?' disabled':'')+'>🤖 Ajouter un ORDI</button></div>'+
+     (dtsOnlineSetup()?'':'<div class="tp-row-btns tp-net-btns"><button type="button" class="btn ghost small" id="dtsNetHost">🌐 Héberger en ligne</button><button type="button" class="btn ghost small" id="dtsNetJoin">🔗 Rejoindre en ligne</button></div>')+'</div>'+
    '<div class="card"><div class="tp-h">🛤️ Plateau</div><div class="mode-chips dts-lenchips">'+DTS_LENGTHS.map(x=>'<div class="tag'+(s.len===x.n?' sel':'')+'" data-len="'+x.n+'">'+x.lab+' · '+x.n+' cases</div>').join('')+'</div>'+
      '<label class="tp-check"><input type="checkbox" id="dtsCards"'+(s.cards?' checked':'')+'><span>✨ 💀 Cases « Bonne dose » et « Mauvaise dose »<br><span class="muted">des cartes bonus (double dose, au piquet…) et malus (encore et encore, sujet mystère…)</span></span></label>'+
+     (s.cards?'<div class="dts-cardsel">'+[['bonus','✨ Bonne dose',DTS_BONUS],['malus','💀 Mauvaise dose',DTS_MALUS]].map(([k,t,L])=>'<div class="dts-cardsel-h">'+t+' <small class="muted">'+L.filter(c=>!s.cardsOff.includes(c.id)).length+' / '+L.length+'</small></div><div class="dts-cardsel-row">'+L.map(c=>{const on=!s.cardsOff.includes(c.id);return '<button type="button" class="dts-cchip'+(on?' on':'')+'" data-card="'+c.id+'" aria-pressed="'+on+'" title="'+esc(c.txt)+'">'+c.ico+' '+esc(c.name)+'</button>';}).join('')+'</div>').join('')+'<div class="muted dts-note">Touche une carte pour l\'activer ou la retirer. Sans aucune carte d\'un type, ses cases disparaissent du plateau.</div></div>':'')+
      '<label class="tp-check"><input type="checkbox" id="dtsChal"'+(s.chal&&hasChal?' checked':'')+(hasChal?'':' disabled')+'><span>⚡ Cases Challenge<br><span class="muted">'+(hasChal?'questions à citer : +1 case par bonne réponse, +2 si la difficulté est élevée ('+esc(GN[2]+' / '+GN[3])+')':'aucune question « Liste à citer » pour l\'instant')+'</span></span></label>'+
      (s.chal&&hasChal?'<div class="tp-diff"><span>Temps d\'un challenge</span><select id="dtsChalSec">'+[[0,'sans chrono'],[30,'30 s'],[45,'45 s'],[60,'1 min'],[90,'1 min 30'],[120,'2 min']].map(([v,l])=>'<option value="'+v+'"'+(s.chalSec===v?' selected':'')+'>'+l+'</option>').join('')+'</select></div>'+
        '<div class="tp-diff"><span>Gain maximum</span><select id="dtsChalCap">'+[[6,'6 cases'],[10,'10 cases'],[15,'15 cases'],[0,'illimité']].map(([v,l])=>'<option value="'+v+'"'+(s.chalCap===v?' selected':'')+'>'+l+'</option>').join('')+'</select></div>':'')+
@@ -20869,8 +20943,12 @@ function dtsWireSetup(){
   const s=dtsSet,rer=()=>{dtsSaveLast();dtsRenderSetup();};
   document.querySelectorAll('.dts-pname').forEach(i=>i.oninput=()=>{s.players[+i.dataset.p].name=i.value;dtsSaveLast();dtsValidate(true);});
   document.querySelectorAll('.dts-color').forEach(i=>i.oninput=()=>{s.players[+i.dataset.p].color=i.value;dtsSaveLast();});
-  document.querySelectorAll('.dts-pdel').forEach(b=>b.onclick=()=>{if(s.players.length>2){s.players.splice(+b.dataset.p,1);rer();}});
-  $d('dtsAddP').onclick=()=>{if(s.players.length<DTS_MAXP){s.players.push({name:'Joueur '+(s.players.length+1),color:MP_COLORS[s.players.length%MP_COLORS.length]});rer();const ins=document.querySelectorAll('.dts-pname');ins[ins.length-1].select();}};
+  document.querySelectorAll('.dts-pdel').forEach(b=>b.onclick=()=>{if(dtsOnlineSetup()||s.players.length>2){s.players.splice(+b.dataset.p,1);rer();}});
+  if($d('dtsAddP'))$d('dtsAddP').onclick=()=>{if(s.players.length<DTS_MAXP){s.players.push({name:'Joueur '+(s.players.length+1),color:MP_COLORS[s.players.length%MP_COLORS.length]});rer();const ins=document.querySelectorAll('.dts-pname');ins[ins.length-1].select();}};
+  $d('dtsAddBot').onclick=()=>{if(dtsSetupCount()>=DTS_MAXP)return;const used=new Set(s.players.map(p=>p.name));const nm=DTS_BOT_NAMES.find(n=>!used.has(n))||('ORDI '+(s.players.length+1));s.players.push({name:nm,color:MP_COLORS[(s.players.length+3)%MP_COLORS.length],bot:true,skill:'moyen'});rer();};
+  document.querySelectorAll('.dts-skill').forEach(x=>x.onchange=()=>{s.players[+x.dataset.p].skill=x.value;dtsSaveLast();});
+  document.querySelectorAll('.dts-cchip').forEach(b=>b.onclick=()=>{const id=b.dataset.card,off=new Set(s.cardsOff);off.has(id)?off.delete(id):off.add(id);s.cardsOff=[...off];rer();});
+  if($d('dtsNetHost')){$d('dtsNetHost').onclick=()=>netHostStart('dts');$d('dtsNetJoin').onclick=()=>netJoinOpen();}
   document.querySelectorAll('.dts-lenchips [data-len]').forEach(c=>c.onclick=()=>{s.len=+c.dataset.len;rer();});
   $d('dtsCards').onchange=e=>{s.cards=e.target.checked;dtsSaveLast();};
   $d('dtsChal').onchange=e=>{s.chal=e.target.checked;rer();};
@@ -20892,20 +20970,23 @@ function dtsValidate(quiet){
   const av=dtsAvailThemes();
   if(!av.length)errs.push('Aucun grand thème n\'a de sujet utilisable : il faut des étiquettes avec au moins une question dans chacun des 4 groupes de difficulté.');
   else if(av.length<4)warns.push('Thème'+(4-av.length>1?'s':'')+' sans sujet ('+DTS_THEMES.filter((T,k)=>!av.includes(k)).map(T=>T.name).join(', ')+') : '+(4-av.length>1?'leurs':'ses')+' cases seront remplacées par les autres thèmes.');
-  const btn=$d('dtsGoBtn');if(btn)btn.disabled=!!errs.length;
+  if(dtsOnlineSetup()&&netOnline().length<2)errs.push('Invite au moins un joueur dans le salon en ligne.');
+  if(dtsSetupCount()<2)errs.push('Il faut au moins 2 joueurs.');
+  const btn=$d('dtsGoBtn');if(btn)btn.disabled=!!errs.length;if(btn&&dtsOnlineSetup())btn.textContent='▶ Lancer la partie en ligne ('+dtsSetupCount()+' joueurs)';
   const m=$d('dtsSetupMsg');
   if(m&&(quiet||errs.length||warns.length)){m.textContent=errs.concat(warns).join(' ');m.classList.remove('good');m.classList.toggle('show',!!(errs.length||warns.length));m.classList.toggle('warn',!errs.length&&!!warns.length);}
   return !errs.length;
 }
 // ---------- plateau ----------
-function dtsBuildCells(N,cards,chal,avail){
+function dtsBuildCells(N,cards,chal,avail,s){
+  const hasB=cards&&dtsDeckOf('bonus',s).length>0,hasM=cards&&dtsDeckOf('malus',s).length>0;
   const cells=[{t:'start'}];let bag=[],prev=-1;
   const nextTheme=()=>{if(!bag.length)bag=shuffle(avail.slice());let k=bag.findIndex(x=>x!==prev);if(k<0)k=0;prev=bag.splice(k,1)[0];return prev;};
   for(let i=1;i<N;i++){
     let t='theme';
     if(chal&&i%7===5)t='chal';
-    else if(cards&&i%11===3)t='bonus';
-    else if(cards&&i%11===8)t='malus';
+    else if(hasB&&i%11===3)t='bonus';
+    else if(hasM&&i%11===8)t='malus';
     cells.push(t==='theme'?{t,th:nextTheme()}:{t});
   }
   cells.push({t:'final'});
@@ -20913,19 +20994,23 @@ function dtsBuildCells(N,cards,chal,avail){
 }
 function dtsStart(){
   const s=JSON.parse(JSON.stringify(dtsSet));
+  const online=dtsOnlineSetup();
+  if(online){const on=netOnline();s.players=on.map(p=>({name:p.name,color:p.color,nid:p.id})).concat(s.players.filter(p=>p.bot)).slice(0,DTS_MAXP);}
   s.players.forEach((p,i)=>{p.name=(p.name||'').trim()||('Joueur '+(i+1));});
-  store.multiNames=s.players.map(p=>p.name);
+  if(!online)store.multiNames=s.players.filter(p=>!p.bot).map(p=>p.name);
   dtsAnalyze();
   const av=dtsAvailThemes(),chal=s.chal&&dtsHasChal();
   const N=s.len;
-  dts={v:1,s,N,seed:1+Math.floor(Math.random()*1e9),cells:dtsBuildCells(N,s.cards,chal,av),players:s.players.map(p=>({name:p.name,color:p.color,pos:0,ok:0,n:0,skip:0,joker:s.joker?1:0})),cur:0,ctx:{who:-1,scr:'starter',crit:DTS_STARTERS[Math.floor(Math.random()*DTS_STARTERS.length)]},used:[],recent:[],log:[],winner:null,started:Date.now()};
+  dts={v:1,s,N,seed:1+Math.floor(Math.random()*1e9),cells:dtsBuildCells(N,s.cards,chal,av,s),hist:[],players:s.players.map(p=>({name:p.name,color:p.color,pos:0,ok:0,n:0,skip:0,joker:s.joker&&!p.bot?1:0,bot:!!p.bot,skill:p.skill||'moyen'})),cur:0,ctx:{who:-1,scr:'starter',crit:DTS_STARTERS[Math.floor(Math.random()*DTS_STARTERS.length)]},used:[],recent:[],log:[],winner:null,started:Date.now()};
   dtsLog('🎬 La partie commence !');
+  if(online){dts.net=true;dts.players.forEach((p,i)=>{if(s.players[i].nid)p.nid=s.players[i].nid;});net.phase='game';(net.invites||[]).forEach(i=>{try{i.pc&&i.pc.close();}catch(e){}});net.invites=[];netBroadcast({type:'start',mode:'dts',total:0,opts:net.opts});netBroadcastLobby();}
   dtsPersist();dtsShowGame();
   SND.play('end');FX.confetti(60);
 }
 function dtsPersist(){
-  if(!dts)return;
-  const o={};['v','s','N','seed','cells','players','cur','ctx','used','recent','log','winner','started'].forEach(k=>o[k]=dts[k]);
+  if(!dts||dts.mirror)return;
+  if(dts.net){dtsNetSync();return;}
+  const o={};['v','s','N','seed','cells','players','cur','ctx','used','recent','log','winner','started','hist'].forEach(k=>o[k]=dts[k]);
   dtsStore().save=dts.winner!=null?null:JSON.parse(JSON.stringify(o));
   saveStore();
 }
@@ -20934,22 +21019,25 @@ function dtsLoadSave(){
   const t=JSON.parse(JSON.stringify(sv));
   t.players.forEach(p=>{p.pos=Math.max(0,Math.min(t.N,p.pos|0));p.skip=p.skip|0;p.joker=p.joker|0;});
   if(!t.seed)t.seed=1+Math.floor(Math.random()*1e9);
+  if(!Array.isArray(t.hist))t.hist=[];
   if(t.ctx)t.ctx.asking=false;
   return t;
 }
 function dtsLog(t){dts.log.unshift(t);dts.log=dts.log.slice(0,40);}
 /* plateau serpentin : une route qui ondule, des virages arrondis, des cases rondes posées à intervalles réguliers */
-const DTS_W=1000,DTS_GAP=150,DTS_M=118;
+const DTS_GEOS={wide:{W:1000,GAP:150,M:118,per:94,amp:[16,26],maxR:12},tall:{W:540,GAP:128,M:104,per:90,amp:[8,14],maxR:24}};
+function dtsWantMode(){const w=($d('dtsBoardWrap')&&$d('dtsBoardWrap').clientWidth)||window.innerWidth;return w&&w<620?'tall':'wide';}
 function dtsRng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};}
 function dtsLay(){
-  if(dts._lay&&dts._lay.key===dts.N+':'+dts.seed)return dts._lay;
+  const mode=dts._mode||'wide',G=DTS_GEOS[mode],DTS_W=G.W,DTS_GAP=G.GAP,DTS_M=G.M;
+  if(dts._lay&&dts._lay.key===dts.N+':'+dts.seed+':'+mode)return dts._lay;
   const N=dts.N,R=DTS_GAP/2,rowLen=DTS_W-2*DTS_M,turn=Math.PI*R;
   let rows=2,best=1e9;
-  for(let r=2;r<=12;r++){const per=(r*rowLen*1.06+(r-1)*turn)/N;const d=Math.abs(per-94)+(per<84?100:0);if(d<best){best=d;rows=r;}}
+  for(let r=2;r<=G.maxR;r++){const per=(r*rowLen*1.06+(r-1)*turn)/N;const d=Math.abs(per-G.per)+(per<82?100:0);if(d<best){best=d;rows=r;}}
   const H=2*DTS_M-40+(rows-1)*DTS_GAP,rnd=dtsRng(dts.seed),dense=[];
   const yBase=r=>H-(DTS_M-20)-r*DTS_GAP;
   for(let r=0;r<rows;r++){
-    const dir=r%2?-1:1,amp=16+rnd()*26,fr=1+Math.floor(rnd()*2)+rnd()*.4,ph=rnd()*Math.PI*2,y0=yBase(r),steps=140;
+    const dir=r%2?-1:1,amp=G.amp[0]+rnd()*G.amp[1],fr=(mode==='tall'?1:1+Math.floor(rnd()*2))+rnd()*.4,ph=rnd()*Math.PI*2,y0=yBase(r),steps=140;
     for(let k=0;k<=steps;k++){const t=k/steps;const x=dir>0?DTS_M+t*rowLen:DTS_W-DTS_M-t*rowLen;dense.push([x,y0+amp*Math.sin(ph+fr*2*Math.PI*t)*Math.sin(Math.PI*t)]);}
     if(r<rows-1){
       const cx=dir>0?DTS_W-DTS_M:DTS_M,cy=y0-R,bulge=1+rnd()*.18;
@@ -20960,7 +21048,7 @@ function dtsLay(){
   const L=cum[cum.length-1],pts=[];let j=0;
   for(let i=0;i<=N;i++){const d=L*i/N;while(j<cum.length-2&&cum[j+1]<d)j++;const f=(d-cum[j])/Math.max(1e-6,cum[j+1]-cum[j]);pts.push([dense[j][0]+(dense[j+1][0]-dense[j][0])*f,dense[j][1]+(dense[j+1][1]-dense[j][1])*f]);}
   const deco=[];for(let k=0;k<26;k++)deco.push([rnd()*DTS_W,rnd()*H,1+rnd()*2.4,rnd()]);
-  dts._lay={key:N+':'+dts.seed,pts,dense,H,deco};
+  dts._lay={key:N+':'+dts.seed+':'+mode,pts,dense,H,deco,W:DTS_W};
   return dts._lay;
 }
 function dtsCellXY(i){return dtsLay().pts[Math.max(0,Math.min(dts.N,i))];}
@@ -20973,7 +21061,8 @@ function dtsCellInfo(c){
   return{color:'#5b4fa8',ico:'🚩',name:'Départ'};
 }
 function dtsDrawBoard(){
-  const Ly=dtsLay(),W=DTS_W,H=Ly.H,svg=$d('dtsBoard');svg.setAttribute('viewBox','0 0 '+W+' '+H);
+  dts._mode=dtsWantMode();
+  const Ly=dtsLay(),W=Ly.W,H=Ly.H,svg=$d('dtsBoard');svg.classList.toggle('tall',dts._mode==='tall');svg.setAttribute('viewBox','0 0 '+W+' '+H);
   let s='<defs><radialGradient id="dtsShine" cx="35%" cy="28%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient>'+
     '<radialGradient id="dtsFinal" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset=".55" stop-color="#ffc93c"/><stop offset="1" stop-color="#c77d00"/></radialGradient></defs>';
   Ly.deco.forEach(([x,y,r,o])=>{s+='<circle cx="'+x.toFixed(0)+'" cy="'+y.toFixed(0)+'" r="'+r.toFixed(1)+'" fill="#ffd54a" opacity="'+(.12+o*.3).toFixed(2)+'"/>';});
@@ -21021,14 +21110,16 @@ function dtsDrawPawns(full){
   }
   dts.players.forEach((p,i)=>{const e=g.querySelector('[data-p="'+i+'"]');const xy=dtsPawnXY(i);e.style.transform='translate('+xy[0].toFixed(1)+'px,'+xy[1].toFixed(1)+'px)';e.classList.toggle('cur',i===dts.cur&&dts.winner==null);});
   const cur=g.querySelector('[data-p="'+dts.cur+'"]');if(cur)g.appendChild(cur);
+  if(dts.net)dtsNetSync();
 }
 function dtsRenderSide(){
   const p=dts.players[dts.cur];
-  $d('dtsTurn').innerHTML='<div class="tp-turn-name" style="--pc:'+p.color+'"><span class="tp-turn-dot"></span>Au tour de <b>'+esc(p.name)+'</b></div><div class="muted">Case '+p.pos+' / '+dts.N+' · '+esc(dtsCellInfo(dts.cells[p.pos]).name)+'</div>';
+  $d('dtsTurn').innerHTML='<div class="tp-turn-name" style="--pc:'+p.color+'"><span class="tp-turn-dot"></span>Au tour de <b>'+esc(dtsPName(p))+'</b></div><div class="muted">Case '+p.pos+' / '+dts.N+' · '+esc(dtsCellInfo(dts.cells[p.pos]).name)+'</div>';
   const order=dts.players.map((q,i)=>i).sort((a,b)=>dts.players[b].pos-dts.players[a].pos||a-b);
-  $d('dtsPlayers').innerHTML=order.map(i=>{const q=dts.players[i];return '<div class="tp-pl'+(i===dts.cur?' cur':'')+'" style="--pc:'+q.color+'"><span class="dts-pl-dot">'+esc((q.name||'?').trim().charAt(0).toUpperCase())+'</span><div class="tp-pl-txt"><b>'+esc(q.name)+'</b><span>Case '+q.pos+' / '+dts.N+' · '+q.ok+' / '+q.n+' juste'+(q.ok>1?'s':'')+(q.skip?' · 🧑‍🏫 au piquet':'')+'</span><span class="dts-prog"><i style="width:'+Math.round(q.pos/dts.N*100)+'%"></i></span></div></div>';}).join('');
+  $d('dtsPlayers').innerHTML=order.map(i=>{const q=dts.players[i];return '<div class="tp-pl'+(i===dts.cur?' cur':'')+'" style="--pc:'+q.color+'"><span class="dts-pl-dot">'+esc((q.name||'?').trim().charAt(0).toUpperCase())+'</span><div class="tp-pl-txt"><b>'+esc(dtsPName(q))+(dts.mirror&&q.nid===dtsMeId()?' <small>(toi)</small>':'')+'</b><span>Case '+q.pos+' / '+dts.N+' · '+q.ok+' / '+q.n+' juste'+(q.ok>1?'s':'')+(q.skip?' · 🧑‍🏫 au piquet':'')+'</span><span class="dts-prog"><i style="width:'+Math.round(q.pos/dts.N*100)+'%"></i></span></div></div>';}).join('');
   $d('dtsLog').innerHTML=dts.log.slice(0,7).map((t,i)=>'<div class="tp-log-line'+(i===0?' new':'')+'">'+esc(t)+'</div>').join('');
-  $d('dtsPlayBtn').classList.toggle('hidden',!!(dtsOverlayOpen()||dtsBusy||dts.winner!=null));
+  $d('dtsPlayBtn').classList.toggle('hidden',!!(dts.mirror||dtsNetAsk||dtsOverlayOpen()||dtsBusy||dts.winner!=null));
+  if(dts.net||dts.mirror){const mine=dts.mirror?(p.nid===dtsMeId()):(!p.nid||p.nid==='h'||p.bot);$d('dtsTurn').insertAdjacentHTML('beforeend',mine&&!p.bot?'<div class="tp-you">👉 C\'est à toi !</div>':'<div class="tp-wait">⏳ '+esc(dtsPName(p))+(p.bot?' réfléchit…':' joue sur son appareil.')+'</div>');}
 }
 function dtsShowGame(){
   $d('dtsSetup').classList.add('hidden');$d('dtsEnd').classList.add('hidden');$d('dtsGame').classList.remove('hidden');
@@ -21042,7 +21133,7 @@ function dtsOverlay(html,color){const o=$d('dtsOverlay');o.innerHTML='<div class
 function dtsPeek(on){const o=$d('dtsOverlay');o.classList.toggle('peek',!!on);const b=$d(on?'dtsUnpeekBtn':'dtsPeekBtn');if(b)setTimeout(()=>b.focus({preventScroll:true}),20);if(on&&window.matchMedia('(max-width:900px),(max-height:700px)').matches){const w=$d('dtsBoardWrap');if(w)w.scrollIntoView({block:'center',behavior:FX.isOn()?'smooth':'auto'});}}
 function dtsCloseOverlay(){const o=$d('dtsOverlay');o.classList.remove('show','peek');o.classList.add('hidden');o.innerHTML='';if(dts&&$d('dtsPlayBtn'))$d('dtsPlayBtn').classList.toggle('hidden',dtsBusy||dts.winner!=null);}
 function dtsOverlayOpen(){const o=$d('dtsOverlay');return !!(o&&!o.classList.contains('hidden'));}
-function dtsWho(){const p=dts.players[dts.cur];return '<div class="dts-who" style="--pc:'+p.color+'"><span class="tp-turn-dot"></span>'+esc(p.name)+'</div>';}
+function dtsWho(){const p=dts.players[dts.cur];return '<div class="dts-who" style="--pc:'+p.color+'"><span class="tp-turn-dot"></span>'+esc(dtsPName(p))+'</div>';}
 function dtsFocusFirst(o){const f=o.querySelector('.tp-ocard button:not([disabled]):not(.dts-peek)');if(f)setTimeout(()=>f.focus({preventScroll:true}),30);}
 function dtsRandTheme(){const av=dtsAvailThemes();return av[Math.floor(Math.random()*av.length)];}
 function dtsPickSubject(th,needLvl){
@@ -21056,19 +21147,21 @@ function dtsPickSubject(th,needLvl){
 }
 function dtsTurn(){
   clearTimeout(dtsTurnT);
-  if(!dts||dts.winner!=null||dtsAsking||dtsBusy||!showViewIs('dts')||$d('dtsGame').classList.contains('hidden'))return;
+  if(!dts||dts.mirror||dts.winner!=null||dtsAsking||dtsBusy||dtsNetAsk||!showViewIs('dts')||$d('dtsGame').classList.contains('hidden'))return;
   if(dts.ctx&&dts.ctx.scr==='starter'){dtsStarterScr(dts.ctx);return;}
   const p=dts.players[dts.cur];
   if(dts.ctx&&dts.ctx.who===dts.cur){dtsShowCtx(dts.ctx);return;}
   if(p.skip>0){
     p.skip--;dtsLog('🧑‍🏫 '+p.name+' est au piquet et passe son tour.');dtsPersist();dtsRenderSide();
     const o=dtsOverlay(dtsWho()+'<div class="tp-ocard-h">🧑‍🏫 Au piquet !</div><div class="muted">'+esc(p.name)+' passe son tour.</div><div class="dts-btns"><button type="button" class="btn" id="dtsOkBtn">Joueur suivant ▶</button></div>',DTS_MALUS_COLOR);
-    $d('dtsOkBtn').onclick=()=>{dtsCloseOverlay();dtsNext();};dtsFocusFirst(o);return;
+    $d('dtsOkBtn').onclick=()=>{dtsCloseOverlay();dtsNext();};dtsFocusFirst(o);
+    if(p.bot)dtsBotSchedule(()=>{const b=$d('dtsOkBtn');if(b)b.click();},1200);
+    return;
   }
   const c=dts.cells[p.pos];let ctx={who:dts.cur,mods:{}};
   if(c.t==='final'){const th=dtsRandTheme();ctx=Object.assign(ctx,{scr:'subject',kind:'final',th,tag:dtsPickSubject(th)});}
   else if(c.t==='chal'&&dtsHasChal())ctx=Object.assign(ctx,{scr:'chal',kind:'chal'});
-  else if(c.t==='bonus'||c.t==='malus'){const deck=c.t==='bonus'?DTS_BONUS:DTS_MALUS;ctx=Object.assign(ctx,{scr:'draw',deck:c.t,card:deck[Math.floor(Math.random()*deck.length)].id});}
+  else if((c.t==='bonus'||c.t==='malus')&&dtsDeckOf(c.t).length){const deck=dtsDeckOf(c.t);ctx=Object.assign(ctx,{scr:'draw',deck:c.t,card:deck[Math.floor(Math.random()*deck.length)].id});}
   else{const impro=c.t==='start'&&dts.s.firstImpro&&dtsAvailThemes().includes(3)?3:null;const th=impro!=null?impro:(c.t==='theme'&&dtsA.th[c.th]&&dtsA.th[c.th].list.length?c.th:dtsRandTheme());ctx=Object.assign(ctx,{scr:'subject',kind:'normal',th,tag:dtsPickSubject(th)});}
   dts.ctx=ctx;dtsPersist();dtsShowCtx(ctx);
 }
@@ -21081,7 +21174,18 @@ function dtsStarterScr(ctx){
 }
 function dtsCardDef(ctx){return(ctx.deck==='bonus'?DTS_BONUS:DTS_MALUS).find(c=>c.id===ctx.card);}
 function dtsShowCtx(ctx){
+  dtsShowCtxRaw(ctx);
+  if(!dts||dts.mirror||dts.ctx!==ctx)return;
+  const m=ctx.mods||{};
+  if(ctx.scr==='subject'&&m.others){
+    if(dts.players.every((q,i)=>i===dts.cur||q.bot))dtsBotSchedule(()=>{const L=[...document.querySelectorAll('#dtsOverlay .dts-lvl:not(.off)')];const b=L[L.length-1];if(b){dtsLog('🎭 Les ORDI choisissent « '+dtsLvlName(+b.dataset.l)+' » pour '+dts.players[dts.cur].name+'.');b.click();}},1300);
+    return;
+  }
+  if(dtsIsBot()&&ctx.scr!=='starter')dtsBotSchedule(dtsBotAct,ctx.scr==='botans'?2600:1100);
+}
+function dtsShowCtxRaw(ctx){
   dtsRenderSide();
+  if(ctx.scr==='botans')return dtsBotRevealScr(ctx);
   if(ctx.scr==='draw')return dtsDrawCardScr(ctx);
   if(ctx.scr==='piquet')return dtsPiquetScr(ctx);
   if(ctx.scr==='alacarte')return dtsAlaCarteScr(ctx);
@@ -21206,8 +21310,31 @@ function dtsPickQ(ctx,i){
   if(!f.length){const ids=new Set(c.map(q=>q.id));dts.used=dts.used.filter(id=>!ids.has(id));f=c;}
   return f[Math.floor(Math.random()*f.length)];
 }
+function dtsChronoFor(ctx,q){
+  const m=ctx.mods||{};
+  if(ctx.kind==='chal')return{on:dts.s.chalSec>0,sec:Math.max(5,Math.round((dts.s.chalSec||60)/qChronoMul(q)))};
+  if(m.chrono)return{on:true,sec:m.chrono};
+  return{on:!!dts.s.chrono,sec:dts.s.chronoSec||30};
+}
+function dtsBannerHtml(ctx,i){
+  const p=dts.players[dts.cur],T=DTS_THEMES[ctx.th];
+  return '🧪 <b>'+esc(dtsPName(p))+'</b> · '+(ctx.kind==='chal'?'<span class="tp-qcat" style="--c:'+DTS_CHAL_COLOR+'">⚡ Challenge</span>':'<span class="tp-qcat" style="--c:'+(T?T.color:'#ffd54a')+'">'+esc(ctx.tag)+'</span>')+' · <span class="dts-qlvl" style="--c:'+dtsLvlColor(i)+'">'+esc(dtsLvlName(i))+' · '+(ctx.kind==='chal'?(dtsHigh(i)?'+2':'+1')+' / réponse':(ctx.kind==='final'?'🏆 pour gagner':(ctx.total?'💯 Total · '+(ctx.total.k+1)+' / '+ctx.total.levels.length+' · +1':'+'+(i+1)*((ctx.mods||{}).double?2:1))))+'</span>';
+}
+function dtsQuestionUi(q,banner,col){
+  $d('playNav').classList.remove('hidden');
+  showView('playing');
+  renderCurrentQuestionDisplay();
+  const t=$d('mpTurn');
+  t.classList.remove('hidden');t.style.setProperty('--pc',col);
+  t.innerHTML=banner+' <button type="button" class="dts-qpeek" id="dtsQPeek" title="Cacher la question et voir le plateau">🗺️ Voir le plateau</button>';
+  $d('dtsQPeek').onclick=dtsBoardModalOpen;
+  dtsNoDuo(q);
+  $d('nextBtn').textContent='Retour au plateau ▶';
+}
 function dtsAsk(ctx,i){
-  if(dtsAsking||dtsBusy)return;
+  if(dtsAsking||dtsBusy||dtsNetAsk)return;
+  if(dtsIsBot()){dtsBotAnswer(ctx,i);return;}
+  if(dtsNetCurRemote()){dtsNetAskRemote(ctx,i);return;}
   const q=dtsPickQ(ctx,i);
   if(!q){kmsg.alert('Aucune question disponible à ce niveau.');return;}
   dts.used.push(q.id);if(dts.used.length>1500)dts.used=dts.used.slice(-1000);
@@ -21218,21 +21345,10 @@ function dtsAsk(ctx,i){
     dtsAsking=true;dtsAns=null;
     mpReset();stopRush();suddenOver=false;gameMode='dts';
     jokersOn=false;jokers={fifty:0,hint:0};reviseMode=false;
-    const m=ctx.mods||{};
-    if(ctx.kind==='chal'){chronoEnabled=dts.s.chalSec>0;chronoSeconds=Math.max(5,Math.round((dts.s.chalSec||60)/qChronoMul(q)));}
-    else if(m.chrono){chronoEnabled=true;chronoSeconds=m.chrono;}
-    else{chronoEnabled=!!dts.s.chrono;chronoSeconds=dts.s.chronoSec||30;}
+    const cr=dtsChronoFor(ctx,q);chronoEnabled=cr.on;chronoSeconds=cr.sec;
     currentQ=q;answered=false;currentListeState=null;points=0;questionsAsked=1;sessionLength=1;
-    $d('playNav').classList.remove('hidden');
-    showView('playing');
-    renderCurrentQuestionDisplay();
-    const p=dts.players[dts.cur],t=$d('mpTurn'),T=DTS_THEMES[ctx.th];
-    t.classList.remove('hidden');t.style.setProperty('--pc',p.color);
-    t.innerHTML='🧪 <b>'+esc(p.name)+'</b> · '+(ctx.kind==='chal'?'<span class="tp-qcat" style="--c:'+DTS_CHAL_COLOR+'">⚡ Challenge</span>':'<span class="tp-qcat" style="--c:'+(T?T.color:'#ffd54a')+'">'+esc(ctx.tag)+'</span>')+' · <span class="dts-qlvl" style="--c:'+dtsLvlColor(i)+'">'+esc(dtsLvlName(i))+' · '+(ctx.kind==='chal'?(dtsHigh(i)?'+2':'+1')+' / réponse':(ctx.kind==='final'?'🏆 pour gagner':(ctx.total?'💯 Total · '+(ctx.total.k+1)+' / '+ctx.total.levels.length+' · +1':'+'+(i+1)*((ctx.mods||{}).double?2:1))))+'</span>';
-    t.innerHTML+=' <button type="button" class="dts-qpeek" id="dtsQPeek" title="Cacher la question et voir le plateau">🗺️ Voir le plateau</button>';
-    $d('dtsQPeek').onclick=dtsBoardModalOpen;
-    dtsNoDuo(q);
-    $d('nextBtn').textContent='Retour au plateau ▶';
+    dtsQuestionUi(q,dtsBannerHtml(ctx,i),dts.players[dts.cur].color);
+    if(dts.net)dtsNetWaitOverlay(ctx,i);
   };
   if(card&&FX.isOn()){card.classList.add('tp-flip');setTimeout(go,window.__tpFast?0:330);}else go();
 }
@@ -21283,8 +21399,16 @@ function dtsBack(){
   dtsDrawBoard();dtsRenderSide();
   dtsResolve(a,false);
 }
+function dtsHistAdd(ctx,a){
+  if(!dts||ctx.lvl==null)return;
+  if(!Array.isArray(dts.hist))dts.hist=[];
+  const m=ctx.mods||{};
+  dts.hist.push({p:dts.cur,k:ctx.kind||'normal',l:ctx.lvl,ok:!!a.ok,n:a.n|0,th:ctx.th==null?-1:ctx.th,tag:ctx.tag||'',f:!!(ctx.total||m.others||ctx.scr==='between'||ctx.why)});
+  if(dts.hist.length>2000)dts.hist=dts.hist.slice(-2000);
+}
 function dtsResolve(a,silent){
   const ctx=dts.ctx||{},p=dts.players[dts.cur],m=ctx.mods||{};
+  dtsHistAdd(ctx,a);
   ctx.asking=false;
   if(ctx.kind==='chal'){
     const per=dtsHigh(ctx.lvl)?2:1,raw=a.n*per,cap=dts.s.chalCap,gain=cap?Math.min(cap,raw):raw;
@@ -21353,13 +21477,55 @@ function dtsMoveBy(k,cb){
     cb&&cb();
   })();
 }
-function dtsAdvanceTurn(){dts.cur=(dts.cur+1)%dts.players.length;dts.ctx=null;dtsPersist();}
+function dtsAdvanceTurn(){dts.cur=(dts.cur+1)%dts.players.length;dts.ctx=null;
+  if(dts.net){let g=0;while(g++<dts.players.length&&dtsNetOffline(dts.cur)){dtsLog('⏭️ '+dts.players[dts.cur].name+' est déconnecté : son tour est passé.');dts.cur=(dts.cur+1)%dts.players.length;}}
+  dtsPersist();}
 function dtsEndTurn(){dts.ctx=null;dtsNext();}
 function dtsNext(){
   dtsAdvanceTurn();
   dtsLog('➡️ Au tour de '+dts.players[dts.cur].name+'.');
   SND.play('turn');dtsPersist();dtsDrawPawns();dtsRenderSide();
   clearTimeout(dtsTurnT);dtsTurnT=setTimeout(dtsTurn,window.__tpFast?0:650);
+}
+function dtsReport(){
+  const H=dts.hist||[],n=dtsOrder().length;
+  return dts.players.map((p,i)=>{
+    const mine=H.filter(h=>h.p===i),q=mine.filter(h=>h.k!=='chal'),free=q.filter(h=>!h.f),ch=mine.filter(h=>h.k==='chal');
+    const rate=a=>a.length?a.filter(h=>h.ok).length/a.length:null;
+    const grp=[0,1,2,3].map(g=>{const a=q.filter(h=>dtsGroup(h.l)===g);return{n:a.length,ok:a.filter(h=>h.ok).length};});
+    const avg=free.length?free.reduce((s,h)=>s+h.l,0)/free.length:null;
+    const best=q.filter(h=>h.ok).sort((a,b)=>b.l-a.l)[0]||null;
+    const byTh=DTS_THEMES.map((T,k)=>{const a=q.filter(h=>h.th===k);return{k,n:a.length,r:rate(a)};}).filter(x=>x.n>=2);
+    const topTh=byTh.slice().sort((a,b)=>b.r-a.r)[0],lowTh=byTh.slice().sort((a,b)=>a.r-b.r)[0];
+    const r=rate(free);let verdict=null;
+    if(free.length>=3){
+      if(r>=.8)verdict=['🎯','Tu pourrais viser plus haut','tu as réussi '+Math.round(r*100)+' % des doses que tu as choisies.'];
+      else if(r<=.4)verdict=['🔥','Tu vises un peu trop haut',Math.round(r*100)+' % de réussite sur tes choix : une dose plus faible rapporterait plus.'];
+      else verdict=['⚖️','Bien dosé',Math.round(r*100)+' % de réussite sur tes choix.'];
+    }
+    return{i,p,n:q.length,ok:q.filter(h=>h.ok).length,free,r,grp,avg,best,topTh,lowTh,verdict,cited:ch.reduce((s,h)=>s+h.n,0),chN:ch.length};
+  });
+}
+function dtsReportHtml(){
+  const R=dtsReport();if(!R.some(x=>x.n||x.chN))return '';
+  const awards=[];
+  const brave=R.filter(x=>x.avg!=null&&x.free.length>=2).sort((a,b)=>b.avg-a.avg)[0];
+  if(brave)awards.push(['🦁','Le plus téméraire',brave.p,'dose moyenne : '+dtsLvlName(Math.round(brave.avg))]);
+  const acc=R.filter(x=>x.n>=3).sort((a,b)=>(b.ok/b.n)-(a.ok/a.n))[0];
+  if(acc)awards.push(['🎯','Le plus juste',acc.p,Math.round(acc.ok/acc.n*100)+' % de bonnes réponses']);
+  const big=R.filter(x=>x.best).sort((a,b)=>b.best.l-a.best.l)[0];
+  if(big)awards.push(['💎','La plus grosse dose',big.p,dtsLvlName(big.best.l)+' en « '+big.best.tag+' »']);
+  const cit=R.filter(x=>x.cited>0).sort((a,b)=>b.cited-a.cited)[0];
+  if(cit)awards.push(['⚡','Roi des challenges',cit.p,cit.cited+' réponse'+(cit.cited>1?'s':'')+' citée'+(cit.cited>1?'s':'')]);
+  const GN=dtsGroupNames();
+  return '<div class="dts-report"><div class="tp-h">📊 Bilan de la partie</div>'+
+    (awards.length?'<div class="dts-awards">'+awards.map(([ico,t,p,d])=>'<div class="dts-award" style="--pc:'+p.color+'"><span class="dts-award-ico">'+ico+'</span><b>'+esc(t)+'</b><span class="dts-award-who">'+esc(dtsPName(p))+'</span><small>'+esc(d)+'</small></div>').join('')+'</div>':'')+
+    '<div class="dts-rep-grid">'+R.map(x=>'<div class="dts-rep" style="--pc:'+x.p.color+'"><div class="dts-rep-h"><span class="dts-pl-dot">'+esc((x.p.name||'?').trim().charAt(0).toUpperCase())+'</span><b>'+esc(dtsPName(x.p))+'</b><span class="muted">'+x.ok+' / '+x.n+'</span></div>'+
+      (x.verdict?'<div class="dts-verdict"><span>'+x.verdict[0]+'</span><div><b>'+esc(x.verdict[1])+'</b><small>'+esc(x.verdict[2])+'</small></div></div>':(x.n?'<div class="muted dts-note">Pas assez de choix libres pour un avis.</div>':''))+
+      '<div class="dts-bars">'+x.grp.map((g,k)=>'<div class="dts-bar" title="'+esc(GN[k])+' : '+g.ok+' / '+g.n+'"><span class="dts-bar-l">'+esc(GN[k])+'</span><span class="dts-bar-t"><i style="width:'+(g.n?Math.round(g.ok/g.n*100):0)+'%"></i></span><span class="dts-bar-v">'+(g.n?g.ok+' / '+g.n:'—')+'</span></div>').join('')+'</div>'+
+      (x.topTh&&x.lowTh&&x.topTh.k!==x.lowTh.k?'<div class="dts-rep-th">💪 '+DTS_THEMES[x.topTh.k].ico+' '+esc(DTS_THEMES[x.topTh.k].name)+' ('+Math.round(x.topTh.r*100)+' %) · 🩹 '+DTS_THEMES[x.lowTh.k].ico+' '+esc(DTS_THEMES[x.lowTh.k].name)+' ('+Math.round(x.lowTh.r*100)+' %)</div>':'')+
+      (x.chN?'<div class="dts-rep-th">⚡ '+x.chN+' challenge'+(x.chN>1?'s':'')+' · '+x.cited+' réponse'+(x.cited>1?'s':'')+' citée'+(x.cited>1?'s':'')+'</div>':'')+
+      '</div>').join('')+'</div></div>';
 }
 function dtsWin(i){
   dts.winner=i;const p=dts.players[i];
@@ -21369,18 +21535,239 @@ function dtsWin(i){
   $d('dtsGame').classList.add('hidden');
   const end=$d('dtsEnd');end.classList.remove('hidden');
   end.innerHTML='<div class="card tp-end"><div class="tp-end-trophy">🏆</div><div class="tp-end-title">Victoire de <span style="color:'+p.color+'">'+esc(p.name)+'</span> !</div>'+
-    '<div class="tp-end-list">'+rank.map((q,k)=>'<div class="tp-pl'+(q.j===i?' cur':'')+'" style="--pc:'+q.color+'"><span class="tp-rank">'+(k+1)+'</span><span class="dts-pl-dot">'+esc((q.name||'?').trim().charAt(0).toUpperCase())+'</span><div class="tp-pl-txt"><b>'+esc(q.name)+'</b><span>Case '+q.pos+' / '+dts.N+' · '+q.ok+' bonne'+(q.ok>1?'s':'')+' réponse'+(q.ok>1?'s':'')+' sur '+q.n+'</span></div></div>').join('')+'</div>'+
+    '<div class="tp-end-list">'+rank.map((q,k)=>'<div class="tp-pl'+(q.j===i?' cur':'')+'" style="--pc:'+q.color+'"><span class="tp-rank">'+(k+1)+'</span><span class="dts-pl-dot">'+esc((q.name||'?').trim().charAt(0).toUpperCase())+'</span><div class="tp-pl-txt"><b>'+esc(dtsPName(q))+(dts.mirror&&q.nid===dtsMeId()?' <small>(toi)</small>':'')+'</b><span>Case '+q.pos+' / '+dts.N+' · '+q.ok+' bonne'+(q.ok>1?'s':'')+' réponse'+(q.ok>1?'s':'')+' sur '+q.n+'</span></div></div>').join('')+'</div>'+
+    dtsReportHtml()+
     '<div class="tp-row-btns tp-end-btns"><button class="btn" id="dtsAgain" type="button">🔁 Rejouer</button><button class="btn ghost" id="dtsToSetup" type="button">⚙ Réglages</button><button class="btn ghost" id="dtsToHub" type="button">← Mini-jeux</button></div></div>';
   SND.play('end');FX.finale(true);setTimeout(()=>FX.confetti(140),400);
+  if(dts.net||dts.mirror){dtsNetEnd(i);return;}
   $d('dtsAgain').onclick=()=>{dts=null;dtsStart();};
   $d('dtsToSetup').onclick=()=>{dts=null;dtsShowSetup();};
   $d('dtsToHub').onclick=()=>{dts=null;mgFlip(-1,()=>{renderMgHub();showView('mg');},true);};
 }
+// ---------- ORDI : jeu automatique ----------
+let dtsBotT=0;
+function dtsBotSchedule(fn,ms){clearTimeout(dtsBotT);dtsBotT=setTimeout(()=>{if(!dts||dts.mirror||dts.winner!=null||dtsBusy||dtsAsking||!showViewIs('dts'))return;fn();},window.__tpFast?(window.__dtsBotMs!=null?window.__dtsBotMs:20):ms);}
+function dtsBotLevel(ctx,L){
+  const p=dts.players[dts.cur],m=ctx.mods||{},mul=m.double?2:1;
+  if(ctx.kind==='final')return L.slice().sort((a,b)=>dtsBotP(p,b)-dtsBotP(p,a))[0];
+  let best=L[0],bv=-1;
+  L.forEach(i=>{const pr=dtsBotP(p,i);let ev=ctx.kind==='chal'?pr*(dtsHigh(i)?2:1):pr*(i+1)*mul*(m.again?pr:1)*(m.second?1+(1-pr)*.6:1);ev*=.75+Math.random()*.5;if(ev>bv){bv=ev;best=i;}});
+  return best;
+}
+function dtsBotAct(){
+  const o=$d('dtsOverlay');if(!o||o.classList.contains('hidden'))return;
+  const ctx=dts.ctx;
+  const click=b=>{if(b&&!b.disabled){b.click();return true;}return false;};
+  if(!ctx||['draw','between','total','botans'].includes(ctx.scr))return click($d('dtsOkBtn'));
+  if(ctx.scr==='piquet'){const bs=[...o.querySelectorAll('.tp-catbtn')].sort((a,b)=>dts.players[+b.dataset.i].pos-dts.players[+a.dataset.i].pos);return click(bs[0]);}
+  if(ctx.scr==='alacarte'){const bs=[...o.querySelectorAll('.tp-catbtn')];return click(bs[Math.floor(Math.random()*bs.length)]);}
+  const L=[...o.querySelectorAll('.dts-lvl:not(.off)')].map(b=>+b.dataset.l);if(!L.length)return;
+  click(o.querySelector('.dts-lvl[data-l="'+dtsBotLevel(ctx,L)+'"]'));
+}
+function dtsBotAnswer(ctx,i){
+  const q=dtsPickQ(ctx,i);
+  if(!q){dts.ctx=null;dtsEndTurn();return;}
+  dts.used.push(q.id);
+  const p=dts.players[dts.cur],pr=dtsBotP(p,i);let ok,n=0,N=0;
+  if(ctx.kind==='chal'){const items=parseListItems(q.correct)||[];N=items.length;items.forEach(()=>{if(Math.random()<pr*.8)n++;});ok=n>0;}
+  else ok=Math.random()<pr;
+  p.n++;if(ok)p.ok++;
+  ctx.lvl=i;ctx.asking=false;ctx.scr='botans';ctx.bot={qid:q.id,text:String(q.text||'').slice(0,240),ans:String(displayAnswer(q)||'').slice(0,220),ok,n,N};
+  dts.ctx=ctx;dtsPersist();
+  SND.play(ok?'good':'bad');
+  dtsShowCtx(ctx);
+}
+function dtsBotRevealScr(ctx){
+  const b=ctx.bot||{},T=DTS_THEMES[ctx.th],chal=ctx.kind==='chal';
+  const o=dtsOverlay(dtsWho()+'<div class="dts-deck '+(chal?'chal':'bonus')+'">🤖 Dose choisie : '+esc(dtsLvlName(ctx.lvl))+'</div>'+
+    (chal?'':'<div class="dts-thchip" style="--c:'+(T?T.color:'#ffd54a')+'">'+(T?T.ico+' ':'')+esc(ctx.tag)+'</div>')+
+    '<div class="dts-botq">'+esc(b.text)+'</div>'+
+    '<div class="dts-botres '+(b.ok?'ok':'ko')+'">'+(chal?'⚡ '+b.n+' bonne'+(b.n>1?'s':'')+' réponse'+(b.n>1?'s':'')+' citée'+(b.n>1?'s':'')+' sur '+b.N:(b.ok?'✅ Bonne réponse !':'❌ Mauvaise réponse'))+'</div>'+
+    '<div class="muted dts-center">Réponse : '+esc(b.ans)+'</div>'+
+    '<div class="dts-btns"><button type="button" class="btn" id="dtsOkBtn">Continuer ▶</button></div>',chal?DTS_CHAL_COLOR:(T?T.color:'#ffd54a'));
+  $d('dtsOkBtn').onclick=()=>{clearTimeout(dtsBotT);if(dts.ctx!==ctx)return;dtsCloseOverlay();dtsResolve({ok:!!b.ok,n:b.n|0},false);};
+}
+// ---------- EN LIGNE (l'hôte fait tourner la partie, les invités voient un miroir) ----------
+var dtsNetAsk=null,dtsNetAsking=null,dtsNetRemote=false,dtsNetSyncT=0,dtsNetWho='cur';
+function netDtsHost(){return !!(typeof net!=='undefined'&&net&&net.role==='host'&&net.mode==='dts');}
+function netDtsGuest(){return !!(typeof net!=='undefined'&&net&&net.role==='guest'&&net.mode==='dts');}
+function dtsOnlineSetup(){return netDtsHost()&&net.phase==='lobby';}
+function dtsSetupCount(){return dtsOnlineSetup()?netOnline().length+dtsSet.players.filter(p=>p.bot).length:dtsSet.players.length;}
+function dtsMeId(){return typeof net!=='undefined'&&net&&net.me?net.me.id:null;}
+function dtsOnlinePlayersHtml(){
+  const on=netOnline();
+  return '<div class="tp-online">'+on.map(p=>'<div class="net-prow" style="--pc:'+esc(p.color)+'"><i></i><span class="net-pn">'+esc(p.name)+(p.host?' <small>· hôte</small>':'')+'</span></div>').join('')+'</div><div class="muted dts-note">🌐 Partie en ligne : chacun joue sur son appareil. Tu peux ajouter des ORDI. <button type="button" class="linklike" id="dtsNetLobbyBtn">Salon en ligne</button></div>';
+}
+function dtsNetOffline(i){const p=dts.players[i];if(!p||!p.nid||p.nid==='h'||p.bot)return false;const np=netPlayer(p.nid);return !(np&&np.on);}
+function dtsNetCurRemote(){if(!dts||!dts.net)return false;const p=dts.players[dts.cur];return !!(p&&p.nid&&p.nid!=='h'&&!p.bot&&!dtsNetOffline(dts.cur));}
+function dtsNetState(){const o={};['s','N','seed','cells','players','cur','log','winner','hist'].forEach(k=>o[k]=dts[k]);return JSON.parse(JSON.stringify(o));}
+function dtsNetSync(){if(!dts||!dts.net||!netDtsHost())return;clearTimeout(dtsNetSyncT);dtsNetSyncT=setTimeout(()=>{if(dts&&dts.net&&dts.winner==null)netBroadcast({type:'dts',ev:'state',st:dtsNetState()});},0);}
+function dtsNetWhoNow(){
+  const c=dts.ctx,p=dts.players[dts.cur];
+  if(!c)return 'cur';
+  if(c.scr==='starter')return 'all';
+  if(c.scr==='subject'&&c.mods&&c.mods.others)return 'others';
+  if(p&&p.bot)return 'none';
+  return 'cur';
+}
+function dtsNetAllowed(nid,who,ci){
+  const p=dts.players[ci==null?dts.cur:ci],cn=p&&(p.bot?'bot':(p.nid||'h'));
+  if(who==='all')return true;
+  if(who==='none')return nid==='h';
+  if(who==='others')return cn!==nid;
+  return cn===nid||(nid==='h'&&(cn==='bot'||dtsNetOffline(dts.cur)));
+}
+function dtsOvButtons(o){return [...o.querySelectorAll('.tp-ocard button')].filter(b=>!b.classList.contains('dts-peek'));}
+{const _ov=dtsOverlay;dtsOverlay=function(html,color){
+  const o=_ov.apply(this,arguments);
+  if(dts&&dts.net&&netDtsHost()){
+    const who=dtsNetAsk?'none':dtsNetWhoNow();dtsNetWho=who;
+    clearTimeout(dtsNetSyncT);netBroadcast({type:'dts',ev:'state',st:dtsNetState()});
+    netBroadcast({type:'dts',ev:'ov',html,color,cur:dts.cur,who});
+    const lock=!dtsNetAllowed('h',who);
+    o.classList.toggle('dts-remote',lock);
+    if(lock&&!dtsNetAsk){const p=dts.players[dts.cur];o.querySelector('.tp-ocard').insertAdjacentHTML('beforeend','<div class="tp-wait">⏳ '+(who==='others'?'Les adversaires de '+esc(p.name)+' choisissent…':'C\'est à <b>'+esc(p.name)+'</b> de choisir sur son appareil.')+'</div>');}
+  }
+  return o;
+};}
+{const _cl=dtsCloseOverlay;dtsCloseOverlay=function(){const r=_cl.apply(this,arguments);if(dts&&dts.net&&netDtsHost())netBroadcast({type:'dts',ev:'ovclose'});return r;};}
+$d('dtsOverlay').addEventListener('click',e=>{
+  if(!dts||!dts.net||dtsNetRemote)return;
+  const b=e.target.closest('button');if(!b||b.classList.contains('dts-peek')||b.classList.contains('dts-unpeek'))return;
+  if(!dtsNetAllowed('h',dtsNetWho)){e.stopPropagation();e.preventDefault();}
+},true);
+function dtsNetWaitHtml(ctx,i){
+  const p=dts.players[dts.cur],T=DTS_THEMES[ctx.th];
+  return dtsWho()+'<div class="tp-ocard-h dts-center">🎯 '+esc(p.name)+' répond…</div>'+(ctx.kind==='chal'?'<div class="dts-deck chal">⚡ Challenge</div>':'<div class="dts-thchip" style="--c:'+(T?T.color:'#ffd54a')+'">'+(T?T.ico+' ':'')+esc(ctx.tag)+'</div>')+'<div class="dts-center muted">Niveau <b>'+esc(dtsLvlName(i))+'</b></div>';
+}
+function dtsNetWaitOverlay(ctx,i){if(!netDtsHost())return;netBroadcast({type:'dts',ev:'ov',html:dtsNetWaitHtml(ctx,i),color:(DTS_THEMES[ctx.th]||{}).color||DTS_CHAL_COLOR,cur:dts.cur,who:'none'});}
+function dtsNetAskRemote(ctx,i){
+  const q=dtsPickQ(ctx,i);
+  if(!q){kmsg.alert('Aucune question disponible à ce niveau.');return;}
+  dts.used.push(q.id);
+  ctx.lvl=i;ctx.asking=true;dts.ctx=ctx;
+  const p=dts.players[dts.cur],cr=dtsChronoFor(ctx,q);
+  dtsNetAsk={nid:p.nid,id:netRid(4)};
+  netSend(p.nid,{type:'dts',ev:'ask',q,banner:dtsBannerHtml(ctx,i),col:p.color,chrono:cr.on?cr.sec:0,id:dtsNetAsk.id});
+  dtsOverlay(dtsNetWaitHtml(ctx,i)+'<div class="muted dts-center">La question s\'affiche sur l\'appareil de '+esc(p.name)+'.</div>',(DTS_THEMES[ctx.th]||{}).color||DTS_CHAL_COLOR);
+  dtsRenderSide();dtsNetSync();
+}
+function dtsNetAct(id,m){
+  if(!dts||!dts.net)return;
+  dtsNetRemote=true;
+  try{
+    if(m.act==='ov'){
+      if(dtsNetAsk||!dtsNetAllowed(id,dtsNetWho))return;
+      const b=dtsOvButtons($d('dtsOverlay'))[+m.i];if(b&&!b.disabled)b.click();
+    }else if(m.act==='answer'&&dtsNetAsk&&dtsNetAsk.nid===id&&m.id===dtsNetAsk.id){
+      dtsNetAsk=null;
+      const pl=dts.players[dts.cur];pl.n++;if(m.ok)pl.ok++;
+      SND.play(m.ok?'good':'bad');
+      dtsCloseOverlay();
+      if(dts.ctx)dts.ctx.asking=false;
+      dtsResolve({ok:!!m.ok,n:m.n|0},false);
+    }
+  }finally{dtsNetRemote=false;}
+}
+function dtsNetEnd(i){
+  const end=$d('dtsEnd'),btns=end.querySelector('.tp-end-btns');
+  if(dts.net){
+    netBroadcast({type:'dts',ev:'win',i,st:dtsNetState()});
+    net.phase='lobby';netBroadcastLobby();
+    if(btns)btns.innerHTML='<button class="btn" id="dtsNetAgain" type="button">🔁 Rejouer avec les mêmes joueurs</button><button class="btn ghost" id="dtsNetLobby" type="button">🌐 Salon en ligne</button>';
+    $d('dtsNetAgain').onclick=()=>{dts=null;dtsShowSetup();};
+  }else if(btns)btns.innerHTML='<button class="btn ghost" id="dtsNetLobby" type="button">🌐 Salon en ligne</button>';
+  $d('dtsNetLobby').onclick=()=>{dts=null;if(net&&net.role==='guest')net.phase='lobby';showView('online');netRender();};
+}
+// --- côté invité
+function dtsNetApply(st){
+  const first=!(dts&&dts.mirror);
+  const keep=dts&&dts.mirror?{_mode:dts._mode,_lay:dts._lay}:{};
+  dts=Object.assign({mirror:true,used:[],recent:[]},st,keep);
+  if(!dtsA)dtsAnalyze();
+  if(first||$d('dtsGame').classList.contains('hidden')){
+    $d('dtsSetup').classList.add('hidden');$d('dtsEnd').classList.add('hidden');$d('dtsGame').classList.remove('hidden');
+    dtsDrawBoard();
+  }else dtsDrawPawns();
+  dtsRenderSide();
+  if(first&&!dtsNetAsking&&document.body.dataset.view!=='dts')showView('dts');
+}
+function dtsNetShowOv(m){
+  if(!dts||!dts.mirror)return;
+  const o=dtsOverlay(m.html,m.color);
+  const can=dtsNetAllowed(dtsMeId(),m.who,m.cur);
+  const bs=dtsOvButtons(o);
+  bs.forEach((b,i)=>{b.disabled=!can;b.onclick=()=>{if(!can||!net.ch)return;net.ch.send({type:'dtsact',act:'ov',i});bs.forEach(x=>x.disabled=true);};});
+  if(!can&&bs.length){const p=dts.players[m.cur];o.querySelector('.tp-ocard').insertAdjacentHTML('beforeend','<div class="tp-wait">⏳ '+(m.who==='others'?'Les adversaires de '+esc(p?p.name:'')+' choisissent…':'C\'est à <b>'+esc(p?dtsPName(p):'')+'</b> de choisir…')+'</div>');}
+  else if(can)dtsFocusFirst(o);
+  if(m.who==='others'&&can&&dts.players[m.cur]&&dts.players[m.cur].nid!==dtsMeId())o.querySelector('.tp-ocard').insertAdjacentHTML('beforeend','<div class="tp-you dts-center">👉 À toi de choisir sa difficulté !</div>');
+}
+function dtsNetAskShow(m){
+  const q=netSafeQ(m.q);if(!q)return;
+  dtsCloseOverlay();
+  dtsNetAsking={id:m.id,ok:null,n:0};
+  mpReset();stopRush();suddenOver=false;gameMode='dts';
+  jokersOn=false;jokers={fifty:0,hint:0};reviseMode=false;
+  chronoEnabled=!!m.chrono;chronoSeconds=m.chrono||30;
+  currentQ=q;answered=false;currentListeState=null;points=0;questionsAsked=1;sessionLength=1;
+  dtsQuestionUi(q,m.banner,m.col||'#ffd54a');
+}
+function dtsNetOnAnswered(q,ok){
+  const A=dtsNetAsking;if(!A||A.ok!=null)return;
+  let n=0;if(q.type==='liste'&&currentListeState&&currentListeState.items){n=currentListeState.found?currentListeState.found.size:0;ok=n>0;}
+  A.ok=!!ok;A.n=n;
+  SND.play(ok?'good':'bad');
+  const area=$d('qBody'),card=$d('playArea');setTimeout(()=>FX.answer(ok,area,{card}),0);
+  $d('nextBtn').textContent='Retour au plateau ▶';$d('nextBtn').classList.remove('hidden');
+}
+function dtsNetBack(){
+  const A=dtsNetAsking;if(!A)return;
+  if(A.ok==null){A.ok=false;A.n=currentListeState&&currentListeState.found?currentListeState.found.size:0;if(A.n)A.ok=true;}
+  dtsNetAsking=null;
+  clearInterval(timerInterval);stopAnyAudio();hideTimerBar();dtsBoardModalClose();
+  $d('mpTurn').classList.add('hidden');document.body.classList.remove('tp-q');
+  gameMode='classic';
+  if(net&&net.ch)net.ch.send({type:'dtsact',act:'answer',ok:A.ok,n:A.n,id:A.id});
+  if(document.body.dataset.view==='playing')showView('dts');
+}
+function netDtsMsg(m){
+  if(!net||net.role!=='guest')return;
+  if(m.ev==='state'){const v=document.body.dataset.view;dtsNetApply(m.st);if(dtsNetAsking&&v==='playing'&&document.body.dataset.view!=='playing')showView('playing');}
+  else if(m.ev==='ov'){if(!dtsNetAsking)dtsNetShowOv(m);}
+  else if(m.ev==='ovclose'){if(dts&&dts.mirror)dtsCloseOverlay();}
+  else if(m.ev==='ask'){dtsNetAskShow(m);}
+  else if(m.ev==='win'){dtsNetApply(m.st);dtsCloseOverlay();dtsWin(m.i);if(!showViewIs('dts'))showView('dts');}
+}
+{const _hm=netHostMsg;netHostMsg=function(inv,m){if(m&&m.type==='dtsact'){if(netPlayer(inv.slot))dtsNetAct(inv.slot,m);return;}return _hm.apply(this,arguments);};}
+{const _pl=netPeerLost;netPeerLost=function(id){
+  const r=_pl.apply(this,arguments);
+  if(dts&&dts.net&&netDtsHost()){
+    const p=dts.players[dts.cur];
+    if(p&&p.nid===id&&dts.winner==null){dtsNetAsk=null;dtsCloseOverlay();dts.ctx=null;dtsLog('⏭️ '+p.name+' est parti : son tour est passé.');dtsNext();}
+    else{dtsRenderSide();dtsNetSync();}
+  }
+  return r;
+};}
+{const _gl=netGuestLost;netGuestLost=function(){if(dts&&dts.mirror){dts=null;dtsNetAsking=null;dtsBoardModalClose();const o=$d('dtsOverlay');o.classList.add('hidden');o.innerHTML='';$d('mpTurn').classList.add('hidden');}return _gl.apply(this,arguments);};}
+{const _ra=recordAnswer;recordAnswer=function(q,pts,isCorrect){if(dtsNetAsking){dtsNetOnAnswered(q,isCorrect===undefined?pts>0:!!isCorrect);return;}return _ra.apply(this,arguments);};}
+{const _dq=drawQuestion;drawQuestion=function(){if(dtsNetAsking){dtsNetBack();return;}return _dq.apply(this,arguments);};}
+{const _sl=sessionLineText;sessionLineText=function(){if(dtsNetAsking)return '🧪 Dose ton savoir en ligne';return _sl.apply(this,arguments);};}
+{const _sv=showView;showView=function(n){
+  if(n!=='playing'&&dtsNetAsking&&document.body.dataset.view==='playing'){const A=dtsNetAsking;setTimeout(()=>{if(dtsNetAsking===A)dtsNetBack();},0);}
+  const r=_sv.apply(this,arguments);
+  if(n==='playing'&&dtsNetAsking)document.body.classList.add('tp-q','mg-mode');
+  return r;
+};}
+{const _so=$d('stopBtn').onclick;$d('stopBtn').onclick=function(){if(dtsNetAsking){netLeave();return;}return _so&&_so.apply(this,arguments);};}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='dtsNetLobbyBtn'){showView('online');netRender();}});
+function dtsOpenFromNet(){dtsSet=dtsSet||dtsNormalize(dtsStore().last);if(!(dts&&(dts.net||dts.mirror)))dts=null;showView('dts');if(dts){if(dts.winner!=null&&!$d('dtsEnd').classList.contains('hidden')){$d('dtsSetup').classList.add('hidden');$d('dtsGame').classList.add('hidden');}else dtsShowGame();}else dtsShowSetup();}
+
 // ---------- branchements ----------
 $d('mgDTS').onclick=()=>openDTS();
-$d('dtsBack').onclick=()=>{clearTimeout(dtsTurnT);dtsCloseOverlay();if(dts)dtsPersist();mgFlip(-1,()=>{renderMgHub();showView('mg');},true);};
+let dtsRzT=0;window.addEventListener('resize',()=>{clearTimeout(dtsRzT);dtsRzT=setTimeout(()=>{if(dts&&showViewIs('dts')&&!$d('dtsGame').classList.contains('hidden')&&dtsWantMode()!==dts._mode)dtsDrawBoard();},150);});
+$d('dtsBack').onclick=()=>{if(dts&&(dts.net||dts.mirror)||dtsOnlineSetup()){showView('online');netRender();return;}clearTimeout(dtsTurnT);dtsCloseOverlay();if(dts)dtsPersist();mgFlip(-1,()=>{renderMgHub();showView('mg');},true);};
 $d('dtsPlayBtn').onclick=()=>{if(dts&&!dtsBusy&&!dtsOverlayOpen())dtsTurn();};
-$d('dtsQuitBtn').onclick=()=>kmsg.confirm('Terminer la partie en cours ? Elle ne pourra pas être reprise.',ok=>{if(!ok)return;clearTimeout(dtsTurnT);dts=null;dtsStore().save=null;saveStore();dtsShowSetup();},'Terminer');
+$d('dtsQuitBtn').onclick=()=>(dts&&(dts.net||dts.mirror))?netLeave():kmsg.confirm('Terminer la partie en cours ? Elle ne pourra pas être reprise.',ok=>{if(!ok)return;clearTimeout(dtsTurnT);dts=null;dtsStore().save=null;saveStore();dtsShowSetup();},'Terminer');
 $d('dtsRulesBtn').onclick=()=>{$d('dtsRulesModal').classList.remove('hidden');$d('dtsRulesClose').focus();};
 $d('dtsRulesClose').onclick=()=>$d('dtsRulesModal').classList.add('hidden');
 $d('dtsRulesModal').addEventListener('click',e=>{if(e.target.id==='dtsRulesModal')e.currentTarget.classList.add('hidden');});
