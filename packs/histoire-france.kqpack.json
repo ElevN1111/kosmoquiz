@@ -1,0 +1,457 @@
+{
+ "kosmoquizPack": 1,
+ "id": "histoire-france",
+ "name": "Histoire de France",
+ "emoji": "🏰",
+ "desc": "De Clovis à la Ve République : rois, batailles, révolutions et grandes dates.",
+ "author": "Kosmoquiz",
+ "version": 1,
+ "date": "2026-12-30",
+ "tagLinks": {
+  "Histoire de France": [
+   "Histoire"
+  ]
+ },
+ "questions": [
+  {
+   "type": "qcm",
+   "text": "Quel roi de France était surnommé le Roi-Soleil ?",
+   "options": [
+    "Louis XIV",
+    "Louis XVI",
+    "Henri IV",
+    "François Ier"
+   ],
+   "correctOptions": [
+    "Louis XIV"
+   ],
+   "correct": "Louis XIV",
+   "wrongs": [
+    "Louis XVI",
+    "Henri IV",
+    "François Ier"
+   ],
+   "difficulty": "bebe",
+   "id": "histoire-france-01",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle forteresse parisienne a été prise le 14 juillet 1789 ?",
+   "correct": "La Bastille",
+   "difficulty": "bebe",
+   "altAnswers": [
+    "Bastille"
+   ],
+   "id": "histoire-france-02",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle jeune femme a mené les troupes françaises pour délivrer Orléans en 1429 ?",
+   "correct": "Jeanne d'Arc",
+   "difficulty": "facile",
+   "altAnswers": [
+    "Jeanne",
+    "La Pucelle"
+   ],
+   "id": "histoire-france-03",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année la Bastille a-t-elle été prise ?",
+   "correct": "1789",
+   "difficulty": "facile",
+   "id": "histoire-france-04",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quel empereur a perdu la bataille de Waterloo en 1815 ?",
+   "options": [
+    "Napoléon Ier",
+    "Louis XVIII",
+    "Napoléon III",
+    "Charles X"
+   ],
+   "correctOptions": [
+    "Napoléon Ier"
+   ],
+   "correct": "Napoléon Ier",
+   "wrongs": [
+    "Louis XVIII",
+    "Napoléon III",
+    "Charles X"
+   ],
+   "difficulty": "facile",
+   "id": "histoire-france-05",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quel roi a été guillotiné en 1793 ?",
+   "correct": "Louis XVI",
+   "wrongs": [
+    "Louis XV",
+    "Louis XIV",
+    "Charles X"
+   ],
+   "difficulty": "facile",
+   "altAnswers": [
+    "Louis 16"
+   ],
+   "id": "histoire-france-06",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "vf",
+   "text": "Charlemagne a été couronné empereur en l'an 800.",
+   "correct": "vrai",
+   "explanation": "Le jour de Noël de l'an 800, à Rome, par le pape Léon III.",
+   "id": "histoire-france-07",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année a eu lieu la bataille de Marignan ?",
+   "correct": "1515",
+   "difficulty": "moyen",
+   "explanation": "Victoire de François Ier, au tout début de son règne.",
+   "id": "histoire-france-08",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel roi a signé l'édit de Nantes en 1598 ?",
+   "correct": "Henri IV",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Henri 4"
+   ],
+   "id": "histoire-france-09",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Qui fut le premier président de la Ve République ?",
+   "correct": "Charles de Gaulle",
+   "wrongs": [
+    "Georges Pompidou",
+    "Vincent Auriol",
+    "René Coty"
+   ],
+   "difficulty": "moyen",
+   "altAnswers": [
+    "De Gaulle",
+    "Général de Gaulle"
+   ],
+   "id": "histoire-france-10",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Comment appelle-t-on la période de la Révolution marquée par Robespierre (1793-1794) ?",
+   "options": [
+    "La Terreur",
+    "La Restauration",
+    "Le Directoire",
+    "La Fronde"
+   ],
+   "correctOptions": [
+    "La Terreur"
+   ],
+   "correct": "La Terreur",
+   "wrongs": [
+    "La Restauration",
+    "Le Directoire",
+    "La Fronde"
+   ],
+   "difficulty": "moyen",
+   "id": "histoire-france-11",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle reine, épouse de Louis XVI, a été guillotinée en 1793 ?",
+   "correct": "Marie-Antoinette",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Marie Antoinette"
+   ],
+   "id": "histoire-france-12",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année les Françaises ont-elles obtenu le droit de vote ?",
+   "correct": "1944",
+   "difficulty": "moyen",
+   "explanation": "Ordonnance du 21 avril 1944 ; elles votent pour la première fois en avril 1945.",
+   "id": "histoire-france-13",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel cardinal fut le principal ministre de Louis XIII ?",
+   "correct": "Richelieu",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Cardinal de Richelieu"
+   ],
+   "id": "histoire-france-14",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quelle guerre a opposé la France et l'Angleterre de 1337 à 1453 ?",
+   "options": [
+    "La guerre de Cent Ans",
+    "La guerre de Trente Ans",
+    "La guerre de Sept Ans",
+    "La guerre des Deux-Roses"
+   ],
+   "correctOptions": [
+    "La guerre de Cent Ans"
+   ],
+   "correct": "La guerre de Cent Ans",
+   "wrongs": [
+    "La guerre de Trente Ans",
+    "La guerre de Sept Ans",
+    "La guerre des Deux-Roses"
+   ],
+   "difficulty": "moyen",
+   "id": "histoire-france-15",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quel roi des Francs a été baptisé à Reims vers l'an 500 ?",
+   "correct": "Clovis",
+   "wrongs": [
+    "Charlemagne",
+    "Pépin le Bref",
+    "Dagobert"
+   ],
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Clovis Ier"
+   ],
+   "id": "histoire-france-16",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Près de quelle ville Charles Martel a-t-il arrêté les troupes omeyyades en 732 ?",
+   "correct": "Poitiers",
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Bataille de Poitiers"
+   ],
+   "id": "histoire-france-17",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quel traité a mis fin à la Première Guerre mondiale avec l'Allemagne en 1919 ?",
+   "options": [
+    "Le traité de Versailles",
+    "Le traité de Westphalie",
+    "Le traité de Francfort",
+    "Le traité de Vienne"
+   ],
+   "correctOptions": [
+    "Le traité de Versailles"
+   ],
+   "correct": "Le traité de Versailles",
+   "wrongs": [
+    "Le traité de Westphalie",
+    "Le traité de Francfort",
+    "Le traité de Vienne"
+   ],
+   "difficulty": "confirme",
+   "id": "histoire-france-18",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "liste",
+   "text": "Cite les présidents de la Ve République (sans les présidents par intérim).",
+   "correct": "Charles de Gaulle (De Gaulle, Gaulle), Georges Pompidou (Pompidou), Valéry Giscard d'Estaing (Giscard d'Estaing, Giscard, VGE), François Mitterrand (Mitterrand), Jacques Chirac (Chirac), Nicolas Sarkozy (Sarkozy), François Hollande (Hollande), Emmanuel Macron (Macron)",
+   "difficulty": "confirme",
+   "id": "histoire-france-19",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Dans quelle ville Louis XVI et sa famille ont-ils été arrêtés lors de leur fuite en 1791 ?",
+   "correct": "Varennes",
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Varennes-en-Argonne"
+   ],
+   "id": "histoire-france-20",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année Hugues Capet est-il devenu roi des Francs ?",
+   "correct": "987",
+   "difficulty": "difficile",
+   "id": "histoire-france-21",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quel ministre de Louis XIV a créé la Compagnie française des Indes orientales en 1664 ?",
+   "correct": "Colbert",
+   "wrongs": [
+    "Mazarin",
+    "Richelieu",
+    "Fouquet"
+   ],
+   "difficulty": "difficile",
+   "altAnswers": [
+    "Jean-Baptiste Colbert"
+   ],
+   "id": "histoire-france-22",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Comment appelle-t-on le coup d'État de Napoléon Bonaparte du 9 novembre 1799 ?",
+   "correct": "Le 18 Brumaire",
+   "difficulty": "difficile",
+   "altAnswers": [
+    "18 Brumaire",
+    "Dix-huit Brumaire",
+    "Coup d'État du 18 Brumaire"
+   ],
+   "id": "histoire-france-23",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année a été votée la loi de séparation des Églises et de l'État ?",
+   "correct": "1905",
+   "difficulty": "difficile",
+   "id": "histoire-france-24",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quel était le surnom de Louis XV ?",
+   "correct": "Le Bien-Aimé",
+   "wrongs": [
+    "Le Juste",
+    "Le Grand",
+    "Le Victorieux"
+   ],
+   "difficulty": "difficile",
+   "altAnswers": [
+    "Bien-Aimé",
+    "Bien Aimé"
+   ],
+   "explanation": "Louis XIII était « le Juste », Louis XIV « le Grand » et Charles VII « le Victorieux ».",
+   "id": "histoire-france-25",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel roi est mort en 1559 des suites d'une blessure reçue lors d'un tournoi ?",
+   "correct": "Henri II",
+   "difficulty": "expert",
+   "altAnswers": [
+    "Henri 2"
+   ],
+   "id": "histoire-france-26",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année a eu lieu la bataille de Bouvines ?",
+   "correct": "1214",
+   "difficulty": "expert",
+   "explanation": "Victoire de Philippe Auguste sur l'empereur Otton IV et ses alliés.",
+   "id": "histoire-france-27",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel était le surnom du roi Louis X ?",
+   "correct": "Le Hutin",
+   "difficulty": "impossible",
+   "altAnswers": [
+    "Hutin"
+   ],
+   "explanation": "« Hutin » veut dire querelleur, têtu.",
+   "id": "histoire-france-28",
+   "tags": [
+    "Histoire de France"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année le traité de Verdun a-t-il partagé l'empire carolingien ?",
+   "correct": "843",
+   "difficulty": "impossible",
+   "id": "histoire-france-29",
+   "tags": [
+    "Histoire de France"
+   ]
+  }
+ ]
+}

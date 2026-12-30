@@ -1,0 +1,444 @@
+{
+ "kosmoquizPack": 1,
+ "id": "astronomie",
+ "name": "Espace et astronomie",
+ "emoji": "🪐",
+ "desc": "Planètes, étoiles, galaxies et grandes missions spatiales.",
+ "author": "Kosmoquiz",
+ "version": 1,
+ "date": "2026-12-30",
+ "tagLinks": {
+  "Astronomie": [
+   "Science et Technique"
+  ]
+ },
+ "questions": [
+  {
+   "type": "qcm",
+   "text": "Quelle est l'étoile la plus proche de la Terre ?",
+   "options": [
+    "Le Soleil",
+    "La Lune",
+    "Mars",
+    "L'étoile Polaire"
+   ],
+   "correctOptions": [
+    "Le Soleil"
+   ],
+   "correct": "Le Soleil",
+   "wrongs": [
+    "La Lune",
+    "Mars",
+    "L'étoile Polaire"
+   ],
+   "difficulty": "bebe",
+   "id": "astronomie-01",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Comment s'appelle le satellite naturel de la Terre ?",
+   "correct": "La Lune",
+   "difficulty": "bebe",
+   "altAnswers": [
+    "Lune"
+   ],
+   "id": "astronomie-02",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quelle est la plus grande planète du Système solaire ?",
+   "correct": "Jupiter",
+   "wrongs": [
+    "Saturne",
+    "Neptune",
+    "La Terre"
+   ],
+   "difficulty": "facile",
+   "id": "astronomie-03",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quelle planète est surnommée la planète rouge ?",
+   "options": [
+    "Mars",
+    "Vénus",
+    "Jupiter",
+    "Mercure"
+   ],
+   "correctOptions": [
+    "Mars"
+   ],
+   "correct": "Mars",
+   "wrongs": [
+    "Vénus",
+    "Jupiter",
+    "Mercure"
+   ],
+   "difficulty": "facile",
+   "id": "astronomie-04",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "Combien de planètes compte le Système solaire ?",
+   "correct": "8",
+   "difficulty": "facile",
+   "explanation": "Depuis 2006, Pluton est classée planète naine.",
+   "id": "astronomie-05",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "vf",
+   "text": "Saturne est la seule planète du Système solaire à avoir des anneaux.",
+   "correct": "faux",
+   "explanation": "Jupiter, Uranus et Neptune en ont aussi, mais ils sont bien moins visibles.",
+   "id": "astronomie-06",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel astronaute américain a été le premier à marcher sur la Lune ?",
+   "correct": "Neil Armstrong",
+   "difficulty": "facile",
+   "altAnswers": [
+    "Armstrong"
+   ],
+   "id": "astronomie-07",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quelle est la planète la plus proche du Soleil ?",
+   "correct": "Mercure",
+   "wrongs": [
+    "Vénus",
+    "Mars",
+    "La Terre"
+   ],
+   "difficulty": "moyen",
+   "id": "astronomie-08",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année l'être humain a-t-il marché sur la Lune pour la première fois ?",
+   "correct": "1969",
+   "difficulty": "moyen",
+   "explanation": "Mission Apollo 11, le 21 juillet 1969 (heure française).",
+   "id": "astronomie-09",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Comment s'appelle notre galaxie ?",
+   "correct": "La Voie lactée",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Voie lactée",
+    "Voie Lactée"
+   ],
+   "id": "astronomie-10",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Depuis 2006, Pluton est classée comme…",
+   "options": [
+    "Une planète naine",
+    "Une planète",
+    "Un astéroïde",
+    "Une comète"
+   ],
+   "correctOptions": [
+    "Une planète naine"
+   ],
+   "correct": "Une planète naine",
+   "wrongs": [
+    "Une planète",
+    "Un astéroïde",
+    "Une comète"
+   ],
+   "difficulty": "moyen",
+   "id": "astronomie-11",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel cosmonaute soviétique a été le premier homme dans l'espace, en 1961 ?",
+   "correct": "Youri Gagarine",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Gagarine",
+    "Iouri Gagarine",
+    "Yuri Gagarin",
+    "Gagarin"
+   ],
+   "id": "astronomie-12",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "liste",
+   "text": "Cite les huit planètes du Système solaire.",
+   "correct": "Mercure, Vénus (Venus), Terre (la Terre), Mars, Jupiter, Saturne, Uranus, Neptune",
+   "difficulty": "moyen",
+   "id": "astronomie-13",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quelle est la planète la plus chaude du Système solaire ?",
+   "correct": "Vénus",
+   "wrongs": [
+    "Mercure",
+    "Mars",
+    "Jupiter"
+   ],
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Venus"
+   ],
+   "explanation": "Son épaisse atmosphère de gaz carbonique crée un effet de serre extrême : plus de 460 °C.",
+   "id": "astronomie-14",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En combien de minutes environ la lumière du Soleil arrive-t-elle sur Terre ?",
+   "correct": "8",
+   "difficulty": "confirme",
+   "explanation": "Environ 8 minutes et 20 secondes.",
+   "id": "astronomie-15",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Comment s'appelle la plus grande lune de Saturne ?",
+   "options": [
+    "Titan",
+    "Europe",
+    "Ganymède",
+    "Io"
+   ],
+   "correctOptions": [
+    "Titan"
+   ],
+   "correct": "Titan",
+   "wrongs": [
+    "Europe",
+    "Ganymède",
+    "Io"
+   ],
+   "difficulty": "confirme",
+   "id": "astronomie-16",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle grande galaxie spirale est la plus proche voisine de la Voie lactée ?",
+   "correct": "Andromède",
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Galaxie d'Andromède",
+    "M31"
+   ],
+   "id": "astronomie-17",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel savant polonais a proposé au XVIe siècle que la Terre tourne autour du Soleil ?",
+   "correct": "Copernic",
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Nicolas Copernic",
+    "Kopernik"
+   ],
+   "id": "astronomie-18",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "Combien de lunes la planète Mars possède-t-elle ?",
+   "correct": "2",
+   "difficulty": "confirme",
+   "explanation": "Phobos et Deimos.",
+   "id": "astronomie-19",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quelle est la plus grande lune du Système solaire ?",
+   "correct": "Ganymède",
+   "wrongs": [
+    "Titan",
+    "Callisto",
+    "Io"
+   ],
+   "difficulty": "difficile",
+   "altAnswers": [
+    "Ganymede"
+   ],
+   "explanation": "Ganymède, une lune de Jupiter, est plus grande que la planète Mercure.",
+   "id": "astronomie-20",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année Spoutnik 1, le premier satellite artificiel, a-t-il été lancé ?",
+   "correct": "1957",
+   "difficulty": "difficile",
+   "id": "astronomie-21",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quelle planète tourne « couchée sur le côté », avec un axe incliné d'environ 98° ?",
+   "options": [
+    "Uranus",
+    "Neptune",
+    "Saturne",
+    "Mars"
+   ],
+   "correctOptions": [
+    "Uranus"
+   ],
+   "correct": "Uranus",
+   "wrongs": [
+    "Neptune",
+    "Saturne",
+    "Mars"
+   ],
+   "difficulty": "difficile",
+   "id": "astronomie-22",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Comment s'appelle la mission européenne qui a posé le robot Philae sur une comète en 2014 ?",
+   "correct": "Rosetta",
+   "difficulty": "difficile",
+   "id": "astronomie-23",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle est l'étoile la plus proche du Soleil ?",
+   "correct": "Proxima du Centaure",
+   "difficulty": "expert",
+   "altAnswers": [
+    "Proxima Centauri",
+    "Proxima"
+   ],
+   "id": "astronomie-24",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Comment s'appelle le plus haut volcan connu du Système solaire, sur Mars ?",
+   "correct": "Olympus Mons",
+   "difficulty": "expert",
+   "altAnswers": [
+    "Olympus"
+   ],
+   "id": "astronomie-25",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Comment s'appelle la limite autour d'un trou noir au-delà de laquelle rien ne peut s'échapper ?",
+   "correct": "L'horizon des événements",
+   "wrongs": [
+    "La singularité",
+    "Le disque d'accrétion",
+    "La sphère de Hill"
+   ],
+   "difficulty": "expert",
+   "altAnswers": [
+    "Horizon des événements",
+    "Horizon des évènements",
+    "Horizon"
+   ],
+   "id": "astronomie-26",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "À combien d'années-lumière environ se trouve Proxima du Centaure ?",
+   "correct": "4.2",
+   "difficulty": "impossible",
+   "explanation": "Environ 4,24 années-lumière.",
+   "id": "astronomie-27",
+   "tags": [
+    "Astronomie"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel astronome a découvert la planète Uranus en 1781 ?",
+   "correct": "William Herschel",
+   "difficulty": "impossible",
+   "altAnswers": [
+    "Herschel"
+   ],
+   "id": "astronomie-28",
+   "tags": [
+    "Astronomie"
+   ]
+  }
+ ]
+}

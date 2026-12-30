@@ -1,0 +1,450 @@
+{
+ "kosmoquizPack": 1,
+ "id": "mythologie-grecque",
+ "name": "Mythologie grecque",
+ "emoji": "🏛️",
+ "desc": "Dieux de l'Olympe, héros, monstres et légendes de la Grèce antique.",
+ "author": "Kosmoquiz",
+ "version": 1,
+ "date": "2026-12-30",
+ "tagLinks": {
+  "Mythologie grecque": [
+   "Religions et mythes"
+  ]
+ },
+ "questions": [
+  {
+   "type": "qcm",
+   "text": "Qui est le roi des dieux grecs ?",
+   "options": [
+    "Zeus",
+    "Apollon",
+    "Hadès",
+    "Arès"
+   ],
+   "correctOptions": [
+    "Zeus"
+   ],
+   "correct": "Zeus",
+   "wrongs": [
+    "Apollon",
+    "Hadès",
+    "Arès"
+   ],
+   "difficulty": "bebe",
+   "id": "mythologie-grecque-01",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel héros grec est célèbre pour ses douze travaux ?",
+   "correct": "Héraclès",
+   "difficulty": "bebe",
+   "altAnswers": [
+    "Hercule",
+    "Heracles",
+    "Héracles"
+   ],
+   "id": "mythologie-grecque-02",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quel dieu grec règne sur les mers ?",
+   "correct": "Poséidon",
+   "wrongs": [
+    "Zeus",
+    "Hermès",
+    "Héphaïstos"
+   ],
+   "difficulty": "facile",
+   "altAnswers": [
+    "Poseidon",
+    "Neptune"
+   ],
+   "id": "mythologie-grecque-03",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quelle créature avait des serpents à la place des cheveux ?",
+   "options": [
+    "Méduse",
+    "La Chimère",
+    "L'Hydre",
+    "Le Sphinx"
+   ],
+   "correctOptions": [
+    "Méduse"
+   ],
+   "correct": "Méduse",
+   "wrongs": [
+    "La Chimère",
+    "L'Hydre",
+    "Le Sphinx"
+   ],
+   "difficulty": "facile",
+   "id": "mythologie-grecque-04",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel dieu grec règne sur le monde des morts ?",
+   "correct": "Hadès",
+   "difficulty": "facile",
+   "altAnswers": [
+    "Hades",
+    "Pluton"
+   ],
+   "id": "mythologie-grecque-05",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle déesse grecque est celle de l'amour et de la beauté ?",
+   "correct": "Aphrodite",
+   "difficulty": "facile",
+   "altAnswers": [
+    "Vénus"
+   ],
+   "id": "mythologie-grecque-06",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "vf",
+   "text": "Le cheval de Troie est une ruse imaginée par Ulysse.",
+   "correct": "vrai",
+   "id": "mythologie-grecque-07",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quelle déesse est née tout armée de la tête de Zeus ?",
+   "correct": "Athéna",
+   "wrongs": [
+    "Aphrodite",
+    "Héra",
+    "Artémis"
+   ],
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Athena",
+    "Minerve"
+   ],
+   "id": "mythologie-grecque-08",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel monstre mi-homme mi-taureau vivait dans le labyrinthe de Crète ?",
+   "correct": "Le Minotaure",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Minotaure"
+   ],
+   "id": "mythologie-grecque-09",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quel héros a tué le Minotaure ?",
+   "options": [
+    "Thésée",
+    "Persée",
+    "Jason",
+    "Achille"
+   ],
+   "correctOptions": [
+    "Thésée"
+   ],
+   "correct": "Thésée",
+   "wrongs": [
+    "Persée",
+    "Jason",
+    "Achille"
+   ],
+   "difficulty": "moyen",
+   "id": "mythologie-grecque-10",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Sur quelle montagne vivaient les dieux grecs ?",
+   "correct": "L'Olympe",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Olympe",
+    "Mont Olympe"
+   ],
+   "id": "mythologie-grecque-11",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quel était le seul point faible d'Achille ?",
+   "options": [
+    "Son talon",
+    "Son cou",
+    "Son genou",
+    "Son cœur"
+   ],
+   "correctOptions": [
+    "Son talon"
+   ],
+   "correct": "Son talon",
+   "wrongs": [
+    "Son cou",
+    "Son genou",
+    "Son cœur"
+   ],
+   "difficulty": "moyen",
+   "id": "mythologie-grecque-12",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel chien à trois têtes garde l'entrée des Enfers ?",
+   "correct": "Cerbère",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Cerbere",
+    "Kerberos"
+   ],
+   "id": "mythologie-grecque-13",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel jeune homme est tombé amoureux de son propre reflet ?",
+   "correct": "Narcisse",
+   "difficulty": "moyen",
+   "id": "mythologie-grecque-14",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Qui a volé le feu aux dieux pour le donner aux hommes ?",
+   "correct": "Prométhée",
+   "wrongs": [
+    "Épiméthée",
+    "Atlas",
+    "Héphaïstos"
+   ],
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Promethee"
+   ],
+   "id": "mythologie-grecque-15",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Comment s'appelle le messager des dieux, aux sandales ailées ?",
+   "correct": "Hermès",
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Hermes",
+    "Mercure"
+   ],
+   "id": "mythologie-grecque-16",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quelle femme a ouvert la jarre (ou la boîte) qui a libéré les maux du monde ?",
+   "options": [
+    "Pandore",
+    "Hélène",
+    "Médée",
+    "Ariane"
+   ],
+   "correctOptions": [
+    "Pandore"
+   ],
+   "correct": "Pandore",
+   "wrongs": [
+    "Hélène",
+    "Médée",
+    "Ariane"
+   ],
+   "difficulty": "confirme",
+   "id": "mythologie-grecque-17",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel héros est parti avec les Argonautes chercher la Toison d'or ?",
+   "correct": "Jason",
+   "difficulty": "confirme",
+   "id": "mythologie-grecque-18",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "Combien d'années Ulysse met-il à rentrer à Ithaque après la guerre de Troie ?",
+   "correct": "10",
+   "difficulty": "confirme",
+   "explanation": "La guerre a duré dix ans, et son retour (l'Odyssée) dix ans de plus.",
+   "id": "mythologie-grecque-19",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quel Titan est condamné à porter la voûte céleste sur ses épaules ?",
+   "correct": "Atlas",
+   "wrongs": [
+    "Cronos",
+    "Prométhée",
+    "Hypérion"
+   ],
+   "difficulty": "difficile",
+   "id": "mythologie-grecque-20",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Qui est le père de Zeus ?",
+   "options": [
+    "Cronos",
+    "Ouranos",
+    "Hypérion",
+    "Océan"
+   ],
+   "correctOptions": [
+    "Cronos"
+   ],
+   "correct": "Cronos",
+   "wrongs": [
+    "Ouranos",
+    "Hypérion",
+    "Océan"
+   ],
+   "difficulty": "difficile",
+   "id": "mythologie-grecque-21",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle magicienne a transformé les compagnons d'Ulysse en porcs ?",
+   "correct": "Circé",
+   "difficulty": "difficile",
+   "altAnswers": [
+    "Circe"
+   ],
+   "id": "mythologie-grecque-22",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel passeur fait traverser le Styx aux âmes des morts ?",
+   "correct": "Charon",
+   "difficulty": "difficile",
+   "altAnswers": [
+    "Kharon"
+   ],
+   "id": "mythologie-grecque-23",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "liste",
+   "text": "Cite les trois Gorgones.",
+   "correct": "Méduse (Meduse), Sthéno (Stheno), Euryale",
+   "difficulty": "expert",
+   "id": "mythologie-grecque-24",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Quel fleuve des Enfers fait oublier leur vie passée à ceux qui boivent son eau ?",
+   "correct": "Le Léthé",
+   "wrongs": [
+    "Le Styx",
+    "L'Achéron",
+    "Le Cocyte"
+   ],
+   "difficulty": "expert",
+   "altAnswers": [
+    "Léthé",
+    "Lethe"
+   ],
+   "id": "mythologie-grecque-25",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Comment s'appelle la mère d'Achille, une néréide ?",
+   "correct": "Thétis",
+   "difficulty": "impossible",
+   "altAnswers": [
+    "Thetis"
+   ],
+   "id": "mythologie-grecque-26",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle Muse préside à l'Histoire ?",
+   "correct": "Clio",
+   "difficulty": "impossible",
+   "altAnswers": [
+    "Kleio"
+   ],
+   "id": "mythologie-grecque-27",
+   "tags": [
+    "Mythologie grecque"
+   ]
+  }
+ ]
+}

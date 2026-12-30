@@ -1,0 +1,448 @@
+{
+ "kosmoquizPack": 1,
+ "id": "gastronomie-francaise",
+ "name": "Gastronomie française",
+ "emoji": "🧀",
+ "desc": "Fromages, plats de nos régions, pâtisseries et grands chefs.",
+ "author": "Kosmoquiz",
+ "version": 1,
+ "date": "2026-12-30",
+ "tagLinks": {
+  "Cuisine française": [
+   "Gastronomie"
+  ]
+ },
+ "questions": [
+  {
+   "type": "qcm",
+   "text": "Quel pain long et fin est un symbole de la France ?",
+   "options": [
+    "La baguette",
+    "Le pain de mie",
+    "La ciabatta",
+    "Le bagel"
+   ],
+   "correctOptions": [
+    "La baguette"
+   ],
+   "correct": "La baguette",
+   "wrongs": [
+    "Le pain de mie",
+    "La ciabatta",
+    "Le bagel"
+   ],
+   "difficulty": "bebe",
+   "id": "gastronomie-francaise-01",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle région est célèbre pour ses crêpes et ses galettes de sarrasin ?",
+   "correct": "La Bretagne",
+   "difficulty": "bebe",
+   "altAnswers": [
+    "Bretagne"
+   ],
+   "id": "gastronomie-francaise-02",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel fromage normand rond est vendu dans une boîte en bois ?",
+   "correct": "Le camembert",
+   "difficulty": "facile",
+   "altAnswers": [
+    "Camembert"
+   ],
+   "id": "gastronomie-francaise-03",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "De quelle région vient la choucroute ?",
+   "correct": "L'Alsace",
+   "wrongs": [
+    "La Bretagne",
+    "La Provence",
+    "Le Pays basque"
+   ],
+   "difficulty": "facile",
+   "altAnswers": [
+    "Alsace"
+   ],
+   "id": "gastronomie-francaise-04",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel gâteau mange-t-on pour l'Épiphanie ?",
+   "correct": "La galette des rois",
+   "difficulty": "facile",
+   "altAnswers": [
+    "Galette des rois",
+    "Galette",
+    "Couronne des rois"
+   ],
+   "id": "gastronomie-francaise-05",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quelle ville est célèbre pour sa moutarde ?",
+   "options": [
+    "Dijon",
+    "Lyon",
+    "Bordeaux",
+    "Reims"
+   ],
+   "correctOptions": [
+    "Dijon"
+   ],
+   "correct": "Dijon",
+   "wrongs": [
+    "Lyon",
+    "Bordeaux",
+    "Reims"
+   ],
+   "difficulty": "facile",
+   "id": "gastronomie-francaise-06",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel vin effervescent porte le nom d'une région du nord-est de la France ?",
+   "correct": "Le champagne",
+   "difficulty": "facile",
+   "altAnswers": [
+    "Champagne"
+   ],
+   "id": "gastronomie-francaise-07",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "vf",
+   "text": "La quiche lorraine traditionnelle contient du fromage.",
+   "correct": "faux",
+   "explanation": "La recette d'origine : pâte, œufs, crème et lardons, sans fromage.",
+   "id": "gastronomie-francaise-08",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Avec quel lait le roquefort est-il fabriqué ?",
+   "options": [
+    "Du lait de brebis",
+    "Du lait de vache",
+    "Du lait de chèvre",
+    "Du lait de bufflonne"
+   ],
+   "correctOptions": [
+    "Du lait de brebis"
+   ],
+   "correct": "Du lait de brebis",
+   "wrongs": [
+    "Du lait de vache",
+    "Du lait de chèvre",
+    "Du lait de bufflonne"
+   ],
+   "difficulty": "moyen",
+   "id": "gastronomie-francaise-09",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle soupe de poissons est la grande spécialité de Marseille ?",
+   "correct": "La bouillabaisse",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Bouillabaisse"
+   ],
+   "id": "gastronomie-francaise-10",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel plat savoyard se prépare avec du reblochon, des pommes de terre et des lardons ?",
+   "correct": "La tartiflette",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Tartiflette"
+   ],
+   "id": "gastronomie-francaise-11",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quel dessert breton au nom qui signifie « gâteau au beurre » est très caramélisé ?",
+   "options": [
+    "Le kouign-amann",
+    "Le far breton",
+    "Le quatre-quarts",
+    "Le gâteau nantais"
+   ],
+   "correctOptions": [
+    "Le kouign-amann"
+   ],
+   "correct": "Le kouign-amann",
+   "wrongs": [
+    "Le far breton",
+    "Le quatre-quarts",
+    "Le gâteau nantais"
+   ],
+   "difficulty": "moyen",
+   "id": "gastronomie-francaise-12",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quel apéritif mélange du vin blanc et de la crème de cassis ?",
+   "options": [
+    "Le kir",
+    "Le pastis",
+    "Le spritz",
+    "Le pineau"
+   ],
+   "correctOptions": [
+    "Le kir"
+   ],
+   "correct": "Le kir",
+   "wrongs": [
+    "Le pastis",
+    "Le spritz",
+    "Le pineau"
+   ],
+   "difficulty": "moyen",
+   "id": "gastronomie-francaise-13",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle crêpe flambée au Grand Marnier porte un prénom féminin ?",
+   "correct": "La crêpe Suzette",
+   "difficulty": "moyen",
+   "altAnswers": [
+    "Crêpe Suzette",
+    "Suzette"
+   ],
+   "id": "gastronomie-francaise-14",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "cdc",
+   "text": "Avec quoi, en plus de la viande, prépare-t-on le cassoulet ?",
+   "correct": "Des haricots blancs",
+   "wrongs": [
+    "Des lentilles",
+    "Des pois chiches",
+    "Des fèves"
+   ],
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Haricots blancs",
+    "Haricots",
+    "Lingots"
+   ],
+   "id": "gastronomie-francaise-15",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "De quelle ancienne province vient le gratin dauphinois ?",
+   "options": [
+    "Le Dauphiné",
+    "La Savoie",
+    "L'Auvergne",
+    "Le Limousin"
+   ],
+   "correctOptions": [
+    "Le Dauphiné"
+   ],
+   "correct": "Le Dauphiné",
+   "wrongs": [
+    "La Savoie",
+    "L'Auvergne",
+    "Le Limousin"
+   ],
+   "difficulty": "confirme",
+   "id": "gastronomie-francaise-16",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quelle pâtisserie en forme de roue a été créée en hommage à une course cycliste ?",
+   "correct": "Le paris-brest",
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Paris-Brest",
+    "Paris Brest"
+   ],
+   "id": "gastronomie-francaise-17",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel champignon très recherché est surnommé le « diamant noir » ?",
+   "correct": "La truffe noire",
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Truffe",
+    "Truffe noire",
+    "Truffe du Périgord"
+   ],
+   "id": "gastronomie-francaise-18",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel piment AOP est cultivé au Pays basque ?",
+   "correct": "Le piment d'Espelette",
+   "difficulty": "confirme",
+   "altAnswers": [
+    "Piment d'Espelette",
+    "Espelette"
+   ],
+   "id": "gastronomie-francaise-19",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel chef lyonnais a donné son nom à un célèbre concours mondial de cuisine, créé en 1987 ?",
+   "correct": "Paul Bocuse",
+   "difficulty": "difficile",
+   "altAnswers": [
+    "Bocuse"
+   ],
+   "explanation": "Le Bocuse d'Or.",
+   "id": "gastronomie-francaise-20",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Dans quelle ville de Sologne la tarte Tatin serait-elle née ?",
+   "correct": "Lamotte-Beuvron",
+   "difficulty": "difficile",
+   "altAnswers": [
+    "Lamotte Beuvron"
+   ],
+   "id": "gastronomie-francaise-21",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "louche",
+   "text": "En quelle année le « repas gastronomique des Français » a-t-il été inscrit au patrimoine immatériel de l'UNESCO ?",
+   "correct": "2010",
+   "difficulty": "difficile",
+   "id": "gastronomie-francaise-22",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "liste",
+   "text": "Cite les cinq « sauces mères » de la cuisine française, selon Escoffier.",
+   "correct": "Béchamel (bechamel), Velouté (veloute), Espagnole (sauce espagnole), Tomate (sauce tomate), Hollandaise (sauce hollandaise)",
+   "difficulty": "expert",
+   "id": "gastronomie-francaise-23",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel chef a publié « Le Guide culinaire » en 1903 ?",
+   "correct": "Auguste Escoffier",
+   "difficulty": "expert",
+   "altAnswers": [
+    "Escoffier"
+   ],
+   "id": "gastronomie-francaise-24",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "qcm",
+   "text": "Quelle volaille a été la première à obtenir une AOC, en 1957 ?",
+   "options": [
+    "La volaille de Bresse",
+    "Le poulet de Loué",
+    "Le chapon de Barbezieux",
+    "La pintade de la Drôme"
+   ],
+   "correctOptions": [
+    "La volaille de Bresse"
+   ],
+   "correct": "La volaille de Bresse",
+   "wrongs": [
+    "Le poulet de Loué",
+    "Le chapon de Barbezieux",
+    "La pintade de la Drôme"
+   ],
+   "difficulty": "expert",
+   "explanation": [
+    "Poulet de Bresse"
+   ],
+   "id": "gastronomie-francaise-25",
+   "tags": [
+    "Cuisine française"
+   ]
+  },
+  {
+   "type": "ecrit",
+   "text": "Quel cuisinier a écrit « Le Cuisinier françois » en 1651 ?",
+   "correct": "La Varenne",
+   "difficulty": "impossible",
+   "altAnswers": [
+    "François Pierre de La Varenne",
+    "François Pierre La Varenne",
+    "Varenne"
+   ],
+   "id": "gastronomie-francaise-26",
+   "tags": [
+    "Cuisine française"
+   ]
+  }
+ ]
+}
