@@ -1,5 +1,11 @@
 [
  {
+  "build": 2027010101,
+  "date": "1er janvier 2027",
+  "title": "Retrait des packs du site",
+  "file": "versions/2027010101.html"
+ },
+ {
   "build": 2026122905,
   "date": "29 décembre 2026",
   "title": "Mode soirée, signalements et accessibilité",
